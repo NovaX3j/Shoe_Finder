@@ -1,4 +1,4 @@
-# Cleat Sheet
+# Shoe Finder
 
 A basketball shoe recommendation guide whose attribute scores (traction, cushioning, support, durability) come from **what buyers actually wrote**, read by NLP models trained and tested on hand-labelled reviews.
 

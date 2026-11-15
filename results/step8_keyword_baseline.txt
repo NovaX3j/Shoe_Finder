@@ -1,0 +1,123 @@
+STEP 8 - KEYWORD BASELINE on the practice stack: 295 reviews (177 picked at random)
+
+Precision = of the sentences it tagged, % that were right
+Recall    = of the real mentions, % it found
+F1        = both combined (high only if both are high)
+Recall (random) = recall on the randomly picked reviews only (the fair version)
+
+attribute   precision  recall     F1  recall (random)  real mentions
+traction          77%     92%   0.84              75%             52
+cushioning        71%     84%   0.77              78%             44
+support           89%     93%   0.91              80%             44
+durability        79%     46%   0.58              33%             41
+comfort           92%     70%   0.80              69%            103
+fit               86%     86%   0.86              92%            153
+looks             77%     87%   0.82              85%             86
+ALL               83%     81%   0.82
+Average F1 across the 7 attributes: 0.80
+(real mentions = labelled sentences that mention the attribute)
+
+=== TRACTION ===
+  FALSE ALARMS (14) - tagged traction, but our label says otherwise:
+    r099-2  [matched 'slips'] really: fit  | slips off as you are walking....
+    b109-1  [matched 'gripping'] really: fit  | Shoe is really hard to get on unless you loosen the straps properly, once you foot is in, the t
+    b119-1  [matched 'slip'] really: fit  | They seem to run a bit larger I wear a 14 and ordered a 14 but my feet slip a little other than
+    b126-1  [matched 'squeaky'] really: comfort  | weird/flawed lacing system and squeaky, but pretty comfortable
+    b175-1  [matched 'grip'] really: support, fit  | Really great grip in the ankle, it doesn't let your foot go loose, no matter if the shoestring 
+    b191-1  [matched 'outsole'] really: durability  | The outsole did not last a year.
+  MISSES (4) - really traction, but no keyword matched:
+    r065-3  | However, my son wasn't able to easily stop in these.
+    b027-2  | The tred/sole is like a giant pencil eraser.
+    b027-4  | I felt it was too gummy for my taste.
+    b064-4  | He was skating around a lot when kids in other brands of shoe were not.
+
+=== CUSHIONING ===
+  FALSE ALARMS (15) - tagged cushioning, but our label says otherwise:
+    r079-6  [matched 'padded'] really: comfort  | The inside cuff around the top of the ankle is thickly padded for added comfort.
+    b006-1  [matched 'soft'] really: comfort, fit  | I like this shoes ,fell soft as well as fit well ,
+    b074-1  [matched 'soft'] really: fit, looks  | Awesome looking, Soft Leather, Size Runs normal, but Puma's  not a good fit for a person with "
+    b098-1  [matched 'soft'] really: comfort, fit  | Great quality, perfectly fit in size, very soft and light.
+    b107-3  [matched 'soft'] really: durability, comfort  | But they are soft, light and resistant.
+    b239-3  [matched 'insole'] really: comfort, fit  | One shoes insole is too small its extremely uncomfortable as the insole edges dig into my foot.
+  MISSES (7) - really cushioning, but no keyword matched:
+    r034-3  | Broke it in with just a few days of pickup.
+    b145-2  | Good cushin for a big man, great floor grip.
+    b170-2  | The only thing I don't like is the hard bottom because when you're walking on a hard surface it kinda sounds l
+    b193-4  | The inside sole was hard as the gym floor.
+    b232-1  | is so fit on my up foot but is confort so cushined very good color, the high is great .
+    b418-2  | You are bouncing on clouds!
+
+=== SUPPORT ===
+  FALSE ALARMS (5) - tagged support, but our label says otherwise:
+    r087-4  [matched 'ankle brace'] really: fit  | The fit was good until I tried to get my ankle brace in and then I found it unforgiving.
+    r099-1  [matched 'high top'] really: fit  | bad design, rear of shoe too low for a high top...
+    b109-1  [matched 'arch'] really: fit  | Shoe is really hard to get on unless you loosen the straps properly, once you foot is in, the t
+    b161-3  [matched 'high top'] really: no attribute  | Best quality high top I have found for him yet.
+    b335-1  [matched 'arch'] really: fit  | Shoe is really hard to get on unless you properly loosen the straps, once you foot is in, the t
+  MISSES (3) - really support, but no keyword matched:
+    b175-1  | Really great grip in the ankle, it doesn't let your foot go loose, no matter if the shoestring is tied hard or
+    b363-2  | Perfect height for ankles.
+    b364-3  | Lock down on the foot is excellent.
+
+=== DURABILITY ===
+  FALSE ALARMS (5) - tagged durability, but our label says otherwise:
+    r015-4  [matched 'lasts'] really: fit  | Funny that Nike insists on using slim-toe lasts (what they build the shoe on) since American fe
+    r086-5  [matched 'broke'] really: comfort  | At first they chaffed my ankles a little more than some other basketball sneakers I've had, but
+    b057-4  [matched 'falling apart'] really: no attribute  | The reviews on here were saying they were knockoffs and falling apart and cheap.
+    b236-3  [matched 'wear out'] really: no attribute  | I originally bought them to wear out everyday as my casual shoes, but decided to try them on-co
+    b364-2  [matched 'broken'] really: fit  | One foot fits slightly short in the toe box, but they aren't fully broken in yet.
+  MISSES (22) - really durability, but no keyword matched:
+    r013-2  | Inside stiching tears really easy.
+    r020-2  | Wear this as a work shoe I'm a beer stocker in a liquor store and they have kept up well, the material falls o
+    r028-1  | Cheapest Bball shoes I've ever worn.
+    r028-3  | Thin, and cheaply made.
+    r030-2  | This after 15-20 uses.
+    r039-5  | They have not scuffed or faded (still look the same as the day we got them, can't say the same about the smell
+
+=== COMFORT ===
+  FALSE ALARMS (6) - tagged comfort, but our label says otherwise:
+    r030-6  [matched 'uncomfortable'] really: fit  | Also a bit uncomfortable on the back of the heel.
+    r039-2  [matched 'all day'] really: no attribute  | That is saying a lot considering we shopped all day at local stores for basketball shoes & she 
+    r087-1  [matched 'comfortable'] really: no attribute  | All the reviews on Youtube said these were incredible comfortable basketball shoes.
+    b077-3  [matched 'comfortable'] really: cushioning  | They are nice but I won't buy them again because of the construction and lack of comfortable pa
+    b227-1  [matched 'comfort'] really: no attribute  | These are for a Christmas gift for my nephew, so I'm unable to review on fit & comfort.
+    b446-2  [matched 'all day'] really: no attribute  | I gave these shoes to him and he finally took of those darn house slippers he wore all the time
+  MISSES (31) - really comfort, but no keyword matched:
+    r034-4  | Can put some pressure when the fabric bends with your ankle but I am assuming this will alleviate as I wear it
+    r086-5  | At first they chaffed my ankles a little more than some other basketball sneakers I've had, but after I broke 
+    r087-3  | I found them very stiff and not at all flexible.
+    r091-1  | I like the look and feel of these shoes, the problem is with the back of the shoe which dips down I guess to a
+    b006-1  | I like this shoes ,fell soft as well as fit well ,
+    b014-1  | ExelentExcellent product very happy whitty it, Excellent cuality, and feet me perfect, is a nice buy and very 
+
+=== FIT ===
+  FALSE ALARMS (21) - tagged fit, but our label says otherwise:
+    r055-1  [matched 'large'] really: durability  | The tongue instantly ripped, it runs large, seems like a warped product that didn't pass qualit
+    r079-1  [matched 'size'] really: no attribute  | Wish I could get another pair in my size but these shoes are an old style and not available in 
+    r096-1  [matched 'size'] really: no attribute  | Thought this was size 15, but it was size 1.5...
+    r119-2  [matched 'width'] really: no attribute  | He has an average width foot.
+    b016-3  [matched 'fit'] really: looks  | He liked the style and would have kept them if they would have fit.
+    b057-3  [matched 'fit'] really: no attribute  | She pairs them with the Nike dry-fit sock but I would recommend you purchase the socks from dic
+  MISSES (22) - really fit, but no keyword matched:
+    r015-1  | Too slim.
+    r015-3  | Pushes pinky into other toes painfully.
+    r019-5  | No amount of adjusting the laces fixes the problem.
+    r030-5  | Feet just aren't shaped that way.
+    r030-6  | Also a bit uncomfortable on the back of the heel.
+    r034-2  | Gotta watch the heel, little big but that was the only spot.
+
+=== LOOKS ===
+  FALSE ALARMS (22) - tagged looks, but our label says otherwise:
+    r020-2  [matched 'look'] really: durability  | Wear this as a work shoe I'm a beer stocker in a liquor store and they have kept up well, the m
+    r037-1  [matched 'color'] really: no attribute  | I purchased these from a sporting goods store for my daughter in a color scheme not shown here 
+    r037-3  [matched 'color'] really: no attribute  | Finding basketball shoes for grade school aged girls is difficult if you want color schemes tai
+    r037-4  [matched 'colors'] really: no attribute  | We were really happy to find these Adidas at a great price in colors she liked.
+    r037-5  [matched 'colors'] really: no attribute  | I wish they offered the same colors on Amazon as we were able to find elsewhere.
+    r039-5  [matched 'look'] really: durability  | They have not scuffed or faded (still look the same as the day we got them, can't say the same 
+  MISSES (11) - really looks, but no keyword matched:
+    b005-1  | Awesome white shoes.
+    b099-1  | They were a darker gray but he loves them
+    b209-5  | perfect designed.
+    b220-3  | I wear them unlaced with jeans and they're almost too cool looking.
+    b227-2  | The shoe is amazing, exactly as pictured!
+    b298-2  | It is gray not black, very disappointing

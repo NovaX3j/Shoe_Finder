@@ -1,0 +1,21 @@
+# Python environment - recreate with: python -m venv .venv && pip install -r requirements.txt
+.venv/
+__pycache__/
+*.pyc
+
+# Data - too large for GitHub and the Amazon dataset is for research use only.
+# Download the raw files yourself (see README) and rebuild with the pipeline scripts.
+raw_data/
+cleaned_data/
+
+# Trained models - rebuilt by pipeline/step9_setfit_aspects.py
+models/
+
+# Run logs (the reports in results/ are kept)
+results/*_log.txt
+
+# Editor / OS clutter
+.idea/
+~$*
+Thumbs.db
+desktop.ini

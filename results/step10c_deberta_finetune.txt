@@ -1,0 +1,41 @@
+STEP 10c - DeBERTa FINE-TUNED ON OUR LABELS (2026-11-16 04:08)
+Practice stack: 2017 attribute mentions from 665 reviews, 5-fold cross-validation split by review (each mention graded by a model that never saw its review)
+Settings: lr 1e-05, 3 passes, batch 8, bf16, 8-bit AdamW
+
+--- Untrained (Step 10b wording) ---
+  Accuracy: 81%
+  positive  precision  90%  recall  89%  F1 0.89  (real: 1291)
+  negative  precision  81%  recall  81%  F1 0.81  (real: 551)
+  neutral   precision  22%  recall  24%  F1 0.23  (real: 175)
+  Average F1 over the 3 classes: 0.64
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1143        40       108
+    negative          59       448        44
+    neutral           71        62        42
+  Complaints caught: 81%
+
+--- Fine-tuned (Step 10c) ---
+  Accuracy: 90%
+  positive  precision  95%  recall  96%  F1 0.95  (real: 1291)
+  negative  precision  89%  recall  90%  F1 0.90  (real: 551)
+  neutral   precision  55%  recall  51%  F1 0.53  (real: 175)
+  Average F1 over the 3 classes: 0.79
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1233        22        36
+    negative          16       497        38
+    neutral           47        39        89
+  Complaints caught: 90%
+
+Accuracy per attribute (untrained -> fine-tuned):
+  traction     88% ->  93%  (103 mentions)
+  cushioning   70% ->  86%  (122 mentions)
+  support      80% ->  91%  (284 mentions)
+  durability   80% ->  87%  (282 mentions)
+  comfort      92% ->  95%  (370 mentions)
+  fit          74% ->  88%  (506 mentions)
+  looks        82% ->  91%  (350 mentions)
+
+VERDICT: fine-tuned is BETTER on average F1 (0.64 -> 0.79)
+Final model trained on all 2017 mentions in 322s, saved to C:\Users\ASUS\Desktop\Purdue\LaunchPad\models\step10c_deberta

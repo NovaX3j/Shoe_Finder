@@ -1,0 +1,32 @@
+STEP 9b - CUSHIONING: core words + specialist SetFit model + tuned cut-off
+Practice stack: 763 reviews, 5-fold cross-validation (split by review); 123 sentences mention cushioning
+
+method                 precision  recall     F1  recall (random)
+Keywords (Step 8)            76%     77%   0.77              70%
+Core words only              92%     64%   0.76              60%
+MPNet alone                  85%     69%   0.76              70%
+MPNet HYBRID                 84%     75%   0.79              70%
+BGE-large alone              86%     73%   0.79              80%
+BGE-large HYBRID             86%     76%   0.81              80%
+
+Tuned cut-offs: MPNet 0.1, BGE-large 0.9
+WINNER for cushioning: BGE-large HYBRID (F1 0.81 vs keywords 0.77)
+Note: the cut-off was chosen on these same practice results, so this is slightly optimistic. The exam stack (Step 12) gives the honest number.
+
+Remaining mistakes (BGE-large hybrid): false alarms 15, misses 29
+  FALSE ALARM r019-2 really: no attribute | I have been loving the Boost series, so was hoping this would be another great Adidas shoe.
+  FALSE ALARM r079-6 really: comfort | The inside cuff around the top of the ankle is thickly padded for added comfort.
+  FALSE ALARM b175-1 really: support, fit | Really great grip in the ankle, it doesn't let your foot go loose, no matter if the shoestring 
+  FALSE ALARM b191-2 really: durability | It's too thin.
+  FALSE ALARM b319-4 really: no attribute | Pair these up with a shoe cushion for the ultimate effect.
+  FALSE ALARM b453-2 really: support | This newer model that I've purchased are NOT the exact same as the previous ones but are still 
+  FALSE ALARM c117-8 really: no attribute | I'll still use the Barricades when I want something a little more responsive, but I sacrifice c
+  FALSE ALARM c181-6 really: no attribute | Oz' s Air-Pillow insloes in my shoes too.
+  MISS        r034-3 | Broke it in with just a few days of pickup.
+  MISS        b130-1 | The shoe fits,,but this is the worst basketball shoe Ive owned they have no grip on wood floors and no bo
+  MISS        b170-2 | The only thing I don't like is the hard bottom because when you're walking on a hard surface it kinda sou
+  MISS        b193-4 | The inside sole was hard as the gym floor.
+  MISS        b230-2 | At first we had a slightly tough time trying to get his foot in the shoe as the back of the heel is heavi
+  MISS        b316-2 | It DOES NOT have the full length zoom but only zoom in the heel.
+  MISS        c057-9 | Reebok's DMX Foam may have something to do with that.
+  MISS        c066-2 | Five months later air reserve on the right shoe popped.

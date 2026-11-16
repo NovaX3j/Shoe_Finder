@@ -46,6 +46,8 @@ def load(sheet_name):
 BATCHES = [
     (MASTER, {"vedant": load("vedant"), "claude": load("claude")}),
     (FOLDER / "label_reviews_batch2.jsonl", {"claude": load("claude_batch2")}),
+    # Batch 3 (c001..c937): Claude only - long reviews + every review with a rare-attribute word
+    (FOLDER / "label_reviews_batch3.jsonl", {"claude": load("claude_batch3")}),
 ]
 
 n_rows = 0

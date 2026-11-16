@@ -1,0 +1,26 @@
+STEP 9b - TRACTION: core words + specialist SetFit model + tuned cut-off
+Practice stack: 763 reviews, 5-fold cross-validation (split by review); 103 sentences mention traction
+
+method                 precision  recall     F1  recall (random)
+Keywords (Step 8)            76%     82%   0.79              75%
+Core words only              97%     73%   0.83              75%
+MPNet alone                  95%     78%   0.86              75%
+MPNet HYBRID                 98%     79%   0.87              75%
+BGE-large alone              95%     76%   0.84              75%
+BGE-large HYBRID             94%     78%   0.85              75%
+
+Tuned cut-offs: MPNet 0.55, BGE-large 0.1
+WINNER for traction: MPNet HYBRID (F1 0.87 vs keywords 0.79)
+Note: the cut-off was chosen on these same practice results, so this is slightly optimistic. The exam stack (Step 12) gives the honest number.
+
+Remaining mistakes (MPNet hybrid): false alarms 2, misses 22
+  FALSE ALARM b175-1 really: support, fit | Really great grip in the ankle, it doesn't let your foot go loose, no matter if the shoestring 
+  FALSE ALARM c474-5 really: no attribute | Reviewers had mentioned good traction and it's one of the reasons I chose this pair.
+  MISS        r065-2 | I know the floors get dirty and shoes tend to slip on them.
+  MISS        r065-3 | However, my son wasn't able to easily stop in these.
+  MISS        b027-2 | The tred/sole is like a giant pencil eraser.
+  MISS        b027-4 | I felt it was too gummy for my taste.
+  MISS        b064-4 | He was skating around a lot when kids in other brands of shoe were not.
+  MISS        c043-3 | As I have played on a few different styles so far and have found they respond great!
+  MISS        c043-4 | Which helps me keep up with those who can normally seem to stop and go so quick.
+  MISS        c120-11 | Her stop-&-go on the court is on point!

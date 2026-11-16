@@ -13,6 +13,7 @@ models/
 
 # Run logs (the reports in results/ are kept)
 results/*_log.txt
+results/step9b_logs/
 
 # Editor / OS clutter
 .idea/

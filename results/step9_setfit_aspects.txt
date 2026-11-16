@@ -1,0 +1,123 @@
+STEP 9 - FINDING THE ATTRIBUTE: practice stack, 295 reviews, 5-fold cross-validation (split by review)
+
+F1 per attribute (higher is better; 1.00 = perfect):
+attribute      Keywords (Step 8)      SetFit + MiniLM       SetFit + MPNet  real mentions
+traction                    0.84                 0.74                 0.74             52
+cushioning                  0.77                 0.09                 0.45             44
+support                     0.91                 0.60                 0.58             44
+durability                  0.58                 0.51                 0.73             41
+comfort                     0.80                 0.66                 0.77            103
+fit                         0.86                 0.85                 0.89            153
+looks                       0.82                 0.77                 0.83             86
+AVERAGE F1                  0.80                 0.60                 0.71
+
+Keywords (Step 8): precision / recall / recall on random reviews
+  traction      77% /   92% /   75%
+  cushioning    71% /   84% /   78%
+  support       89% /   93% /   80%
+  durability    79% /   46% /   33%
+  comfort       92% /   70% /   69%
+  fit           86% /   86% /   92%
+  looks         77% /   87% /   85%
+
+SetFit + MiniLM: precision / recall / recall on random reviews
+  traction      97% /   60% /   75%
+  cushioning   100% /    5% /   22%
+  support      100% /   43% /   20%
+  durability    83% /   37% /   50%
+  comfort       78% /   56% /   62%
+  fit           86% /   84% /   89%
+  looks         85% /   71% /   72%
+
+SetFit + MPNet: precision / recall / recall on random reviews
+  traction      97% /   60% /   75%
+  cushioning    93% /   30% /   33%
+  support      100% /   41% /   20%
+  durability    82% /   66% /   67%
+  comfort       81% /   73% /   79%
+  fit           89% /   89% /   92%
+  looks         83% /   84% /   85%
+
+WINNER: SetFit + MPNet (average F1 0.71 vs keywords 0.80)
+
+=== TRACTION (SetFit + MPNet) === false alarms 1, misses 21
+  FALSE ALARM r074-2 really: no attribute | Nevertheless, they do seem light and quick on the court.
+  MISS        r065-2 | I know the floors get dirty and shoes tend to slip on them.
+  MISS        r065-3 | However, my son wasn't able to easily stop in these.
+  MISS        b027-2 | The tred/sole is like a giant pencil eraser.
+  MISS        b027-4 | I felt it was too gummy for my taste.
+  MISS        b064-4 | He was skating around a lot when kids in other brands of shoe were not.
+  MISS        b067-2 | Nice feel and grip!
+
+=== CUSHIONING (SetFit + MPNet) === false alarms 1, misses 31
+  FALSE ALARM b319-4 really: no attribute | Pair these up with a shoe cushion for the ultimate effect.
+  MISS        r024-3 | They fit relatively well except for the fact they are hard as **** at the bottom of the shoe with no real
+  MISS        r034-3 | Broke it in with just a few days of pickup.
+  MISS        r056-1 | The over all best the Deiters I've ever owned (hightops)-the only complaint I have is the tongue is extre
+  MISS        r114-2 | The support is great but the cushion is so-so.
+  MISS        r119-5 | They appear well made and well padded.
+  MISS        b003-1 | the thick sole is great when doing high impact exercises
+
+=== SUPPORT (SetFit + MPNet) === false alarms 0, misses 26
+  MISS        r004-1 | Great fit, true to size, good support
+  MISS        r078-2 | They seem supple yet sturdy to protect her ankles.
+  MISS        r079-2 | I have had five pair of these as they are very comfortable and provide stability and great ankle support 
+  MISS        r079-4 | I was wearing a custom made ankle support in my left shoe until I found these and now I don't have to wea
+  MISS        r086-3 | Not a lot of air circulation for a basketball shoe, but they have been fine, durable, with decent support
+  MISS        r095-1 | no support uncomfortable after and hour.
+
+=== DURABILITY (SetFit + MPNet) === false alarms 6, misses 14
+  FALSE ALARM r065-2 really: traction | I know the floors get dirty and shoes tend to slip on them.
+  FALSE ALARM b027-2 really: traction | The tred/sole is like a giant pencil eraser.
+  FALSE ALARM b057-4 really: no attribute | The reviews on here were saying they were knockoffs and falling apart and cheap.
+  FALSE ALARM b071-4 really: no attribute | OK for short wear doing chores.
+  FALSE ALARM b193-5 really: comfort | Those few times wearing them to play ball has injured his feet and he continues to need ibus.
+  FALSE ALARM b343-4 really: no attribute | I'll update in a month of wear.
+  MISS        r028-1 | Cheapest Bball shoes I've ever worn.
+  MISS        r042-2 | My son is 6'6" plays JV and Vasity we can't have sneakers that peel apart on the court -egards!
+  MISS        r055-1 | The tongue instantly ripped, it runs large, seems like a warped product that didn't pass quality standard
+  MISS        r086-3 | Not a lot of air circulation for a basketball shoe, but they have been fine, durable, with decent support
+  MISS        b039-4 | It's too bad he outgrew them, but he wore then all last season.
+  MISS        b077-2 | The stitched in tongue is a very bad idea which I know is going to prematurely cause a problem in the sho
+
+=== COMFORT (SetFit + MPNet) === false alarms 18, misses 28
+  FALSE ALARM r015-3 really: fit | Pushes pinky into other toes painfully.
+  FALSE ALARM r030-6 really: fit | Also a bit uncomfortable on the back of the heel.
+  FALSE ALARM r087-1 really: no attribute | All the reviews on Youtube said these were incredible comfortable basketball shoes.
+  FALSE ALARM b027-4 really: traction | I felt it was too gummy for my taste.
+  FALSE ALARM b029-3 really: cushioning | Like walking on a cloud.
+  FALSE ALARM b047-1 really: no attribute | And JUST KEEP gettin COOLER..!!
+  MISS        r037-2 | They look great, fit as expected, and she reports them as being comfortable.
+  MISS        r079-2 | I have had five pair of these as they are very comfortable and provide stability and great ankle support 
+  MISS        r079-6 | The inside cuff around the top of the ankle is thickly padded for added comfort.
+  MISS        r091-1 | I like the look and feel of these shoes, the problem is with the back of the shoe which dips down I guess
+  MISS        r119-3 | they look great and my 5 year old was able to play basketball comfortably for 1 hour the 1 st day.
+  MISS        b006-1 | I like this shoes ,fell soft as well as fit well ,
+
+=== FIT (SetFit + MPNet) === false alarms 16, misses 17
+  FALSE ALARM r096-1 really: no attribute | Thought this was size 15, but it was size 1.5...
+  FALSE ALARM r119-2 really: no attribute | He has an average width foot.
+  FALSE ALARM b016-3 really: looks | He liked the style and would have kept them if they would have fit.
+  FALSE ALARM b057-3 really: no attribute | She pairs them with the Nike dry-fit sock but I would recommend you purchase the socks from dic
+  FALSE ALARM b137-1 really: no attribute | My husband orders his shoes in the same size always.
+  FALSE ALARM b163-4 really: comfort | It's a bit hard adjusting to a AND1 footbed as I'm used to Nike and Rebok but they're fine so f
+  MISS        r015-1 | Too slim.
+  MISS        r015-3 | Pushes pinky into other toes painfully.
+  MISS        r015-4 | Funny that Nike insists on using slim-toe lasts (what they build the shoe on) since American feet are get
+  MISS        r030-6 | Also a bit uncomfortable on the back of the heel.
+  MISS        r034-4 | Can put some pressure when the fabric bends with your ankle but I am assuming this will alleviate as I we
+  MISS        r056-1 | The over all best the Deiters I've ever owned (hightops)-the only complaint I have is the tongue is extre
+
+=== LOOKS (SetFit + MPNet) === false alarms 15, misses 14
+  FALSE ALARM r024-2 really: no attribute | I didn't expect a reflective sheer on the trim when I received them because it does not show in
+  FALSE ALARM r037-1 really: no attribute | I purchased these from a sporting goods store for my daughter in a color scheme not shown here 
+  FALSE ALARM r037-3 really: no attribute | Finding basketball shoes for grade school aged girls is difficult if you want color schemes tai
+  FALSE ALARM r037-4 really: no attribute | We were really happy to find these Adidas at a great price in colors she liked.
+  FALSE ALARM r037-5 really: no attribute | I wish they offered the same colors on Amazon as we were able to find elsewhere.
+  FALSE ALARM r045-3 really: no attribute | Iteam just as described !
+  MISS        r037-2 | They look great, fit as expected, and she reports them as being comfortable.
+  MISS        b005-1 | Awesome white shoes.
+  MISS        b074-1 | Awesome looking, Soft Leather, Size Runs normal, but Puma's  not a good fit for a person with "wide feet"
+  MISS        b085-4 | They are good fit and comfortable also stylish and good grip except when is wet surface..
+  MISS        b101-1 | Great support, excellent for outdoor basketball play, looks better than pictures, great protection, and g
+  MISS        b110-1 | These are really nice looking but are way too narrow and my grandson has a narrow foot and they squeeze h

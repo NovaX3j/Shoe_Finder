@@ -1,0 +1,14 @@
+STEP 9b 8-BIT SPEED TEST - BGE-large, attribute support, fold 1 (2026-11-16 03:09)
+
+Memory probe batch 32: OUT OF MEMORY
+Memory probe batch 16: OK, peak 5.46 GB of 7.69 GB allowed (optimizer: AdamW)
+
+                               batch 8 (real run)   batch 16 + 8-bit
+Training time for the round              49.6 min           36.2 min
+F1 specialist alone                         0.938              0.929
+F1 hybrid (+ core words)                    0.954              0.953
+Tuned cut-off                                0.05               1.01
+Same yes/no answer on 99.8% of the 612 held-out sentences (67 mention support)
+
+Speed-up: 1.37x  ->  BGE-large part of an attribute ~4.1 h -> ~3.0 h
+Note: one fold only (~600 sentences), so F1 differences of ~0.02 are within noise.

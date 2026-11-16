@@ -1,0 +1,71 @@
+STEP 10b - WHICH WORDING OF EACH ATTRIBUTE WORKS BEST FOR DeBERTa? (practice stack)
+
+Chosen by 'balanced' = average of complaints caught and praise caught
+
+attribute   wording                            accuracy  complaints caught  praise caught
+traction    traction                                88%        95% of  20     93% of  74   balanced  94%
+traction    grip                                    88%        90% of  20     93% of  74   balanced  92%
+traction    traction and grip on the court          77%        60% of  20     80% of  74   balanced  70%
+            -> chosen: 'traction'
+
+cushioning  cushioning                              70%        76% of  45     76% of  66   balanced  76%
+cushioning  cushion                                 71%        78% of  45     73% of  66   balanced  75%
+cushioning  cushioning and impact protection        68%        58% of  45     79% of  66   balanced  68%
+cushioning  softness of the sole                    72%        53% of  45     95% of  66   balanced  74%
+            -> chosen: 'cushioning'
+
+support     support                                 80%        75% of  51     84% of 212   balanced  79%
+support     ankle support                           74%        61% of  51     76% of 212   balanced  69%
+support     support and stability                   83%        65% of  51     90% of 212   balanced  77%
+support     lockdown                                26%        22% of  51     22% of 212   balanced  22%
+            -> chosen: 'support'
+
+durability  durability                              80%        89% of 111     84% of 132   balanced  87%
+durability  how long the shoe lasts                 61%        41% of 111     71% of 132   balanced  56%
+durability  durability and wear                     74%        71% of 111     87% of 132   balanced  79%
+            -> chosen: 'durability'
+
+comfort     comfort                                 81%        34% of  83    100% of 271   balanced  67%
+comfort     feel                                    92%        87% of  83     99% of 271   balanced  93%
+comfort     comfort and pain                        82%        63% of  83     91% of 271   balanced  77%
+comfort     how the shoe feels on the feet          78%        61% of  83     83% of 271   balanced  72%
+            -> chosen: 'feel'
+
+fit         fit                                     74%        76% of 209     89% of 236   balanced  82%
+fit         size                                    43%        47% of 209     31% of 236   balanced  39%
+fit         fit and sizing                          70%        61% of 209     88% of 236   balanced  74%
+fit         how the shoe fits                       65%        51% of 209     80% of 236   balanced  65%
+            -> chosen: 'fit'
+
+looks       looks                                   82%        88% of  32     86% of 300   balanced  87%
+looks       appearance                              79%        84% of  32     81% of 300   balanced  83%
+looks       style                                   70%        47% of  32     75% of 300   balanced  61%
+looks       color and design                        78%        62% of  32     82% of 300   balanced  72%
+            -> chosen: 'looks'
+
+=== All attributes together ===
+--- Step 10 (bare names) ---
+  Accuracy: 79%
+  positive  precision  87%  recall  89%  F1 0.88  (real: 1291)
+  negative  precision  81%  recall  73%  F1 0.77  (real: 551)
+  neutral   precision  21%  recall  23%  F1 0.22  (real: 175)
+  Average F1 over the 3 classes: 0.62
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1147        37       107
+    negative         100       404        47
+    neutral           77        57        41
+
+--- Step 10b (best wording each) ---
+  Accuracy: 81%
+  positive  precision  90%  recall  89%  F1 0.89  (real: 1291)
+  negative  precision  81%  recall  81%  F1 0.81  (real: 551)
+  neutral   precision  22%  recall  24%  F1 0.23  (real: 175)
+  Average F1 over the 3 classes: 0.64
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1143        40       108
+    negative          59       448        44
+    neutral           71        62        42
+
+Note: the wording was chosen on these same practice results, so this is slightly optimistic.

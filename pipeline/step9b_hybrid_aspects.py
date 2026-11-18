@@ -14,6 +14,7 @@ import numpy as np
 import torch
 from datasets import Dataset
 from setfit import SetFitModel, Trainer, TrainingArguments
+from setfit.trainer import BCSentenceTransformersTrainer
 from sklearn.model_selection import GroupKFold
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -50,7 +51,12 @@ CANDIDATES = {
 # Biggest batch that fits in the RTX 5070's 8 GB on the charger (measured 2026-11-14:
 # MPNet 32 -> 4.7 GB, ~3.2 min/specialist; BGE-large 8 -> 6.4 GB, ~15 min/specialist;
 # bigger batches overflowed the GPU memory). On battery, never more than 16.
-MAX_BATCH = {"MPNet": 32, "BGE-large": 8}
+# Update 2026-11-16 (Vedant approved, from step9b_8bit_test.py): BGE-large with the bitsandbytes
+# 8-bit AdamW optimizer fits batch 16 (5.46 GB worst case, batch 32 overflows) and trains 1.37x
+# faster with the same F1 (99.8% same answers). Used for durability, comfort, fit, looks;
+# traction/cushioning/support were trained earlier with batch 8 + normal AdamW. MPNet unchanged.
+MAX_BATCH = {"MPNet": 32, "BGE-large": 16}
+EIGHT_BIT = {"MPNet": False, "BGE-large": True}
 GPU_MEMORY_CAP = 0.9    # error out instead of spilling into system RAM (which crashed the driver once)
 # Longest sentence the models read, in word-pieces. Practice stack (763 reviews): median 14,
 # 99th percentile 47, max 141. At 64, only 10 of 3,057 sentences lose their ending.
@@ -95,6 +101,43 @@ def core_hits(sentence):
     return [int(any(p.search(s) for p in CORE_PATTERNS[a])) for a in ATTRS]
 
 
+# SetFit has no optimizer setting, so switch it to 8-bit AdamW by patching the point where it
+# hands its settings to the underlying trainer (only while EIGHT_BIT says so for that model).
+_use_8bit = False
+_orig_apply = BCSentenceTransformersTrainer._apply_training_arguments
+
+
+def _apply_maybe_8bit(self, args):
+    _orig_apply(self, args)
+    if _use_8bit:
+        self.args.optim = "adamw_bnb_8bit"
+
+
+BCSentenceTransformersTrainer._apply_training_arguments = _apply_maybe_8bit
+
+
+# Optional stop time (Vedant 2026-11-16: "as much as possible in the next 10 hours"):
+# STEP9B_DEADLINE="YYYY-MM-DD HH:MM" -> never START a step that would not finish before it.
+# Estimates = measured times + margin (MPNet round ~10 min, BGE-large 8-bit round ~36 min).
+ROUND_SECS = {"MPNet": 660, "BGE-large": 2400}
+FINAL_SECS = {"MPNet": 1000, "BGE-large": 3600}
+
+
+def too_late(secs, what):
+    # results/step9b_logs/deadline.txt (if present) overrides the env setting, so the stop time
+    # can be changed while a run is going (checked before every step).
+    f = RESULTS / "step9b_logs" / "deadline.txt"
+    dl = f.read_text(encoding="utf-8").strip() if f.exists() else os.environ.get("STEP9B_DEADLINE")
+    if not dl:
+        return False
+    deadline = time.mktime(time.strptime(dl, "%Y-%m-%d %H:%M"))
+    if time.time() + secs <= deadline:
+        return False
+    print(f"DEADLINE STOP: {what} (~{secs // 60} min) would not finish before {dl}. "
+          f"Everything finished so far is saved.", flush=True)
+    return True
+
+
 def batch_for(name, mode):
     return MAX_BATCH[name] if mode["max"] else min(16, MAX_BATCH[name])
 
@@ -110,6 +153,8 @@ def train_specialist(name, texts, labels, mode):
                              use_amp=mode["mixed_precision"], seed=SEED, report_to="none",
                              save_strategy="no", show_progress_bar=False)
     ds = Dataset.from_dict({"text": texts, "label": [int(x) for x in labels]})
+    global _use_8bit
+    _use_8bit = EIGHT_BIT[name]
     Trainer(model=model, args=args, train_dataset=ds).train()
     return model
 
@@ -174,6 +219,11 @@ def confidences(ckpt, name, attr, n):
 def run_attribute(attr):
     j = ATTRS.index(attr)
     print(f">>> step9b_hybrid_aspects.py - attribute: {attr} <<<", flush=True)
+    # Never fall back to the CPU silently (2026-11-17: ASUS "Optimized" mode had switched the
+    # NVIDIA GPU off on battery and it stayed off after plugging in -> run started on the CPU).
+    if not torch.cuda.is_available():
+        sys.exit("STOPPED: no NVIDIA GPU found (ASUS GPU mode Eco/Optimized on battery?). "
+                 "Set GPU mode to Standard in Armoury Crate (restart if needed), then re-run.")
     mode = gpu_mode()
     if torch.cuda.is_available():
         torch.cuda.set_per_process_memory_fraction(GPU_MEMORY_CAP)
@@ -188,8 +238,16 @@ def run_attribute(attr):
     ckpt = load_checkpoint()
     todo = [(n, k) for n in CANDIDATES for k in range(1, N_FOLDS + 1) if f"{n}|{k}|{attr}" not in ckpt]
     print(f"Training runs left for {attr}: {len(todo)} of {len(CANDIDATES) * N_FOLDS}", flush=True)
+    # Optional partial run (Vedant 2026-11-16): STEP9B_ONLY_MODEL=MPNet -> only that model's
+    # rounds, then stop. Finished rounds are in the checkpoint, so a normal run continues later.
+    only = os.environ.get("STEP9B_ONLY_MODEL")
+    if only:
+        todo = [t for t in todo if t[0] == only]
+        print(f"Partial run: only {only} rounds ({len(todo)}), then stop", flush=True)
     start = time.time()
     for i, (name, k) in enumerate(todo, 1):
+        if too_late(ROUND_SECS[name], f"{name} fold {k}"):
+            return
         tr, te = folds[k - 1]
         t0 = time.time()
         model = train_specialist(name, [texts[x] for x in tr], truth[tr], mode)
@@ -201,6 +259,10 @@ def run_attribute(attr):
         free_gpu()
         print(f"  [{i}/{len(todo)}] {name} fold {k} done in {time.time() - t0:.0f}s "
               f"(this session {(time.time() - start) / 60:.0f} min)", flush=True)
+    if only:
+        print(f"PARTIAL RUN FINISHED: {only} rounds for {attr} saved. Run again without "
+              f"STEP9B_ONLY_MODEL to continue with the remaining rounds.", flush=True)
+        return
 
     # 2) Compare: keywords, core words, each model alone, each model as a hybrid
     kw = np.array([1 if attr in tag(t) else 0 for t in texts])
@@ -246,6 +308,9 @@ def run_attribute(attr):
 
     # 3) Train the winner on the WHOLE practice stack and save it with its settings
     path = MODEL_DIR / attr
+    if too_late(FINAL_SECS[winner], f"final {winner} model"):
+        print("All rounds and the report are saved; a normal re-run only trains the final model.", flush=True)
+        return
     t0 = time.time()
     model = train_specialist(winner, texts, truth, mode)
     model.save_pretrained(str(path))

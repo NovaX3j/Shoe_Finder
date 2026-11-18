@@ -1,0 +1,32 @@
+STEP 9b - DURABILITY: core words + specialist SetFit model + tuned cut-off
+Practice stack: 763 reviews, 5-fold cross-validation (split by review); 282 sentences mention durability
+
+method                 precision  recall     F1  recall (random)
+Keywords (Step 8)            76%     55%   0.64              15%
+Core words only              94%     44%   0.60              15%
+MPNet alone                  83%     78%   0.80              92%
+MPNet HYBRID                 83%     81%   0.82              92%
+BGE-large alone              88%     74%   0.81              62%
+BGE-large HYBRID             88%     76%   0.81              62%
+
+Tuned cut-offs: MPNet 0.1, BGE-large 0.5
+WINNER for durability: MPNet HYBRID (F1 0.82 vs keywords 0.64)
+Note: the cut-off was chosen on these same practice results, so this is slightly optimistic. The exam stack (Step 12) gives the honest number.
+
+Remaining mistakes (MPNet hybrid): false alarms 48, misses 53
+  FALSE ALARM b057-4 really: no attribute | The reviews on here were saying they were knockoffs and falling apart and cheap.
+  FALSE ALARM b126-1 really: comfort | weird/flawed lacing system and squeaky, but pretty comfortable
+  FALSE ALARM b163-5 really: no attribute | I'm rather hopeful these will be a long-term winner, as the price can't be beat.
+  FALSE ALARM b248-1 really: looks | I love the look of the shoes but they are very noisy and squeaky.
+  FALSE ALARM c008-2 really: no attribute | Had a pair of puma but in 4 days the soles came off .
+  FALSE ALARM c032-3 really: no attribute | The nike sole wore out within a month.
+  FALSE ALARM c040-8 really: no attribute | In fact, they seem to dry out very quickly.
+  FALSE ALARM c057-2 really: no attribute | In fact the last pair of Nike I got started to come apart in less than a month.
+  MISS        r013-2 | Inside stiching tears really easy.
+  MISS        r028-1 | Cheapest Bball shoes I've ever worn.
+  MISS        r028-3 | Thin, and cheaply made.
+  MISS        r030-2 | This after 15-20 uses.
+  MISS        b039-4 | It's too bad he outgrew them, but he wore then all last season.
+  MISS        b085-2 | 6 months every day and they stay in one piece..
+  MISS        b107-3 | But they are soft, light and resistant.
+  MISS        b191-2 | It's too thin.

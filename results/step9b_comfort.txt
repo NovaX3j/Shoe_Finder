@@ -1,0 +1,32 @@
+STEP 9b - COMFORT: core words + specialist SetFit model + tuned cut-off
+Practice stack: 763 reviews, 5-fold cross-validation (split by review); 370 sentences mention comfort
+
+method                 precision  recall     F1  recall (random)
+Keywords (Step 8)            85%     72%   0.78              71%
+Core words only              95%     57%   0.72              67%
+MPNet alone                  87%     83%   0.85              82%
+MPNet HYBRID                 87%     84%   0.85              82%
+BGE-large alone              90%     79%   0.84              82%
+BGE-large HYBRID             90%     81%   0.85              84%
+
+Tuned cut-offs: MPNet 0.55, BGE-large 0.05
+WINNER for comfort: MPNet HYBRID (F1 0.85 vs keywords 0.78)
+Note: the cut-off was chosen on these same practice results, so this is slightly optimistic. The exam stack (Step 12) gives the honest number.
+
+Remaining mistakes (MPNet hybrid): false alarms 45, misses 61
+  FALSE ALARM r015-3 really: fit | Pushes pinky into other toes painfully.
+  FALSE ALARM r030-6 really: fit | Also a bit uncomfortable on the back of the heel.
+  FALSE ALARM r087-1 really: no attribute | All the reviews on Youtube said these were incredible comfortable basketball shoes.
+  FALSE ALARM b029-3 really: cushioning | Like walking on a cloud.
+  FALSE ALARM b045-1 really: traction, fit | My grandson uses these for bball and they have helped him so much - not slippery and have becom
+  FALSE ALARM b047-1 really: no attribute | And JUST KEEP gettin COOLER..!!
+  FALSE ALARM b067-2 really: traction | Nice feel and grip!
+  FALSE ALARM b077-3 really: cushioning | They are nice but I won't buy them again because of the construction and lack of comfortable pa
+  MISS        r034-3 | Broke it in with just a few days of pickup.
+  MISS        r079-4 | I was wearing a custom made ankle support in my left shoe until I found these and now I don't have to wea
+  MISS        r091-1 | I like the look and feel of these shoes, the problem is with the back of the shoe which dips down I guess
+  MISS        b039-2 | He has wide feet and is funny about textures and fits, but he loved wearing these.
+  MISS        b077-1 | The looks are great...the fit and feel of the materials---not so great.
+  MISS        b136-3 | Not a lot of give.
+  MISS        b136-4 | They will cede with time.
+  MISS        b137-3 | He can still wear them but after just a couple hours is more than ready to pull them off.

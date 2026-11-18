@@ -1,0 +1,32 @@
+STEP 9b - FIT: core words + specialist SetFit model + tuned cut-off
+Practice stack: 763 reviews, 5-fold cross-validation (split by review); 506 sentences mention fit
+
+method                 precision  recall     F1  recall (random)
+Keywords (Step 8)            76%     83%   0.80              94%
+Core words only              90%     61%   0.73              73%
+MPNet alone                  85%     90%   0.88              96%
+MPNet HYBRID                 84%     90%   0.87              96%
+BGE-large alone              88%     84%   0.86              94%
+BGE-large HYBRID             86%     86%   0.86              95%
+
+Tuned cut-offs: MPNet 0.6, BGE-large 0.05
+WINNER for fit: MPNet HYBRID (F1 0.87 vs keywords 0.80)
+Note: the cut-off was chosen on these same practice results, so this is slightly optimistic. The exam stack (Step 12) gives the honest number.
+
+Remaining mistakes (MPNet hybrid): false alarms 85, misses 50
+  FALSE ALARM r055-1 really: durability | The tongue instantly ripped, it runs large, seems like a warped product that didn't pass qualit
+  FALSE ALARM b016-3 really: looks | He liked the style and would have kept them if they would have fit.
+  FALSE ALARM b057-3 really: no attribute | She pairs them with the Nike dry-fit sock but I would recommend you purchase the socks from dic
+  FALSE ALARM b128-1 really: no attribute | I play basketball once or twice a week so I needed a pair of quality shoes but didn't want to h
+  FALSE ALARM b163-4 really: comfort | It's a bit hard adjusting to a AND1 footbed as I'm used to Nike and Rebok but they're fine so f
+  FALSE ALARM b189-1 really: traction | it is good, but alittle bi slippery and cant catch the floor well
+  FALSE ALARM b220-3 really: looks | I wear them unlaced with jeans and they're almost too cool looking.
+  FALSE ALARM b227-1 really: no attribute | These are for a Christmas gift for my nephew, so I'm unable to review on fit & comfort.
+  MISS        r015-2 | Not enough pinky toe room.
+  MISS        r015-3 | Pushes pinky into other toes painfully.
+  MISS        r015-4 | Funny that Nike insists on using slim-toe lasts (what they build the shoe on) since American feet are get
+  MISS        r030-5 | Feet just aren't shaped that way.
+  MISS        r030-6 | Also a bit uncomfortable on the back of the heel.
+  MISS        r034-2 | Gotta watch the heel, little big but that was the only spot.
+  MISS        r034-4 | Can put some pressure when the fabric bends with your ankle but I am assuming this will alleviate as I we
+  MISS        r056-1 | The over all best the Deiters I've ever owned (hightops)-the only complaint I have is the tongue is extre

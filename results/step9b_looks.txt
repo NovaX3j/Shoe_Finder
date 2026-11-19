@@ -1,0 +1,32 @@
+STEP 9b - LOOKS: core words + specialist SetFit model + tuned cut-off
+Practice stack: 763 reviews, 5-fold cross-validation (split by review); 350 sentences mention looks
+
+method                 precision  recall     F1  recall (random)
+Keywords (Step 8)            74%     74%   0.74              84%
+Core words only             100%     27%   0.42              37%
+MPNet alone                  88%     84%   0.86              89%
+MPNet HYBRID                 88%     85%   0.87              90%
+BGE-large alone              91%     81%   0.85              89%
+BGE-large HYBRID             89%     82%   0.86              89%
+
+Tuned cut-offs: MPNet 0.3, BGE-large 0.05
+WINNER for looks: MPNet HYBRID (F1 0.87 vs keywords 0.74)
+Note: the cut-off was chosen on these same practice results, so this is slightly optimistic. The exam stack (Step 12) gives the honest number.
+
+Remaining mistakes (MPNet hybrid): false alarms 39, misses 52
+  FALSE ALARM r024-2 really: no attribute | I didn't expect a reflective sheer on the trim when I received them because it does not show in
+  FALSE ALARM r039-5 really: durability | They have not scuffed or faded (still look the same as the day we got them, can't say the same 
+  FALSE ALARM r112-1 really: fit | Great quality great fit good price lots of compliments.
+  FALSE ALARM b012-1 really: no attribute | This is beautifully and functionally made well.
+  FALSE ALARM b107-1 really: no attribute | These tennis has very good finish, I like materials that were manufactured especially the sole.
+  FALSE ALARM b251-3 really: no attribute | Great attention to detail
+  FALSE ALARM b319-3 really: no attribute | I'm a tomboy with a tiny feminine flair, so I wore mine with capris, a blouse, and a cute kimon
+  FALSE ALARM b365-3 really: durability | The mixed material of suede/leather is a soft, moderately durable, and well-made design.
+  MISS        b094-2 | Would had preferred a different color as this was the only option for Prime and his size, but great other
+  MISS        b209-5 | perfect designed.
+  MISS        b298-1 | No support, no cushion and the color is not what it said it was.
+  MISS        c056-1 | Thank you adidas for bringing back old school style.
+  MISS        c057-6 | I really like the 3/4 top a lot.
+  MISS        c058-3 | Not pretty at all.
+  MISS        c077-5 | All my friends got a pair after they saw mine..
+  MISS        c130-2 | One certainly won't confuse their shoes with all the other ones like it in the locker room because these 

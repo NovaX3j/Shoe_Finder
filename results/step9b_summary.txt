@@ -1,0 +1,13 @@
+STEP 9b - SUMMARY: hybrid per attribute vs keywords
+Practice stack: 763 reviews, cross-validated
+
+attribute    keywords F1  core F1  hybrid F1  model / cut-off
+traction            0.79     0.83       0.87  MPNet / 0.55
+cushioning          0.77     0.76       0.79  MPNet / 0.1
+support             0.89     0.91       0.92  MPNet / 0.35
+durability          0.64     0.60       0.82  MPNet / 0.1
+comfort             0.78     0.72       0.85  MPNet / 0.55
+fit                 0.80     0.73       0.87  MPNet / 0.6
+looks               0.74     0.42       0.87  MPNet / 0.3
+AVERAGE             0.77     0.71       0.86
+(Step 9, one combined SetFit + MPNet model, scored 0.71)

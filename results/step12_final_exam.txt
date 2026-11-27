@@ -1,0 +1,61 @@
+STEP 12 - FINAL EXAM (2026-11-27 18:09)
+Exam stack: 3126 sentences, 767 reviews - never used for training or tuning.
+
+A. WHICH ATTRIBUTE? (F1 per attribute)
+attribute    real  keywords  9b final  9b precision 9b recall
+traction      100      0.82      0.90           95%       86%
+cushioning    134      0.77      0.79           85%       75%
+support       296      0.87      0.88           88%       87%
+durability    298      0.70      0.83           79%       86%
+comfort       412      0.78      0.84           84%       84%
+fit           452      0.79      0.85           79%       92%
+looks         357      0.79      0.88           87%       89%
+AVERAGE                0.79      0.85
+  95% range: keywords 0.77-0.81, 9b 0.84-0.87; 9b gain +0.07 (+0.05 to +0.08)
+  Practice stack (Step 9b, for comparison): keywords 0.77, 9b 0.86
+
+  Recall on the RANDOM reviews only (not picked for keywords): keywords 83%, 9b 92% (253 real mentions)
+
+B. GOOD OR BAD? (2049 real mentions; practice-stack cross-validation: untrained 0.64, 10c 0.79)
+ Star rating (4-5 good, 1-2 bad): accuracy 71%, average F1 0.48 (95% range 0.46-0.50)
+  positive  precision  77%  recall  95%  F1 0.85  (real: 1306)
+  negative  precision  89%  recall  36%  F1 0.51  (real: 568)
+  neutral   precision   8%  recall   9%  F1 0.08  (real: 175)
+  Average F1 over the 3 classes: 0.48
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1246        22        38
+    negative         221       204       143
+    neutral          156         4        15
+ Untrained DeBERTa (Step 10b): accuracy 80%, average F1 0.64 (95% range 0.62-0.66)
+  positive  precision  90%  recall  88%  F1 0.89  (real: 1306)
+  negative  precision  80%  recall  80%  F1 0.80  (real: 568)
+  neutral   precision  21%  recall  25%  F1 0.23  (real: 175)
+  Average F1 over the 3 classes: 0.64
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1150        40       116
+    negative          65       452        51
+    neutral           60        71        44
+ Fine-tuned DeBERTa (Step 10c, final): accuracy 90%, average F1 0.78 (95% range 0.76-0.80)
+  positive  precision  95%  recall  95%  F1 0.95  (real: 1306)
+  negative  precision  88%  recall  88%  F1 0.88  (real: 568)
+  neutral   precision  51%  recall  51%  F1 0.51  (real: 175)
+  Average F1 over the 3 classes: 0.78
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1247        21        38
+    negative          22       498        48
+    neutral           39        46        90
+
+C. WHOLE PIPELINE (what the website scores are built from)
+  Real good/bad mentions: 1874   counted by the pipeline: 1905
+  Precision 81% (counted AND real with the right sign), recall 82%, F1 0.82
+  Wrong sign (good counted as bad or the reverse): 30 of 1905 counted (2%)
+  traction    real   97  counted   88  precision  92%  recall  84%  F1 0.88
+  cushioning  real  125  counted  112  precision  85%  recall  76%  F1 0.80
+  support     real  270  counted  266  precision  85%  recall  83%  F1 0.84
+  durability  real  272  counted  278  precision  77%  recall  78%  F1 0.77
+  comfort     real  393  counted  392  precision  83%  recall  82%  F1 0.83
+  fit         real  386  counted  428  precision  75%  recall  83%  F1 0.79
+  looks       real  331  counted  341  precision  84%  recall  86%  F1 0.85

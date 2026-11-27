@@ -41,7 +41,17 @@ MODEL_OUT = h.DATA / "models" / "step9c_deberta_aspects"
 
 SMOKE = "--smoke" in sys.argv
 SEED = 42
-EPOCHS, LR, BATCH, MAX_LEN, WARMUP = 4, 1e-5, 16, 128, 0.1
+# MAX_LEN 64 = same as 9b (only 10 of 3,057 practice sentences are longer). First run (2026-11-19)
+# with 128 ran out of GPU memory, so 64 + gradient checkpointing (same results, ~25% slower, far
+# less memory) keep batch 16 safely inside 8 GB.
+# Run 2 (Vedant 2026-11-19, "retry 9c with the fixes"): run 1 (4 passes, lr 1e-5, batch 16)
+# never learned the rare attributes (traction/cushioning alone F1 0.00: always "no").
+# Fixes: (1) each attribute's rare "yes" examples weigh (no/yes) times more, capped at 20;
+# (2) the brand-new 7-answer output layer learns 5x faster than the pre-trained body;
+# (3) 6 passes; (4) batch 32 (run 1 used only 2.7 of 7.7 GB and ~30% of the GPU).
+EPOCHS, LR, LR_HEAD, BATCH, MAX_LEN, WARMUP = 6, 2e-5, 1e-4, 32, 64, 0.1
+POS_WEIGHT_CAP = 20
+GRAD_CHECKPOINT = True     # set by the memory probe: off if batch 32 fits without it (faster)
 
 
 def seed_all(s):
@@ -56,6 +66,8 @@ class Spotter:
             BASE_MODEL, num_labels=len(ATTRS), problem_type="multi_label_classification",
             id2label=dict(enumerate(ATTRS)), label2id={a: i for i, a in enumerate(ATTRS)},
             ignore_mismatched_sizes=True).to(device)    # fresh 7-answer head
+        if device == "cuda" and GRAD_CHECKPOINT:
+            self.model.gradient_checkpointing_enable()
 
     def encode(self, texts):
         return self.tok(texts, padding=True, truncation=True, max_length=MAX_LEN,
@@ -82,7 +94,13 @@ class Spotter:
             opt = torch.optim.AdamW([p for p in self.model.parameters() if p.requires_grad], lr=LR)
         else:
             import bitsandbytes as bnb
-            opt = bnb.optim.AdamW8bit(self.model.parameters(), lr=LR, weight_decay=0.01)
+            head = [p for n, p in self.model.named_parameters() if n.startswith("classifier")]
+            body = [p for n, p in self.model.named_parameters() if not n.startswith("classifier")]
+            opt = bnb.optim.AdamW8bit([{"params": body, "lr": LR}, {"params": head, "lr": LR_HEAD}],
+                                      weight_decay=0.01)
+        yes = np.asarray(y).sum(0)
+        pos_weight = torch.tensor(np.minimum((len(y) - yes) / np.maximum(yes, 1), POS_WEIGHT_CAP),
+                                  dtype=torch.float32, device=self.device)
         steps = EPOCHS * ((len(texts) + BATCH - 1) // BATCH)
         if max_steps:
             steps = min(steps, max_steps)
@@ -96,7 +114,7 @@ class Spotter:
                 target = torch.tensor(y[idx], dtype=torch.float32, device=self.device)
                 with self.bf16():
                     logits = self.model(**self.encode([texts[k] for k in idx])).logits.float()
-                loss = torch.nn.functional.binary_cross_entropy_with_logits(logits, target)
+                loss = torch.nn.functional.binary_cross_entropy_with_logits(logits, target, pos_weight=pos_weight)
                 loss.backward()
                 torch.nn.utils.clip_grad_norm_(self.model.parameters(), 1.0)
                 opt.step(); sched.step(); opt.zero_grad(set_to_none=True)
@@ -165,6 +183,9 @@ def main():
                 CHECKPOINT.write_text(json.dumps(ckpt))
             print(f"  round {k}/{len(folds)} done in {time.time() - t0:.0f}s "
                   f"(total {(time.time() - t_start) / 60:.0f} min)", flush=True)
+            cf, yt = np.array(ckpt[key]["conf"]), y[te]      # early warning: 0.00 = "always no" again
+            print("    this round, F1 alone: " + ", ".join(
+                f"{a} {f1_of(yt[:, j], cf[:, j] >= 0.5)[2]:.2f}" for j, a in enumerate(ATTRS)), flush=True)
         conf[ckpt[key]["idx"]] = np.array(ckpt[key]["conf"])
 
     # --- compare with 9b, attribute by attribute (same sentences, same folds) ---
@@ -172,7 +193,9 @@ def main():
     out = [f"STEP 9c - ONE FINE-TUNED DeBERTa-v3-large FOR ALL 7 ATTRIBUTES ({datetime.now():%Y-%m-%d %H:%M})",
            f"Practice stack: {len({r['review_id'] for r in practice})} reviews, {len(texts)} sentences, "
            f"same {len(folds)} folds as Step 9b (split by review). Exam stack untouched.",
-           f"Settings: lr {LR}, {EPOCHS} passes, batch {BATCH}, bf16, 8-bit AdamW\n",
+           f"Settings (run 2): lr {LR} (output layer {LR_HEAD}), {EPOCHS} passes, batch {BATCH}, "
+           f"rare-yes weighting (cap {POS_WEIGHT_CAP}), bf16, 8-bit AdamW. Run 1 (no weighting) is in "
+           f"step9c_deberta_aspects_run1.txt\n",
            f"{'attribute':11s} {'mentions':>8s} {'9c alone':>9s} {'9c hybrid':>10s} {'cut-off':>8s} "
            f"{'9b hybrid':>10s}  better"]
     cuts, f1s, winners = {}, {}, {}
@@ -209,7 +232,8 @@ def main():
             "core_words": {a: h.CORE_WORDS[a] for a in ATTRS},
             "rule": "attribute = yes if a core word matches, else sigmoid confidence >= cutoff",
             "cv_hybrid_f1": {a: round(f, 4) for a, f in f1s.items()},
-            "lr": LR, "epochs": EPOCHS, "batch": BATCH}, indent=2))
+            "lr": LR, "lr_head": LR_HEAD, "pos_weight_cap": POS_WEIGHT_CAP,
+            "epochs": EPOCHS, "batch": BATCH}, indent=2))
         m.free()
         out.append(f"\nFinal model trained on all {len(texts)} practice sentences in {time.time() - t0:.0f}s, "
                    f"saved to {MODEL_OUT}")

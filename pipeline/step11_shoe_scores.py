@@ -46,14 +46,18 @@ import numpy as np
 import torch
 
 DATA = h.DATA
-REVIEWS = DATA / "cleaned_data" / "step5_shoe_reviews.jsonl"
-MODELS = DATA / "cleaned_data" / "step6_model_groups.jsonl"
-APPROVED_KIDS = DATA / "scoring_reviews" / "kids_merges_approved.json"
+# "--data 2023" = Amazon Reviews 2023 (pipeline/step3_5_amazon2023.py), separate outputs
+DATASET = sys.argv[sys.argv.index("--data") + 1] if "--data" in sys.argv else "2018"
+SRC = DATA / "data2023" if DATASET == "2023" else DATA
+TAG = "_2023" if DATASET == "2023" else ""
+REVIEWS = SRC / "cleaned_data" / "step5_shoe_reviews.jsonl"
+MODELS = SRC / "cleaned_data" / "step6_model_groups.jsonl"
+APPROVED_KIDS = DATA / "scoring_reviews" / f"kids_merges_approved{TAG}.json"
 RESULTS = h.RESULTS
 CACHE = RESULTS / "step11_cache"
-OUT_JSON = RESULTS / "step11_shoe_scores.json"
-OUT_TXT = RESULTS / "step11_shoe_scores.txt"
-KIDS_PROPOSALS = RESULTS / "step11_kids_merge_proposals.txt"
+OUT_JSON = RESULTS / f"step11_shoe_scores{TAG}.json"
+OUT_TXT = RESULTS / f"step11_shoe_scores{TAG}.txt"
+KIDS_PROPOSALS = RESULTS / f"step11_kids_merge_proposals{TAG}.txt"
 SENTIMENT_DIR = DATA / "models" / "step10c_deberta"
 DEBERTA_9C_DIR = DATA / "models" / "step9c_deberta_aspects"
 
@@ -68,7 +72,7 @@ MIN_MENTIONS, MIN_REVIEWS = 5, 3
 # --- recommended defaults, NOT yet confirmed by Vedant (listed in the report) ---
 LIMITED_BELOW = 15         # "limited data" flag
 N_QUOTES, QUOTE_MAX_WORDS = 2, 25
-LOW, HIGH = None, None     # 0-10 end points; None = provisional 5th/95th percentile of shown shoes
+LOW, HIGH = None, None     # per-attribute 0-10 end points {attr: value}; None = provisional 5th/95th percentile
 YOUTH_WORDS = {"y", "gs", "ps", "td", "bg", "kid", "kids", "boys", "boy", "girls", "girl", "youth", "big",
                "little", "grade", "school", "toddler", "toddlers", "preschool", "junior", "jr", "infant"}
 
@@ -150,11 +154,30 @@ def merge_kids(models):
     return merge, len(proposals)
 
 
-def load_sentences(models, merge):
+def merge_same_name(models):
+    """Adult models whose cleaned display name and brand are identical are the same shoe split
+    over listings Step 6 did not join (e.g. two "adidas Light Em Up 2") -> pool their reviews
+    under the most-reviewed one (2026-11-27)."""
+    from phaseC1_export_basketball_json import clean_name
+    groups = defaultdict(list)
+    for mid, m in models.items():
+        if m["audience"] == "adult":
+            groups[(m["brand"].lower(), clean_name(m["name"], m["brand"]).lower())].append(mid)
+    canon = {}
+    for mids in groups.values():
+        if len(mids) > 1:
+            top = max(mids, key=lambda x: int(models[x]["n_reviews"]))
+            canon.update({x: top for x in mids if x != top})
+    return canon
+
+
+def load_sentences(models, merge, same_name=None):
+    same_name = same_name or {}
     """Deduplicated basketball reviews -> flat sentence list."""
     asin_model = {}
     for mid, m in models.items():
         target = merge.get(mid, mid if m["audience"] == "adult" else None)
+        target = same_name.get(target, target)
         if target:
             for a in m["asins"]:
                 asin_model[a] = target
@@ -322,27 +345,34 @@ def score_shoes(models, sents, reviews, yes, lab, conf, mention_idx):
 
     # 0-10 stretch (provisional end points unless LOW/HIGH are set)
     shown_pcts = [s["attributes"][a]["pct"] for s in shoes.values() for a in ATTRS if s["attributes"][a]["shown"]]
-    lo = LOW if LOW is not None else (float(np.percentile(shown_pcts, 5)) if shown_pcts else 0.5)
-    hi = HIGH if HIGH is not None else (float(np.percentile(shown_pcts, 95)) if shown_pcts else 1.0)
-    for s in shoes.values():
-        for a in ATTRS:
+    # Vedant 2026-11-27: a SEPARATE 0-10 scale per attribute (reviewers are far harsher on fit and
+    # durability than on looks, so one shared scale made every shoe "bad fit" and "great looks").
+    ends = {}
+    for a in ATTRS:
+        p = [s["attributes"][a]["pct"] for s in shoes.values() if s["attributes"][a]["shown"]]
+        lo = LOW[a] if LOW else (float(np.percentile(p, 5)) if p else 0.5)
+        hi = HIGH[a] if HIGH else (float(np.percentile(p, 95)) if p else 1.0)
+        ends[a] = (lo, hi)
+        for s in shoes.values():
             d = s["attributes"][a]
             d["score"] = round(float(np.clip((d["pct"] - lo) / max(1e-9, hi - lo), 0, 1) * 10), 1) if d["shown"] else None
-    return shoes, pooled, (lo, hi)
+    return shoes, pooled, ends
 
 
 def report(shoes, pooled, ends, stats):
     out = [f"STEP 11 - SHOE SCORES ({datetime.now():%Y-%m-%d %H:%M}){' SMOKE TEST' if SMOKE else ''}",
-           f"Aspect detector: Step {ASPECTS} | sentiment: Step 10c fine-tuned DeBERTa", ""]
+           f"Data: Amazon reviews {DATASET} | aspect detector: Step {ASPECTS} | sentiment: Step 10c fine-tuned DeBERTa", ""]
     out += [f"  {k}: {v}" for k, v in stats.items()]
-    out += ["", f"0-10 scale: {ends[0]:.1%} -> 0 and {ends[1]:.1%} -> 10 "
-            f"({'set by Vedant' if LOW is not None else 'PROVISIONAL: 5th/95th percentile of shown scores'})", "",
-            f"{'attribute':11s} {'avg % good':>10s} {'shoes shown':>11s} {'limited data':>12s}  score spread (10/50/90th pct)"]
+    out += ["", "0-10 scale: separate per attribute; % good mapped so the 'to 0' value -> 0 and 'to 10' value -> 10 "
+            f"({'set by Vedant' if LOW else 'PROVISIONAL: 5th/95th percentile of that attribute'})", "",
+            f"{'attribute':11s} {'avg % good':>10s} {'shoes shown':>11s} {'limited data':>12s} {'to 0':>6s} {'to 10':>6s}"
+            f"  score spread (10/50/90th pct)"]
     for a in ATTRS:
         sh = [s["attributes"][a] for s in shoes.values() if s["attributes"][a]["shown"]]
         sc = [d["score"] for d in sh]
         spread = "/".join(f"{np.percentile(sc, q):.1f}" for q in (10, 50, 90)) if sc else "-"
-        out.append(f"{a:11s} {pooled[a]:10.0%} {len(sh):11d} {sum(d['limited_data'] for d in sh):12d}  {spread}")
+        out.append(f"{a:11s} {pooled[a]:10.0%} {len(sh):11d} {sum(d['limited_data'] for d in sh):12d} "
+                   f"{ends[a][0]:6.0%} {ends[a][1]:6.0%}  {spread}")
     out.append("\nTop and bottom shoes per attribute (sanity check; most-reviewed shoes only where possible):")
     for a in ATTRS:
         sh = sorted(((s["attributes"][a]["score"], s["reviews"], s["name"][:70]) for s in shoes.values()
@@ -369,7 +399,8 @@ def main():
         torch.cuda.set_per_process_memory_fraction(h.GPU_MEMORY_CAP)
     models = load_models()
     merge, unmatched = merge_kids(models)
-    sents, reviews, dupes = load_sentences(models, merge)
+    same_name = merge_same_name(models)
+    sents, reviews, dupes = load_sentences(models, merge, same_name)
     texts = [s["text"] for s in sents]
     print(f"{len(reviews)} reviews ({dupes} duplicates skipped), {len(texts)} sentences, "
           f"{len({r['model_id'] for r in reviews})} shoe models", flush=True)
@@ -384,12 +415,13 @@ def main():
     stats = {"basketball reviews used": len(reviews), "duplicate reviews skipped": dupes,
              "sentences": len(texts), "attribute mentions": len(mention_idx),
              "shoe models": len(shoes), "kids models merged into adult": len(merge),
-             "kids models dropped (no approved match)": unmatched}
+             "kids models dropped (no approved match)": unmatched,
+             "same-name models merged (split listings)": len(same_name)}
     text = report(shoes, pooled, ends, stats)
     print("\n" + text, flush=True)
     if not SMOKE:
         OUT_JSON.write_text(json.dumps({"made": f"{datetime.now():%Y-%m-%d %H:%M}", "aspects": ASPECTS,
-                                        "scale": {"low": ends[0], "high": ends[1]}, "pooled_average": pooled,
+                                        "scale": {a: {"low": lo, "high": hi} for a, (lo, hi) in ends.items()}, "pooled_average": pooled,
                                         "shoes": shoes}, indent=1, ensure_ascii=False), encoding="utf-8")
         OUT_TXT.write_text(text, encoding="utf-8")
         print(f"\nSaved: {OUT_JSON}\n       {OUT_TXT}\n       {KIDS_PROPOSALS}", flush=True)

@@ -1,0 +1,19 @@
+STEP 9c - ONE FINE-TUNED DeBERTa-v3-large FOR ALL 7 ATTRIBUTES (2026-11-27 11:39)
+Practice stack: 763 reviews, 3057 sentences, same 5 folds as Step 9b (split by review). Exam stack untouched.
+Settings (run 2): lr 2e-05 (output layer 0.0001), 6 passes, batch 32, rare-yes weighting (cap 20), bf16, 8-bit AdamW. Run 1 (no weighting) is in step9c_deberta_aspects_run1.txt
+
+attribute   mentions  9c alone  9c hybrid  cut-off  9b hybrid  better
+traction         103      0.57       0.85     0.95       0.87  9b
+cushioning       122      0.44       0.76      OFF       0.79  9b
+support          284      0.69       0.91     0.95       0.92  9b
+durability       282      0.75       0.83      0.9       0.82  9c
+comfort          370      0.59       0.80      0.9       0.85  9b
+fit              506      0.80       0.84     0.65       0.87  9b
+looks            350      0.70       0.81      0.8       0.87  9b
+
+'9c hybrid' = core word OR DeBERTa confidence >= cut-off (same rule as 9b).
+Cut-offs were tuned on these same practice results (as in 9b), so both are slightly
+optimistic in the same way; the exam stack (Step 12) gives the honest numbers.
+Differences under ~0.01 F1 are treated as a tie.
+
+Final model trained on all 3057 practice sentences in 358s, saved to C:\Users\ASUS\Desktop\Purdue\LaunchPad\models\step9c_deberta_aspects

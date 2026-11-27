@@ -23,7 +23,13 @@ h1,h2,h3,.display{font-family:'Oswald',sans-serif; letter-spacing:.01em; margin:
 a{color:inherit;}
 header.top{display:flex; align-items:center; justify-content:space-between; padding:18px 28px; border-bottom:2px solid var(--green); position:sticky; top:env(safe-area-inset-top,0px); background:var(--paper); z-index:5;}
 header.top .brand{font-family:'Oswald',sans-serif; font-weight:700; font-size:1.3rem; color:var(--green); cursor:pointer;}
-:root[data-theme="dark"] header.top .brand, body:not([data-theme]) header.top .brand{}
+/* dark mode (manual or system): green text is unreadable on the dark background -> use gold */
+:root[data-theme="dark"] header.top .brand, :root[data-theme="dark"] .rating, :root[data-theme="dark"] .back-link{color:var(--gold);}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) header.top .brand, :root:not([data-theme="light"]) .rating,
+  :root:not([data-theme="light"]) .side .price-big, :root:not([data-theme="light"]) .back-link,
+  :root:not([data-theme="light"]) .src-list a, :root:not([data-theme="light"]) .buy-row a{color:var(--gold);}
+}
 main{max-width:1100px; margin:0 auto; padding:28px; overflow-x:hidden;}
 .view{display:none;}
 .view.active{display:block;}
@@ -84,6 +90,13 @@ input[type=range]{width:100%; accent-color:var(--gold);}
 .src-list{margin-top:14px; font-size:.82rem; line-height:1.6;}
 .src-list a, .buy-row a{color:var(--green-light);}
 :root[data-theme="dark"] .src-list a, :root[data-theme="dark"] .buy-row a{color:var(--gold);}
+.filters{display:flex; gap:10px; flex-wrap:wrap; margin:-6px 0 16px;}
+.filters input, .filters select{font:inherit; font-size:.9rem; padding:9px 12px; border:1px solid var(--line); background:var(--card); color:var(--ink); min-width:0;}
+.filters input{flex:1 1 260px;}
+.list-count{color:var(--muted); font-size:.82rem; margin:0 0 12px;}
+.shoe-meta{font-size:.74rem; color:var(--muted);}
+.tune-note{grid-column:1/-1; margin:0; font-size:.78rem; color:var(--muted);}
+.more-btn{display:block; margin:22px auto 0; background:var(--green); color:#fff; border:none; padding:11px 22px; font-family:'Oswald',sans-serif; font-size:.9rem; cursor:pointer;}
 footer.note{max-width:1100px; margin:10px auto 40px; padding:0 28px; color:var(--muted); font-size:.78rem;}
 </style>
 </head>
@@ -96,7 +109,7 @@ footer.note{max-width:1100px; margin:10px auto 40px; padding:0 28px; color:var(-
 
   <section class="view active" id="view-sports">
     <h1 class="display" style="font-size:2.1rem;">What are you playing?</h1>
-    <p class="intro">Pick a sport and we'll rank shoes by how well their real-world attributes — traction, support, cushioning, durability — match what that sport actually demands.</p>
+    <p class="intro">Pick a sport and we'll rank hundreds of shoes by how well their attributes — traction, cushioning, support, durability, comfort, fit and looks — match what you want. Every score is computed by machine learning from real customer reviews.</p>
     <div class="sport-grid" id="sportGrid"></div>
   </section>
 
@@ -108,8 +121,14 @@ footer.note{max-width:1100px; margin:10px auto 40px; padding:0 28px; color:var(-
       </div>
       <button class="tune-btn" onclick="toggleTune()">Tune attributes ▾</button>
     </div>
+    <div class="filters">
+      <input type="search" id="searchBox" placeholder="Search shoes (e.g. KD, Harden, Lockdown)" oninput="onSearch(this.value)">
+      <select id="brandFilter" onchange="onBrand(this.value)"></select>
+    </div>
     <div class="tune-panel" id="tunePanel"></div>
+    <p class="list-count" id="listCount"></p>
     <div class="shoe-list" id="shoeList"></div>
+    <button class="more-btn" id="moreBtn" onclick="showMore()">Show more shoes</button>
     <p class="method" id="methodNote"></p>
   </section>
 
@@ -119,263 +138,25 @@ footer.note{max-width:1100px; margin:10px auto 40px; padding:0 28px; color:var(-
   </section>
 
 </main>
-<footer class="note">Prices are list prices from the sources linked on each shoe and may have changed. Pictures are illustrations; save real photos in an images folder to replace them.</footer>
+<footer class="note">Scores are machine-learning estimates from Amazon customer reviews (Amazon Reviews 2023 research dataset, McAuley Lab, UCSD; reviews up to Sep 2023). Photos come from the product listings; a drawing is shown where a photo is unavailable.</footer>
 
+<script src="basketball.js"></script>
 <script>
-/* ---- Database: sport -> brand -> shoe -> {attributes, evidence, price, desc, sources} ----
-   Basketball scores are computed from RunRepeat lab data; volleyball scores are judged from written reviews.
-   A null attribute means "not rated" (the reviews say nothing about it). */
-const DB = {
- "basketball": {
-  "label": "Basketball",
-  "blurb": "Grip, cushioning, heel support and durability, measured in a lab.",
-  "attrs": {
-   "traction": "Traction",
-   "cushioning": "Cushioning",
-   "support": "Heel support",
-   "durability": "Durability"
-  },
-  "preset": {
-   "traction": 7,
-   "cushioning": 7,
-   "support": 8,
-   "durability": 6,
-   "price": 150
-  },
-  "method": "Scores are computed from RunRepeat's lab measurements: each value is scaled 0-10 between the lowest and highest result RunRepeat has recorded for any tested basketball shoe. Prices are RunRepeat's listed prices.",
-  "brands": {
-   "Nike": {
-    "KD 18": {
-     "attributes": {
-      "traction": 8.0,
-      "cushioning": 8.4,
-      "support": 7.5,
-      "durability": 6.3
-     },
-     "evidence": {
-      "traction": "Friction 0.89 on RunRepeat's grip test (tested range 0.49-0.99)",
-      "cushioning": "Heel shock absorption 115 SA (tested range 34-130)",
-      "support": "Heel counter stiffness 4/5 (tested range 1-5)",
-      "durability": "Outsole dent 1.2 mm (lower is better), toebox 3/5, heel padding 5/5"
-     },
-     "price": 155,
-     "desc": "Low-top built around grip: the strongest traction of the four. Heavier than average at 14.9 oz, and it fits narrow through the midfoot.",
-     "sources": [
-      [
-       "RunRepeat lab review",
-       "https://runrepeat.com/nike-kd-18"
-      ]
-     ]
-    },
-    "LeBron 23": {
-     "attributes": {
-      "traction": 5.6,
-      "cushioning": 8.1,
-      "support": 10.0,
-      "durability": 8.5
-     },
-     "evidence": {
-      "traction": "Friction 0.77 on RunRepeat's grip test (tested range 0.49-0.99)",
-      "cushioning": "Heel shock absorption 112 SA (tested range 34-130)",
-      "support": "Heel counter stiffness 5/5 (tested range 1-5)",
-      "durability": "Outsole dent 0.9 mm (lower is better), toebox 5/5, heel padding 5/5"
-     },
-     "price": 210,
-     "desc": "The most durable of the four, with a very stiff heel and strong energy return. It is heavy at 15.5 oz, has a low toebox, and costs the most.",
-     "sources": [
-      [
-       "RunRepeat lab review",
-       "https://runrepeat.com/nike-le-bron-23"
-      ]
-     ]
-    },
-    "Giannis Immortality 4": {
-     "attributes": {
-      "traction": 5.0,
-      "cushioning": 7.0,
-      "support": 10.0,
-      "durability": 5.8
-     },
-     "evidence": {
-      "traction": "Friction 0.74 on RunRepeat's grip test (tested range 0.49-0.99)",
-      "cushioning": "Heel shock absorption 101 SA (tested range 34-130)",
-      "support": "Heel counter stiffness 5/5 (tested range 1-5)",
-      "durability": "Outsole dent 1.5 mm (lower is better), toebox 3/5, heel padding 5/5"
-     },
-     "price": 85,
-     "desc": "The budget pick at $85 and the lightest here (12.6 oz). Very stable heel, but the outsole wore faster than the others in the lab scrape test.",
-     "sources": [
-      [
-       "RunRepeat lab review",
-       "https://runrepeat.com/nike-giannis-immortality-4"
-      ]
-     ]
-    }
-   },
-   "adidas": {
-    "Anthony Edwards 3": {
-     "attributes": {
-      "traction": 8.0,
-      "cushioning": 8.5,
-      "support": 10.0,
-      "durability": 6.2
-     },
-     "evidence": {
-      "traction": "Friction 0.89 on RunRepeat's grip test (tested range 0.49-0.99)",
-      "cushioning": "Heel shock absorption 116 SA (tested range 34-130)",
-      "support": "Heel counter stiffness 5/5 (tested range 1-5)",
-      "durability": "Outsole dent 0.8 mm (lower is better), toebox 5/5, heel padding 2/5"
-     },
-     "price": 130,
-     "desc": "Bouncy Hyperboost cushioning, top-tier grip and a stiff, contained fit that needs a break-in period. Heel padding durability was the weak spot.",
-     "sources": [
-      [
-       "RunRepeat lab review",
-       "https://runrepeat.com/adidas-anthony-edwards-3"
-      ]
-     ]
-    }
-   }
-  }
- },
- "volleyball": {
-  "label": "Volleyball",
-  "blurb": "Grip on indoor courts, landing cushioning, stability and lockdown.",
-  "attrs": {
-   "traction": "Traction",
-   "cushioning": "Landing cushioning",
-   "lateral": "Lateral support",
-   "durability": "Durability"
-  },
-  "preset": {
-   "traction": 8,
-   "cushioning": 7,
-   "lateral": 8,
-   "durability": 6,
-   "price": 130
-  },
-  "method": "No lab data is published for volleyball shoes, so these 0-10 scores are our judgment of what reviewers wrote (quotes shown on each shoe). 9 = superlative praise, 8 = clearly positive, 7 = modestly positive, 5-6 = average or mixed, 3-4 = a named weakness. Where reviewers say nothing, the attribute is left unrated.",
-  "brands": {
-   "Mizuno": {
-    "Wave Momentum 3": {
-     "attributes": {
-      "traction": 8,
-      "cushioning": 5,
-      "lateral": 8,
-      "durability": null
-     },
-     "evidence": {
-      "traction": "\"Mizuno always has great traction\" (Weartesters); \"Traction is excellent\", loses a little grip when dusty (VolleyballVault)",
-      "cushioning": "\"isn't the softest foam\" and heavier players should \"opt for something with a little more cushioning\" (Weartesters)",
-      "lateral": "\"the stability got a major upgrade\", \"added a better heel-lock\" (Weartesters); improved lockdown and stability (VolleyballVault)",
-      "durability": "Not rated: the reviews don't say"
-     },
-     "price": 155,
-     "desc": "The lightest shoe in VolleyballVault's list, with excellent grip and a stable, locked-in heel. Firmer cushioning, so heavier players may want more padding.",
-     "sources": [
-      [
-       "Weartesters review (price $155, Feb 2024)",
-       "https://weartesters.com/mizuno-wave-momentum-3-performance-review/"
-      ],
-      [
-       "VolleyballVault guide",
-       "https://volleyballvault.com/best-volleyball-shoes/"
-      ]
-     ]
-    }
-   },
-   "ASICS": {
-    "Sky Elite FF MT 3": {
-     "attributes": {
-      "traction": 9,
-      "cushioning": 8,
-      "lateral": 9,
-      "durability": null
-     },
-     "evidence": {
-      "traction": "\"Best grip on this list for clean courts\" (VolleyballVault)",
-      "cushioning": "\"FLYTEFOAM cushioning is plush but still responsive\" (VolleyballVault)",
-      "lateral": "\"Outstanding heel lockdown\"; mid-top collar \"provides ankle support without restricting movement\" (VolleyballVault)",
-      "durability": "Not rated: the review gives no durability verdict"
-     },
-     "price": 150,
-     "desc": "Mid-top with the best grip on clean courts in VolleyballVault's list and outstanding heel lockdown. The most expensive shoe on that list.",
-     "sources": [
-      [
-       "VolleyballVault guide",
-       "https://volleyballvault.com/best-volleyball-shoes/"
-      ],
-      [
-       "ASICS US page (list price $150.00)",
-       "https://www.asics.com/us/en-us/sky-elite-ff-mt-3/p/1052A087-960.html"
-      ]
-     ]
-    },
-    "Gel-Rocket 12": {
-     "attributes": {
-      "traction": 7,
-      "cushioning": 7,
-      "lateral": 7,
-      "durability": 5
-     },
-     "evidence": {
-      "traction": "\"dependable grip for side-to-side movement and directional changes\" (VolleyballVault)",
-      "cushioning": "\"GEL technology gives better shock absorption than the price suggests\" (VolleyballVault)",
-      "lateral": "\"solid stability for regular indoor play\" (VolleyballVault)",
-      "durability": "\"Average durability, this is a seasonal shoe, not a long-term investment\" (VolleyballVault)"
-     },
-     "price": 89.95,
-     "desc": "The budget option: gel cushioning and solid stability for the price, but average durability and not ideal for wider feet.",
-     "sources": [
-      [
-       "VolleyballVault guide",
-       "https://volleyballvault.com/best-volleyball-shoes/"
-      ],
-      [
-       "ALS retailer page (list price $89.95)",
-       "https://www.als.com/asics-gelrocket-12-volleyball-shoe-womens-10605282/p"
-      ]
-     ]
-    }
-   },
-   "Nike": {
-    "Hyperset 2": {
-     "attributes": {
-      "traction": 8,
-      "cushioning": 8,
-      "lateral": 8,
-      "durability": 6
-     },
-     "evidence": {
-      "traction": "\"the traction performs exceptionally well\" but needs wiping on dusty courts (Weartesters); \"Reliable traction across court types\" (VolleyballVault)",
-      "cushioning": "\"impressed with how nice the React felt for impact protection\" (Weartesters); \"Excellent React + Zoom Air cushioning combo\" (VolleyballVault)",
-      "lateral": "\"your foot is comfortably locked into place\" (Weartesters); \"Great lockdown\" (VolleyballVault)",
-      "durability": "\"Durability could become a concern on rough surfaces\" (Weartesters); \"durable rubber compound\" (VolleyballVault)"
-     },
-     "price": 135,
-     "desc": "React foam plus Zoom Air gives a springy, well-cushioned ride with a locked-in fit. Stock insoles are thin, and the outsole is not meant for outdoor courts.",
-     "sources": [
-      [
-       "Weartesters review (price $135, 2024)",
-       "https://weartesters.com/nike-hyperset-2-review/"
-      ],
-      [
-       "VolleyballVault guide",
-       "https://volleyballvault.com/best-volleyball-shoes/"
-      ]
-     ]
-    }
-   }
-  }
- }
-};
+/* ---- Database: window.SHOE_DB from basketball.js (made by pipeline/phaseC1_export_basketball_json.py)
+   sport -> brand -> shoe -> {attributes (0-10 or null), evidence, reviews, desc, images, sources}.
+   null = not enough reviews about that attribute to give a score. */
+const DB = window.SHOE_DB || {};
+const PAGE = 48;
+let state = { sport:null, shoe:null, weights:{}, query:'', brand:'', shown:PAGE, list:[], scrollY:0 };
 
-let state = { sport:null, shoe:null, weights:{} };
+function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function countShoes(sport){ return Object.values(sport.brands).reduce((n,b)=>n+Object.keys(b).length,0); }
 
 function initSportGrid(){
   const grid = document.getElementById('sportGrid');
+  if(!Object.keys(DB).length){ grid.innerHTML = '<p class="intro">Could not load basketball.js - keep it in the same folder as this page.</p>'; return; }
   grid.innerHTML = Object.entries(DB).map(([key,s])=>
-    `<div class="sport-card" onclick="openSport('${key}')"><h3>${s.label}</h3><p>${s.blurb}</p></div>`
+    `<div class="sport-card" onclick="openSport('${key}')"><h3>${esc(s.label)}</h3><p>${esc(s.blurb)}</p><p><strong>${countShoes(s)} shoes</strong></p></div>`
   ).join('');
 }
 
@@ -386,50 +167,56 @@ function showView(id){
 }
 function showSportPicker(){ state.sport=null; showView('view-sports'); }
 function goBack(){ state.shoe ? returnToListing() : showSportPicker(); }
-function returnToListing(){ state.shoe=null; showView('view-listing'); }
+function returnToListing(){ state.shoe=null; showView('view-listing'); window.scrollTo(0, state.scrollY); }
 
 function openSport(key){
   state.sport = key;
   state.weights = Object.assign({}, DB[key].preset);
+  state.query = ''; state.brand = ''; state.shown = PAGE;
   document.getElementById('listingTitle').textContent = DB[key].label + ' shoes';
   document.getElementById('methodNote').textContent = DB[key].method;
   buildTunePanel();
+  buildFilters();
   renderListing();
   showView('view-listing');
 }
 
 function buildTunePanel(){
   const sport = DB[state.sport];
-  const panel = document.getElementById('tunePanel');
   const fields = Object.entries(sport.attrs).map(([k,label])=>`
     <div class="tune-field">
-      <div class="valrow"><label>${label}</label><span id="val-${k}">${state.weights[k]}</span></div>
+      <div class="valrow"><label>${esc(label)}</label><span id="val-${k}">${state.weights[k]}</span></div>
       <input type="range" min="0" max="10" value="${state.weights[k]}" oninput="updateWeight('${k}',this.value)">
     </div>`).join('');
-  const priceField = `
-    <div class="tune-field">
-      <div class="valrow"><label>Target price ($)</label><span id="val-price">${state.weights.price}</span></div>
-      <input type="range" min="40" max="220" step="10" value="${state.weights.price}" oninput="updateWeight('price',this.value)">
-    </div>`;
-  panel.innerHTML = fields + priceField;
+  document.getElementById('tunePanel').innerHTML = fields +
+    `<p class="tune-note">Set what matters to you. Shoes are ordered by how close their scores are to these values (only attributes a shoe has a score for are compared).</p>`;
 }
 function updateWeight(key,val){
   state.weights[key] = Number(val);
   document.getElementById('val-'+key).textContent = val;
+  state.shown = PAGE;
   renderListing();
 }
 function toggleTune(){ document.getElementById('tunePanel').classList.toggle('open'); }
 
-function fmtPrice(p){ return '$' + (Number.isInteger(p) ? p : p.toFixed(2)); }
+function buildFilters(){
+  const brands = Object.entries(DB[state.sport].brands).sort((a,b)=>Object.keys(b[1]).length-Object.keys(a[1]).length);
+  document.getElementById('brandFilter').innerHTML = `<option value="">All brands</option>` +
+    brands.map(([b,v])=>`<option value="${esc(b)}">${esc(b)} (${Object.keys(v).length})</option>`).join('');
+  document.getElementById('searchBox').value = '';
+}
+function onSearch(v){ state.query = v.trim().toLowerCase(); state.shown = PAGE; renderListing(); }
+function onBrand(v){ state.brand = v; state.shown = PAGE; renderListing(); }
+function showMore(){ state.shown += PAGE; renderListing(); }
+
 function allShoes(sportKey){
-  const sport = DB[sportKey];
   const out=[];
-  Object.entries(sport.brands).forEach(([brand,shoes])=>{
+  Object.entries(DB[sportKey].brands).forEach(([brand,shoes])=>{
     Object.entries(shoes).forEach(([name,data])=> out.push({brand,name,...data}));
   });
   return out;
 }
-// Only attributes that actually have a score (null = reviewers said nothing)
+// Only attributes that actually have a score (null = not enough reviews)
 function ratedKeys(shoe, attrKeys){
   return attrKeys.filter(k=> shoe.attributes[k] !== null && shoe.attributes[k] !== undefined);
 }
@@ -439,26 +226,14 @@ function overallRating(shoe, attrKeys){
 }
 function closeness(shoe, weights, attrKeys){
   const keys = ratedKeys(shoe, attrKeys);   // compare only on attributes this shoe has a score for
-  // Build the two points as plain arrays of numbers (price scaled down to match attribute range)
-  const target = keys.map(k=>weights[k]).concat([weights.price/10]);
-  const point  = keys.map(k=>shoe.attributes[k]).concat([shoe.price/10]);
-
-  // Distance from the origin (0,0,...,0) to the target point
-  const dOrigin = Math.sqrt(target.reduce((sum,v)=>sum+v*v,0));
-
-  // Distance from the target point to this shoe's point
-  const dDiff = Math.sqrt(target.reduce((sum,v,i)=>sum+Math.pow(v-point[i],2),0));
-
-  // Express the gap as a percentage of how far the target itself is from the origin
-  return dOrigin===0 ? 0 : (dDiff/dOrigin)*100; // lower % = closer match
+  const target = keys.map(k=>weights[k]);
+  const point  = keys.map(k=>shoe.attributes[k]);
+  const dOrigin = Math.sqrt(target.reduce((sum,v)=>sum+v*v,0));                       // target's distance from 0
+  const dDiff = Math.sqrt(target.reduce((sum,v,i)=>sum+Math.pow(v-point[i],2),0));    // shoe's distance from target
+  return dOrigin===0 ? 0 : (dDiff/dOrigin)*100;  // lower % = closer match
 }
 
-// ---- Pictures ----
-// Real photos: save images/<brand>-<shoe>-1.jpg, -2.jpg, -3.jpg (example: images/nike-kd-18-1.jpg).
-// Any picture that is missing is replaced by a drawn illustration, so every shoe always has pictures.
-function slug(text){ return text.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
-function imagePaths(brand, name){ return [1,2,3].map(i=>'images/'+slug(brand+' '+name)+'-'+i+'.jpg'); }
-
+// ---- Pictures: the listing's own photos; a drawn shoe if a photo is missing or fails to load ----
 function shoeArt(label, variant){
   let x = 2166136261; for(const c of label){ x ^= c.charCodeAt(0); x = Math.imul(x, 16777619); }
   const h = ((x >>> 0) % 360 + variant*70) % 360;
@@ -477,11 +252,14 @@ function shoeArt(label, variant){
   </g></g></svg>`;
   return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
 }
-// Called when a photo file is missing: swap in the drawing (variant = which of the 3 pictures)
 function photoFallback(img){
   if(img.dataset.art) return;
   img.dataset.art = '1';
   img.src = shoeArt(img.alt, Number(img.dataset.v || 0));
+}
+function photosOf(s){ return (s.images && s.images.length) ? s.images : [null, null, null]; }
+function imgTag(src, alt, v, attrs){
+  return `<img src="${src ? esc(src) : shoeArt(alt, v)}" alt="${esc(alt)}" data-v="${v}" ${attrs||''} onerror="photoFallback(this)">`;
 }
 function selectPhoto(el){
   const main = document.getElementById('mainPhoto');
@@ -492,64 +270,72 @@ function selectPhoto(el){
 }
 
 function renderListing(){
-  const sport = DB[state.sport];
-  const attrKeys = Object.keys(sport.attrs);
-  let shoes = allShoes(state.sport);
+  const attrKeys = Object.keys(DB[state.sport].attrs);
+  let shoes = allShoes(state.sport).filter(s =>
+    (!state.brand || s.brand === state.brand) &&
+    (!state.query || (s.brand + ' ' + s.name).toLowerCase().includes(state.query)));
   shoes.forEach(s=> s._dist = closeness(s, state.weights, attrKeys));
   shoes.sort((a,b)=>a._dist-b._dist);
-  const list = document.getElementById('shoeList');
-  list.innerHTML = shoes.map(s=>{
-    const rating = overallRating(s, attrKeys).toFixed(1);
-    return `<div class="shoe-card" onclick="openShoe('${state.sport}','${s.brand}','${s.name.replace(/'/g,"\\'")}')">
-      <div class="shoe-photo"><img src="${imagePaths(s.brand,s.name)[0]}" alt="${s.brand} ${s.name}" data-v="0" onerror="photoFallback(this)"></div>
+  state.list = shoes;
+  const visible = shoes.slice(0, state.shown);
+  document.getElementById('listCount').textContent =
+    shoes.length ? `Showing ${visible.length} of ${shoes.length} shoes, closest match first` : 'No shoes match your search.';
+  document.getElementById('shoeList').innerHTML = visible.map((s,i)=>{
+    const n = ratedKeys(s, attrKeys).length;
+    const desc = s.desc.length > 130 ? s.desc.slice(0,127) + '...' : s.desc;
+    return `<div class="shoe-card" onclick="openShoe(${i})">
+      <div class="shoe-photo">${imgTag(photosOf(s)[0], s.brand + ' ' + s.name, 0, 'loading="lazy"')}</div>
       <div class="shoe-card-body">
-        <div class="shoe-name">${s.name}</div>
-        <div class="shoe-brand">${s.brand}</div>
-        <div class="rating">${rating}<span> / 10 overall</span></div>
-        <div class="price">${fmtPrice(s.price)}</div>
-        <div class="shoe-desc">${s.desc}</div>
+        <div class="shoe-name">${esc(s.name)}</div>
+        <div class="shoe-brand">${esc(s.brand)}</div>
+        <div class="rating">${overallRating(s, attrKeys).toFixed(1)}<span> / 10 overall</span></div>
+        <div class="shoe-meta">${n} of ${attrKeys.length} attributes scored &middot; ${s.reviews} reviews</div>
+        <div class="shoe-desc">${esc(desc)}</div>
       </div>
     </div>`;
   }).join('');
+  document.getElementById('moreBtn').style.display = shoes.length > state.shown ? 'block' : 'none';
 }
 
-function openShoe(sportKey,brand,name){
-  state.shoe = {sportKey,brand,name};
-  const data = DB[sportKey].brands[brand][name];
-  const sport = DB[sportKey];
-  const grid = document.getElementById('detailGrid');
-  const paths = imagePaths(brand,name);
-  const thumbs = paths.map((p,i)=>`<img class="${i===0?'active':''}" src="${p}" alt="${brand} ${name}" data-v="${i}" onclick="selectPhoto(this)" onerror="photoFallback(this)">`).join('');
+function openShoe(i){
+  const data = state.list[i];
+  const {brand, name} = data;
+  state.shoe = {brand, name};
+  state.scrollY = window.scrollY;
+  const sport = DB[state.sport];
+  const attrKeys = Object.keys(sport.attrs);
+  const photos = photosOf(data);
+  const thumbs = photos.map((p,j)=>imgTag(p, brand + ' ' + name, j, `class="${j===0?'active':''}" onclick="selectPhoto(this)"`)).join('');
   const attrRows = Object.entries(sport.attrs).map(([k,label])=>{
     const v = data.attributes[k];
     const bar = (v===null || v===undefined)
-      ? `<div class="attr-bar"></div><span class="unrated">Not rated</span>`
+      ? `<div class="attr-bar"></div><span class="unrated">Not enough reviews</span>`
       : `<div class="attr-bar"><i style="width:${v*10}%"></i></div><span>${v}/10</span>`;
-    return `<div class="attr-row"><span>${label}</span>${bar}</div><div class="evidence">${data.evidence[k]}</div>`;
+    return `<div class="attr-row"><span>${esc(label)}</span>${bar}</div><div class="evidence">${esc(data.evidence[k])}</div>`;
   }).join('');
-  const q = encodeURIComponent(brand+' '+name);
-  const stores = [['Amazon','https://www.amazon.com/s?k='+q],['Google Shopping','https://www.google.com/search?tbm=shop&q='+q]];
-  const buyRows = stores.map(([site,url])=>`<div class="buy-row"><a href="${url}" target="_blank" rel="noopener">${site}</a><span>Search results</span></div>`).join('');
-  const sources = data.sources.map(([label,url])=>`<a href="${url}" target="_blank" rel="noopener">${label}</a>`).join('<br>');
-  grid.innerHTML = `
+  const q = encodeURIComponent(brand + ' ' + name + ' basketball shoe');
+  const links = [...data.sources, ['Search Google Shopping', 'https://www.google.com/search?tbm=shop&q=' + q]];
+  const linkRows = links.map(([label,url])=>`<div class="buy-row"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a></div>`).join('');
+  document.getElementById('detailGrid').innerHTML = `
     <div>
-      <div class="gallery-main"><img id="mainPhoto" src="${paths[0]}" alt="${brand} ${name}" data-v="0" onerror="photoFallback(this)"></div>
+      <div class="gallery-main">${imgTag(photos[0], brand + ' ' + name, 0, 'id="mainPhoto"')}</div>
       <div class="gallery-thumbs">${thumbs}</div>
     </div>
     <div>
       <h3 style="margin-bottom:10px;">Attributes</h3>
       ${attrRows}
-      <h3 style="margin:22px 0 10px;">Where to buy</h3>
-      ${buyRows}
+      <h3 style="margin:22px 0 10px;">Find it online</h3>
+      ${linkRows}
     </div>
     <div class="side">
-      <h2>${name}</h2>
-      <div class="brand-tag">${brand} &middot; ${sport.label}</div>
-      <div class="price-big">${fmtPrice(data.price)}</div>
-      <p>${data.desc}</p>
-      <div class="src-list"><strong>Sources</strong><br>${sources}</div>
+      <h2>${esc(name)}</h2>
+      <div class="brand-tag">${esc(brand)} &middot; ${esc(sport.label)}</div>
+      <div class="price-big">${overallRating(data, attrKeys).toFixed(1)} <span class="unrated">/ 10 overall</span></div>
+      <p>Based on ${data.reviews} Amazon reviews; ${ratedKeys(data, attrKeys).length} of ${attrKeys.length} attributes have enough reviews to score.</p>
+      <p>${esc(data.desc)}</p>
     </div>`;
   showView('view-detail');
+  window.scrollTo(0, 0);
 }
 
 initSportGrid();

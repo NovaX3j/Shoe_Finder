@@ -1,0 +1,119 @@
+KIDS -> ADULT MERGE PROPOSALS (nothing here is used until approved)
+To approve, put pairs in kids_merges_approved.json as {"<kids model_id>": "<adult model_id>"}.
+Kids models merged by exact name: 23; not merged: 56 (868 reviews)
+
+ 133 reviews  basketball|New Balance|kids|kb82 y
+              -> no candidate found (dropped)
+  66 reviews  basketball|Nike|kids|6 hustle team
+              -> no candidate found (dropped)
+  52 reviews  basketball|Nike|kids|12 lebron soldier
+              -> no candidate found (dropped)
+  47 reviews  basketball|Nike|kids|1 air force mid
+              -> candidate: basketball|Nike|adult|1 air force  (27 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid  (24 reviews)
+  44 reviews  basketball|Nike|kids|7 hustle team
+              -> no candidate found (dropped)
+  32 reviews  basketball|Adidas|kids|2 cut level lvl mid next nxt spd speed
+              -> no candidate found (dropped)
+  32 reviews  basketball|AND1|kids|2 master mid
+              -> candidate: basketball|AND1|adult|2 master  (10 reviews)
+  30 reviews  basketball|Nike|kids|air max step stutter
+              -> no candidate found (dropped)
+  22 reviews  basketball|Adidas|kids|high j ten
+              -> candidate: basketball|Adidas|adult|high ten  (59 reviews)
+  19 reviews  basketball|Nike|kids|1 air force low
+              -> candidate: basketball|Nike|adult|1 air force  (27 reviews)
+              -> candidate: basketball|Nike|adult|1 air force jewel low  (8 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan low  (7 reviews)
+  19 reviews  basketball|Nike|kids|8 hustle team
+              -> no candidate found (dropped)
+  17 reviews  basketball|Fila|kids|2 revenge
+              -> no candidate found (dropped)
+  14 reviews  basketball|New Balance|kids|907
+              -> no candidate found (dropped)
+  13 reviews  basketball|Reebok|kids|clean shot
+              -> no candidate found (dropped)
+  13 reviews  basketball|AND1|kids|mid unbreakable
+              -> no candidate found (dropped)
+  12 reviews  basketball|Fila|kids|2 flex jump
+              -> no candidate found (dropped)
+  12 reviews  basketball|Adidas|kids|animal height hoops inf mid
+              -> no candidate found (dropped)
+  11 reviews  basketball|Fila|kids|6 clutch
+              -> no candidate found (dropped)
+  11 reviews  basketball|Under Armour|kids|2.5 curry
+              -> no candidate found (dropped)
+  10 reviews  basketball|Adidas|kids|low supercup
+              -> no candidate found (dropped)
+  10 reviews  basketball|Nike|kids|4 air jordan retro
+              -> no candidate found (dropped)
+  10 reviews  basketball|Nike|kids|air jordan spizike stealth
+              -> candidate: basketball|Nike|adult|air jordan spizike  (5 reviews)
+  10 reviews  basketball|Adidas|kids|high ten yoda
+              -> candidate: basketball|Adidas|adult|high ten  (59 reviews)
+  10 reviews  basketball|Reebok|kids|court own
+              -> no candidate found (dropped)
+  10 reviews  basketball|Adidas|kids|5 boost j rose
+              -> candidate: basketball|Adidas|adult|5 boost rose  (51 reviews)
+   9 reviews  basketball|Fila|kids|change game
+              -> no candidate found (dropped)
+   9 reviews  basketball|Skechers|kids|95775l hoopz
+              -> no candidate found (dropped)
+   9 reviews  basketball|Nike|kids|6 game hustle team
+              -> no candidate found (dropped)
+   9 reviews  basketball|Adidas|kids|bb9tis
+              -> no candidate found (dropped)
+   8 reviews  basketball|Nike|kids|7 hustle low team
+              -> no candidate found (dropped)
+   8 reviews  basketball|Reebok|kids|profury zignano
+              -> no candidate found (dropped)
+   8 reviews  basketball|Reebok|kids|1 baseline
+              -> no candidate found (dropped)
+   8 reviews  basketball|Nike|kids|23 flight jordan
+              -> no candidate found (dropped)
+   8 reviews  basketball|Nike|kids|3 5 kd trey
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|borough court mid print
+              -> candidate: basketball|Nike|adult|borough court mid  (15 reviews)
+   7 reviews  basketball|Reebok|kids|future pro zig
+              -> no candidate found (dropped)
+   7 reviews  basketball|Reebok|kids|pro rise sublite
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|2 kyrie
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|23 formula jordan
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|7 air durant easter kd kevin max
+              -> no candidate found (dropped)
+   6 reviews  basketball|Reebok|kids|of pace play
+              -> no candidate found (dropped)
+   6 reviews  basketball|Adidas|kids|commander lt
+              -> no candidate found (dropped)
+   6 reviews  basketball|Nike|kids|45 837024 flight gg high ip jordan
+              -> no candidate found (dropped)
+   6 reviews  basketball|Nike|kids|5 air jordan retro
+              -> no candidate found (dropped)
+   6 reviews  basketball|Reebok|kids|7 buckets
+              -> no candidate found (dropped)
+   6 reviews  basketball|Reebok|kids|clean rubber shot
+              -> no candidate found (dropped)
+   6 reviews  basketball|Under Armour|kids|2 torch
+              -> no candidate found (dropped)
+   6 reviews  basketball|Nike|kids|2 step stutter
+              -> candidate: basketball|Nike|adult|2 air max step stutter  (29 reviews)
+   6 reviews  basketball|Nike|kids|1 air jordan leather mid
+              -> candidate: basketball|Nike|adult|1 air jordan mid  (24 reviews)
+   6 reviews  basketball|Adidas|kids|crazy team
+              -> no candidate found (dropped)
+   6 reviews  basketball|Hawkwell|kids|casual hawkwell outdoor
+              -> no candidate found (dropped)
+   5 reviews  basketball|Fila|kids|dls slam
+              -> no candidate found (dropped)
+   5 reviews  basketball|Adidas|kids|bb low superstar
+              -> no candidate found (dropped)
+   5 reviews  basketball|Reebok|kids|hoops zigkick
+              -> no candidate found (dropped)
+   5 reviews  basketball|Nike|kids|a doubt without
+              -> no candidate found (dropped)
+   5 reviews  basketball|Nike|kids|8 air jordan retro
+              -> candidate: basketball|Nike|adult|8 air jordan leather phoenix retro  (5 reviews)

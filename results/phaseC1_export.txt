@@ -1,0 +1,49 @@
+PHASE C1 - basketball.json export (2026-11-27 16:55)
+Shoe models scored in Step 11: 3625 -> on the website: 296
+Removed: fewer than 3 attributes scored 2793, keyword-stuffed (running/fashion/...) 449, kids 77, generic title 10
+
+Brands: Adidas 101, Nike 79, Under Armour 26, Reebok 23, Fila 14, AND1 11, LI-NING 11, Converse 6, Puma 4, Champion 3, Ektio 3, New Balance 3, Beita 2, 3N2 1, ASHION 1
+Shoes with images: 296
+Attributes scored per shoe: 3: 114, 4: 84, 5: 45, 6: 30, 7: 23
+
+Name clean-up examples (display name <- listing title):
+  3N2           Reaction Referee for Men               <- 3N2 Reaction Basketball Referee Shoes for Men, Patent Black Leather Ba
+  AND1          AND 1 Rocket 4.0                       <- AND 1 Men's Rocket 4.0 Basketball Shoe
+  Adidas        Crazy 1                                <- adidas Crazy 1 Mens Basketball Shoes
+  Adidas        Own The Game 2.0                       <- adidas Men's Own The Game 2.0 Basketball Shoe
+  Adidas        Rise up 2                              <- adidas Men's Rise up 2 Basketball Shoe
+  Adidas        Dual Threat 2017                       <- adidas Dual Threat 2017 Shoe - Men's Basketball
+  Adidas        Pro Bounce 2019                        <- adidas Men's Pro Bounce 2019 Basketball Shoe
+  Adidas        Superstar 2G Ultra                     <- adidas Men's Superstar 2G Ultra Basketball Shoe
+  Adidas        Harden B/E 3                           <- adidas Men's Harden B/E 3 Basketball Shoe
+  Adidas        D Rose 4                               <- adidas Performance Men's D Rose 4 Basketball Shoe
+  Adidas        Dame 7 Extply                          <- adidas Unisex-Adult Dame 7 Extply Basketball Shoe
+  Adidas        Bbadidas Raleigh Lifestyle             <- adidas NEO Men's Bbadidas Raleigh Lifestyle Basketball Sneaker
+  Adidas        Cf Refresh Mid                         <- adidas Men's Cf Refresh Mid Basketball Shoe
+  Adidas        Cloudfoam Thunder Mid                  <- adidas Performance Men's Cloudfoam Thunder Mid Basketball Shoe
+  Adidas        Entrap Mid                             <- adidas Men's Entrap Mid Basketball Shoe
+  Adidas        Postmove Mid                           <- adidas Men's Postmove Mid Basketball Shoe
+  Adidas        Streetfire                             <- adidas Men's Streetfire Basketball Shoe
+  British Knights Kings Sl Low Classic                   <- British Knights Men's Kings Sl Low Classic Basketball Sneaker
+  Converse      Chuck Taylor All Star Ox               <- Converse Unisex Chuck Taylor All Star Ox Basketball Shoe
+  Fila          Slam 12C                               <- Fila Men's Slam 12C Basketball Shoe
+  Fila          The Cage                               <- Fila Men's The Cage Basketball Shoe
+  Knicy         Non-Slip                               <- Knicy Women's Non-Slip Basketball Shoes - Breathable High-Top Colorblo
+  LI-NING       Wow 9 Series Wade Men Professional Boo <- LI-NING Wow 9 Series Wade Men Professional Basketball Shoes Boom Techn
+  New Balance   BB891                                  <- New Balance BB891 Performance Basketball Shoe
+  Nike          Air 1 Mid                              <- Jordan Nike Mens Air 1 Mid Basketball Shoe White/Black
+  Nike          Air Force 180 Men Black Sport          <- Nike Air Force 180 Men Basketball Shoes Black Sport Royal/Varsity Red/
+  Nike          Kyrie Flytrap II                       <- Nike Men's Kyrie Flytrap II Basketball Shoes (7.5, Black/Red)
+  Nike          Zoom Hyperrev 2016                     <- Nike Men's Zoom Hyperrev 2016 Basketball Shoe
+  Nike          SC-3                                   <- Jordan Nike Men's SC-3 Basketball Shoes
+  Nike          Air Visi Pro V NBK US                  <- Nike Mens Air Visi Pro V NBK Basketball Shoe (11 D(M) US, Black/Anthra
+  Nike          KD 8 Purple                            <- Nike Men's KD 8 Basketball Shoes Purple 749375-535 (10.5)
+  Nike          Air Mavin Low Ankle-High               <- Nike Men's Air Mavin Low Ankle-High Basketball Shoe
+  Nike          Air Versitile Nubuck                   <- NIKE Men's Air Versitile Nubuck Basketball Shoes
+  Nike          Ebernon Low                            <- Nike Men's Ebernon Low Basketball Shoe
+  Nike          Kobe Mamba Instinct                    <- Nike Kobe Mamba Instinct Mens Basketball Shoes
+  Puma          Triple                                 <- PUMA Men's Triple Basketball Shoe
+  Reebok        BB 4600 Mid                            <- Reebok Men's BB 4600 Mid Basketball Shoe
+  Reebok        BB4700 Mid                             <- Reebok Footwear Mens BB4700 Mid Basketball Shoe
+  Reebok        Shaqnosis OG                           <- Reebok Men's Shaqnosis OG Basketball Shoe
+  Under Armour  Jet 2019                               <- Under Armour Men's Jet 2019 Basketball Shoe

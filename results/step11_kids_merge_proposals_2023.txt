@@ -1,0 +1,1864 @@
+KIDS -> ADULT MERGE PROPOSALS (nothing here is used until approved)
+To approve, put pairs in kids_merges_approved_2023.json as {"<kids model_id>": "<adult model_id>"}.
+Kids models merged by exact name: 150; not merged: 806 (6715 reviews)
+
+ 781 reviews  basketball|WETIKE|kids|breathable durable lightweight non slip vibrant wetike
+              -> no candidate found (dropped)
+ 419 reviews  basketball|Under Armour|kids|2019 child jet
+              -> candidate: basketball|Under Armour|adult|2019 jet  (186 reviews)
+ 344 reviews  basketball|ASHION|kids|ashion mid non slip sport trainer
+              -> candidate: basketball|ASHION|adult|air ashion athletics mid non running slip sport trainer  (18 reviews)
+ 293 reviews  basketball|AND1|kids|1 7 court mid showout to
+              -> no candidate found (dropped)
+ 259 reviews  basketball|JMFCHI|kids|and durable high jmfchi non running secure slip sports
+              -> no candidate found (dropped)
+ 254 reviews  basketball|Daclay|kids|casual running sports spring
+              -> no candidate found (dropped)
+ 210 reviews  basketball|VITUOFLY|kids|air comfortable cushion durable mid non outdoor running slip sports training vituofly
+              -> no candidate found (dropped)
+ 178 reviews  basketball|DREAM PAIRS|kids|dream high pairs
+              -> no candidate found (dropped)
+ 176 reviews  basketball|GUBARUN|kids|gubarun nonslip running sports
+              -> no candidate found (dropped)
+ 110 reviews  basketball|Under Armour|kids|2018 child jet
+              -> no candidate found (dropped)
+  88 reviews  basketball|ASHION|kids|ashion high non slip trainers
+              -> no candidate found (dropped)
+  85 reviews  basketball|RIMICK|kids|casual lightweight rimick running tennis walking
+              -> no candidate found (dropped)
+  70 reviews  basketball|Under Armour|kids|6 child lockdown
+              -> no candidate found (dropped)
+  67 reviews  basketball|Under Armour|kids|21 child jet
+              -> no candidate found (dropped)
+  66 reviews  basketball|AND1|kids|1 3 7 court mid takeoff to
+              -> no candidate found (dropped)
+  65 reviews  basketball|Under Armour|kids|4 child lockdown
+              -> candidate: basketball|Under Armour|adult|4 lockdown  (299 reviews)
+  65 reviews  basketball|Under Armour|kids|2017 child jet
+              -> candidate: basketball|Under Armour|adult|2017 jet  (22 reviews)
+  64 reviews  basketball|Adidas|kids|high j ten
+              -> candidate: basketball|Adidas|adult|high ten  (54 reviews)
+  63 reviews  basketball|New Balance|kids|kb82 y
+              -> no candidate found (dropped)
+  63 reviews  basketball|Under Armour|kids|5 child lockdown
+              -> candidate: basketball|Under Armour|adult|5 lockdown  (254 reviews)
+  58 reviews  basketball|Under Armour|kids|4 5 drive
+              -> no candidate found (dropped)
+  57 reviews  basketball|ASHION|kids|ashion breathable comfort high non slip trainers
+              -> candidate: basketball|ASHION|adult|ashion breathable high lightweight non running slip sport trainers  (9 reviews)
+  56 reviews  basketball|Nike|kids|7 hustle team
+              -> no candidate found (dropped)
+  40 reviews  basketball|Under Armour|kids|child launch
+              -> no candidate found (dropped)
+  39 reviews  basketball|Hawkwell|kids|casual hawkwell outdoor
+              -> no candidate found (dropped)
+  39 reviews  basketball|Nike|kids|child hustle quick team
+              -> no candidate found (dropped)
+  37 reviews  basketball|Daclay|kids|and breathable casual daclay running soft soled sports
+              -> no candidate found (dropped)
+  35 reviews  basketball|Nike|kids|6 hustle team
+              -> no candidate found (dropped)
+  33 reviews  basketball|WELRUNG|kids|fly high jogging lightweight running weaving welrung
+              -> candidate: basketball|WELRUNG|adult|fly high jogging lightweight running sports tennis unisexs weaving welrung  (50 reviews)
+  33 reviews  basketball|Adidas|kids|3 5 child cross em
+              -> no candidate found (dropped)
+  32 reviews  basketball|Adidas|kids|pro vision
+              -> candidate: basketball|Adidas|adult|pro synthetic vision  (2 reviews)
+  32 reviews  basketball|AND1|kids|mid unbreakable
+              -> no candidate found (dropped)
+  31 reviews  basketball|ZOOGS|kids|and high toddlers zoogs
+              -> no candidate found (dropped)
+  30 reviews  basketball|Adidas|kids|2 cf fashion i superstar
+              -> no candidate found (dropped)
+  28 reviews  basketball|GEERX|kids|ankle dino geerx high non protection slip sport
+              -> no candidate found (dropped)
+  27 reviews  basketball|Nike|kids|17 bq5594 lebron
+              -> no candidate found (dropped)
+  27 reviews  basketball|Under Armour|kids|2018 jet
+              -> no candidate found (dropped)
+  26 reviews  basketball|Adidas|kids|2 cut level light lvl mid next nxt spd speed
+              -> no candidate found (dropped)
+  26 reviews  basketball|AND1|kids|11 7 court mid slam to
+              -> no candidate found (dropped)
+  26 reviews  basketball|Nike|kids|1 air gg high jordan retro
+              -> candidate: basketball|Nike|adult|1 air high jordan nouv retro  (46 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan retro  (4 reviews)
+              -> candidate: basketball|Nike|adult|1 air anti gravity high jordan retro  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air high jordan retro ultra  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air high jordan olympic retro  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air chicago high jordan leather retro  (1 reviews)
+  26 reviews  basketball|AND1|kids|typhoon
+              -> no candidate found (dropped)
+  26 reviews  basketball|Nike|kids|2 flight jordan origin
+              -> candidate: basketball|Nike|adult|2 flight jordan origin standar  (5 reviews)
+              -> candidate: basketball|Nike|adult|2 flight jordan runner  (1 reviews)
+              -> candidate: basketball|Nike|adult|2 flight jordan mist origin  (1 reviews)
+  24 reviews  basketball|Nike|kids|9 child hustle team
+              -> no candidate found (dropped)
+  24 reviews  basketball|AND1|kids|11 7 court low slam to
+              -> no candidate found (dropped)
+  23 reviews  basketball|Nike|kids|3 causal flytrap kyrie
+              -> candidate: basketball|Nike|adult|3 flytrap kyrie  (8 reviews)
+  21 reviews  basketball|Reebok|kids|clean shot
+              -> no candidate found (dropped)
+  21 reviews  basketball|Socviis|kids|air athletics fashion rose running sport tennis trainer
+              -> candidate: basketball|Socviis|adult|air athletics fashion running socviis sport tennis trainer  (706 reviews)
+  21 reviews  basketball|Fila|kids|2 revenge
+              -> no candidate found (dropped)
+  20 reviews  basketball|Under Armour|kids|100 3022114 7 curry
+              -> no candidate found (dropped)
+  19 reviews  basketball|New Balance|kids|907
+              -> no candidate found (dropped)
+  19 reviews  basketball|Nike|kids|d10 hustle team
+              -> no candidate found (dropped)
+  19 reviews  basketball|WETIKE|kids|breathable casual comfortable culture elastic fashion high non slip sole tennis
+              -> no candidate found (dropped)
+  19 reviews  basketball|brooman|kids|brooman high running sports
+              -> no candidate found (dropped)
+  19 reviews  basketball|DREAM PAIRS|kids|breathable dream fashion pairs sports
+              -> no candidate found (dropped)
+  19 reviews  basketball|MEI NIAN GUAN|kids|guan mei nian on running slip tennis walking
+              -> no candidate found (dropped)
+  18 reviews  basketball|Skechers|kids|95775l hoopz
+              -> no candidate found (dropped)
+  17 reviews  basketball|Under Armour|kids|1 3 3zer0 sc
+              -> no candidate found (dropped)
+  16 reviews  basketball|Fila|kids|2 flex jump
+              -> no candidate found (dropped)
+  16 reviews  basketball|Under Armour|kids|bb child zone
+              -> no candidate found (dropped)
+  16 reviews  basketball|Nike|kids|aura jordan max se
+              -> candidate: basketball|Nike|adult|air aura jordan max  (1 reviews)
+  16 reviews  basketball|Nike|kids|312 air jordan legacy
+              -> candidate: basketball|Nike|adult|312 air jordan legacy low trainers  (1 reviews)
+  15 reviews  basketball|WZRUISEN|kids|breathable casual childrens fashion mesh running sports trend wzruisen
+              -> no candidate found (dropped)
+  14 reviews  basketball|Adidas|kids|5 boost j rose
+              -> candidate: basketball|Adidas|adult|5 boost rose  (121 reviews)
+  14 reviews  basketball|Reebok|kids|profury zignano
+              -> no candidate found (dropped)
+  14 reviews  basketball|Nike|kids|2 flytrap kyrie racer
+              -> candidate: basketball|Nike|adult|2 flytrap kyrie  (7 reviews)
+              -> candidate: basketball|Nike|adult|2 flytrap kyrie light  (3 reviews)
+  14 reviews  basketball|brooman|kids|brooman low running sports
+              -> no candidate found (dropped)
+  13 reviews  basketball|Senco-Girls|kids|cartoon high hiking running senco sport tennis
+              -> no candidate found (dropped)
+  13 reviews  basketball|Nike|kids|13 air jordan retro
+              -> candidate: basketball|Nike|adult|13 air jordan low retro  (16 reviews)
+              -> candidate: basketball|Nike|adult|13 jordan leather retro  (15 reviews)
+              -> candidate: basketball|Nike|adult|13 air jordan retro suede  (15 reviews)
+              -> candidate: basketball|Nike|adult|13 air jordan retro style  (3 reviews)
+              -> candidate: basketball|Nike|adult|13 air jordan retro squadron suede  (1 reviews)
+              -> candidate: basketball|Nike|adult|13 air jordan premium reflective retro  (1 reviews)
+  12 reviews  basketball|Nike|kids|presto react
+              -> no candidate found (dropped)
+  12 reviews  basketball|Under Armour|kids|embiid one
+              -> no candidate found (dropped)
+  12 reviews  basketball|Adidas|kids|bounce j mad
+              -> candidate: basketball|Adidas|adult|bounce mad  (69 reviews)
+              -> candidate: basketball|Adidas|adult|bounce child j mad  (2 reviews)
+  12 reviews  basketball|Under Armour|kids|spotlight turf
+              -> no candidate found (dropped)
+  12 reviews  basketball|Adidas|kids|1 2 cut level light lvl mid next nxt spd speed
+              -> no candidate found (dropped)
+  12 reviews  basketball|Under Armour|kids|2019 404 5 child jet
+              -> no candidate found (dropped)
+  11 reviews  basketball|Nike|kids|2 freak zoom
+              -> no candidate found (dropped)
+  11 reviews  basketball|Reebok|kids|court own
+              -> no candidate found (dropped)
+  11 reviews  basketball|Under Armour|kids|3zer0 4 child curry steph
+              -> no candidate found (dropped)
+  11 reviews  basketball|Reebok|kids|pro rise sublite
+              -> no candidate found (dropped)
+  11 reviews  basketball|Nike|kids|5 jordan retro y
+              -> candidate: basketball|Nike|adult|5 jordan retro  (1 reviews)
+  11 reviews  basketball|GUBARUN|kids|black13 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+  11 reviews  basketball|WETIKE|kids|4 lightweight non running slip vibrant wetike
+              -> no candidate found (dropped)
+  11 reviews  basketball|AND1|kids|out show
+              -> no candidate found (dropped)
+  10 reviews  basketball|Nike|kids|3 bt jordan sc
+              -> candidate: basketball|Nike|adult|3 jordan sc  (36 reviews)
+              -> candidate: basketball|Nike|adult|3 jordan prem sc  (1 reviews)
+  10 reviews  basketball|Fila|kids|change game
+              -> no candidate found (dropped)
+  10 reviews  basketball|Under Armour|kids|mid overcast
+              -> no candidate found (dropped)
+  10 reviews  basketball|Dr Kong|kids|breathable dr high kong lightweight skate sneakersshoe tennis walking
+              -> no candidate found (dropped)
+  10 reviews  basketball|Adidas|kids|high ten yoda
+              -> candidate: basketball|Adidas|adult|high ten  (54 reviews)
+  10 reviews  basketball|Adidas|kids|ilation mid
+              -> candidate: basketball|Adidas|adult|cloudfoam ilation mid  (830 reviews)
+              -> candidate: basketball|Adidas|adult|child ilation mid  (36 reviews)
+              -> candidate: basketball|Adidas|adult|cf ilation mid  (24 reviews)
+  10 reviews  basketball|Nike|kids|kd9 zoom
+              -> candidate: basketball|Nike|adult|elite kd9 zoom  (1 reviews)
+  10 reviews  basketball|Adidas|kids|2 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+  10 reviews  basketball|Reebok|kids|hops y zigkick
+              -> no candidate found (dropped)
+  10 reviews  basketball|brooman|kids|brooman running sports tennis
+              -> no candidate found (dropped)
+   9 reviews  basketball|Nike|kids|40 599187 6 hustle team
+              -> no candidate found (dropped)
+   9 reviews  basketball|Under Armour|kids|2 3zer0 sc
+              -> no candidate found (dropped)
+   9 reviews  basketball|Nike|kids|11 bp jordan retro
+              -> candidate: basketball|Nike|adult|11 air jordan retro  (22 reviews)
+              -> candidate: basketball|Nike|adult|11 fadeaway jordan retro  (1 reviews)
+              -> candidate: basketball|Nike|adult|11 concord jordan retro  (1 reviews)
+   9 reviews  basketball|Nike|kids|2015 hyperdunk tumbled
+              -> candidate: basketball|Nike|adult|2015 hyperdunk  (41 reviews)
+   9 reviews  basketball|Reebok|kids|1 baseline
+              -> no candidate found (dropped)
+   9 reviews  basketball|LINGMAO|kids|breathable lightweight lingmao outdoor running
+              -> no candidate found (dropped)
+   9 reviews  basketball|Nike|kids|gry jordan spizike
+              -> no candidate found (dropped)
+   9 reviews  basketball|Under Armour|kids|10 child level ninja
+              -> no candidate found (dropped)
+   9 reviews  basketball|WETIKE|kids|breathable casual comfortable durable elastic fashion hightop non slip sole tennis
+              -> no candidate found (dropped)
+   8 reviews  basketball|Adidas|kids|crazy team
+              -> candidate: basketball|Adidas|adult|child crazy team  (12 reviews)
+   8 reviews  basketball|Nike|kids|9 lebron mid soldier
+              -> candidate: basketball|Nike|adult|9 lebron soldier  (56 reviews)
+              -> candidate: basketball|Nike|adult|9 lebron prm soldier  (12 reviews)
+              -> candidate: basketball|Nike|adult|9 lebron soldier team  (3 reviews)
+              -> candidate: basketball|Nike|adult|9 lebron soldier zoom  (3 reviews)
+              -> candidate: basketball|Nike|adult|9 cavs lebron soldier  (3 reviews)
+   8 reviews  basketball|Nike|kids|23 3 air jordan retro
+              -> no candidate found (dropped)
+   8 reviews  basketball|Adidas|kids|md mid wheelhouse
+              -> no candidate found (dropped)
+   8 reviews  basketball|Joomra|kids|all autumn college fashion high joomra leather man mid running tennis travel walking young
+              -> no candidate found (dropped)
+   8 reviews  basketball|Nike|kids|11 air hc jordan premium retro
+              -> candidate: basketball|Nike|adult|11 air jordan retro  (22 reviews)
+   8 reviews  basketball|Nike|kids|001 3 bq5621 causal fashion flytrap kyrie
+              -> no candidate found (dropped)
+   8 reviews  basketball|Under Armour|kids|2018 6
+              -> no candidate found (dropped)
+   7 reviews  basketball|Adidas|kids|low supercup
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|23 courtside jordan
+              -> no candidate found (dropped)
+   7 reviews  basketball|AND1|kids|streak
+              -> no candidate found (dropped)
+   7 reviews  basketball|Under Armour|kids|3 lockdown
+              -> no candidate found (dropped)
+   7 reviews  basketball|Adidas|kids|next pro
+              -> candidate: basketball|Adidas|adult|child next pro  (31 reviews)
+   7 reviews  basketball|Nike|kids|3 5 kd reflective team total trey
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|2.5 9 hustle regular team y
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|23 flight jordan
+              -> candidate: basketball|Nike|adult|23 flight jordan low rst  (2 reviews)
+              -> candidate: basketball|Nike|adult|23 air flight jordan mix  (2 reviews)
+              -> candidate: basketball|Nike|adult|23 flight jordan rst  (1 reviews)
+   7 reviews  basketball|Nike|kids|bp flight jordan origin
+              -> candidate: basketball|Nike|adult|flight jordan origin  (9 reviews)
+   7 reviews  basketball|Reebok|kids|of pace play
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|1 air force lv8
+              -> candidate: basketball|Nike|adult|1 action air force leather lv8  (3 reviews)
+   7 reviews  basketball|Nike|kids|1 air force high
+              -> candidate: basketball|Nike|adult|1 air force  (120 reviews)
+              -> candidate: basketball|Nike|adult|1 air force high sf  (12 reviews)
+              -> candidate: basketball|Nike|adult|1 air force high prm wmns  (5 reviews)
+              -> candidate: basketball|Nike|adult|1 air force reflect  (4 reviews)
+              -> candidate: basketball|Nike|adult|1 air force fusion  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air force sf  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force photo  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force high prm  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force military  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force high ultraforce  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air force tropical  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air downtown force  (1 reviews)
+   7 reviews  basketball|BIG WASP|kids|breathable durable high lightweight resistant slip tennis wasp
+              -> no candidate found (dropped)
+   7 reviews  basketball|GUBARUN|kids|black12 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   7 reviews  basketball|Adidas|kids|deep threat
+              -> candidate: basketball|Adidas|adult|child deep threat  (12 reviews)
+   7 reviews  basketball|Nike|kids|3y 9 hustle regular team
+              -> no candidate found (dropped)
+   7 reviews  basketball|Nike|kids|1 air force low
+              -> candidate: basketball|Nike|adult|1 air force  (120 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan low  (42 reviews)
+              -> candidate: basketball|Nike|adult|1 air force reflect  (4 reviews)
+              -> candidate: basketball|Nike|adult|1 air force fusion  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air cmft force low penny  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air force sf  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force photo  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force military  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force leather low  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air force tropical  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air downtown force  (1 reviews)
+   7 reviews  basketball|Adidas|kids|whiz
+              -> no candidate found (dropped)
+   7 reviews  basketball|WETIKE|kids|breathable comfortable culture durable elastic high non slip sole tennis
+              -> no candidate found (dropped)
+   6 reviews  basketball|Under Armour|kids|3zero curry team
+              -> candidate: basketball|Under Armour|adult|3zero curry  (11 reviews)
+   6 reviews  basketball|Nike|kids|flight jordan legion prime
+              -> candidate: basketball|Nike|adult|flight jordan prime  (14 reviews)
+              -> candidate: basketball|Nike|adult|flight jordan leather prime  (1 reviews)
+              -> candidate: basketball|Nike|adult|flight game jordan prime  (1 reviews)
+   6 reviews  basketball|GUBARUN|kids|black11 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   6 reviews  basketball|Adidas|kids|fashion i superstar
+              -> no candidate found (dropped)
+   6 reviews  basketball|Nike|kids|air flight jordan prime
+              -> candidate: basketball|Nike|adult|flight jordan prime  (14 reviews)
+              -> candidate: basketball|Nike|adult|air fly jordan prime  (3 reviews)
+              -> candidate: basketball|Nike|adult|flight jordan leather prime  (1 reviews)
+              -> candidate: basketball|Nike|adult|flight game jordan prime  (1 reviews)
+              -> candidate: basketball|Nike|adult|air flight jordan remix  (1 reviews)
+   6 reviews  basketball|ASHION|kids|able air breath casual comfortable culture cushion fashion high non running slip tennis
+              -> no candidate found (dropped)
+   6 reviews  basketball|Nike|kids|8 bl kd pl
+              -> no candidate found (dropped)
+   6 reviews  basketball|Nike|kids|13 jordan retro
+              -> candidate: basketball|Nike|adult|13 air jordan low retro  (16 reviews)
+              -> candidate: basketball|Nike|adult|13 jordan leather retro  (15 reviews)
+              -> candidate: basketball|Nike|adult|13 air jordan retro suede  (15 reviews)
+              -> candidate: basketball|Nike|adult|13 air jordan retro style  (3 reviews)
+   6 reviews  basketball|Brand: Nike|kids|2 kyrie
+              -> no candidate found (dropped)
+   6 reviews  basketball|Under Armour|kids|2018 5
+              -> no candidate found (dropped)
+   6 reviews  basketball|Nike|kids|1y 9 hustle regular team
+              -> no candidate found (dropped)
+   6 reviews  basketball|Nike|kids|3 freak
+              -> candidate: basketball|Nike|adult|3 freak zoom  (1 reviews)
+   6 reviews  basketball|Fila|kids|6 clutch
+              -> no candidate found (dropped)
+   6 reviews  basketball|Under Armour|kids|2018 6 ares jet radio
+              -> no candidate found (dropped)
+   6 reviews  basketball|WETIKE|kids|breathable casual comfortable elastic fashion high non running slip sole tennis wetike
+              -> no candidate found (dropped)
+   6 reviews  basketball|Reebok|kids|7 buckets
+              -> no candidate found (dropped)
+   6 reviews  basketball|Under Armour|kids|002 2018 4.5
+              -> no candidate found (dropped)
+   5 reviews  basketball|Nike|kids|8 hustle team
+              -> no candidate found (dropped)
+   5 reviews  basketball|Adidas|kids|3 bw0536 dame lillard
+              -> no candidate found (dropped)
+   5 reviews  basketball|Nike|kids|13 lebron soldier
+              -> candidate: basketball|Nike|adult|13 lebron  (16 reviews)
+              -> candidate: basketball|Nike|adult|13 lebron sfg soldier  (13 reviews)
+   5 reviews  basketball|ELAPHURUS|kids|comfort elaphurus trainers
+              -> no candidate found (dropped)
+   5 reviews  basketball|Nike|kids|002 5 8 ct1425 kd trey
+              -> no candidate found (dropped)
+   5 reviews  basketball|Nike|kids|050 1 bq5633 fashion freak
+              -> no candidate found (dropped)
+   5 reviews  basketball|Reebok|kids|clean rubber shot
+              -> no candidate found (dropped)
+   5 reviews  basketball|Adidas|kids|commander lt
+              -> candidate: basketball|Adidas|adult|commander lt ts  (2 reviews)
+   5 reviews  basketball|ASHION|kids|air ashion culture cushion
+              -> no candidate found (dropped)
+   5 reviews  basketball|Adidas|kids|1 issue n o unisexs
+              -> candidate: basketball|Adidas|adult|1 child issue n o  (5 reviews)
+              -> candidate: basketball|Adidas|adult|1 casual issue n o  (4 reviews)
+              -> candidate: basketball|Adidas|adult|1 issue legacy n o  (1 reviews)
+              -> candidate: basketball|Adidas|adult|1 issue juniors n o  (1 reviews)
+   5 reviews  basketball|WETIKE|kids|durable high lightweight non slip wetike
+              -> no candidate found (dropped)
+   5 reviews  basketball|Nike|kids|2 602 at5298 fashion hustle quick team
+              -> no candidate found (dropped)
+   5 reviews  basketball|Adidas|kids|2019 3 medium next pro
+              -> no candidate found (dropped)
+   5 reviews  basketball|Beita|kids|anti beita high slip sports upper
+              -> candidate: basketball|Beita|adult|anti beita breathable high slip sports upper  (755 reviews)
+   5 reviews  basketball|ASHION|kids|able ashion breath comfortable cushion high non running slip tennis
+              -> no candidate found (dropped)
+   5 reviews  basketball|Nike|kids|3 kyrie
+              -> candidate: basketball|Nike|adult|3 flytrap kyrie  (8 reviews)
+              -> candidate: basketball|Nike|adult|3 irving kyrie  (2 reviews)
+   5 reviews  basketball|Adidas|kids|3.5 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   4 reviews  basketball|Under Armour|kids|launch
+              -> no candidate found (dropped)
+   4 reviews  basketball|AND1|kids|11 4 7 court gamma low ss to
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|10 air jordan leather retro steel y
+              -> candidate: basketball|Nike|adult|10 air jordan leather retro  (6 reviews)
+              -> candidate: basketball|Nike|adult|10 air jordan retro  (4 reviews)
+              -> candidate: basketball|Nike|adult|10 air bobcat jordan leather retro  (1 reviews)
+   4 reviews  basketball|Adidas|kids|2 cloudfoam five ilation
+              -> candidate: basketball|Adidas|adult|2 five ilation  (5 reviews)
+   4 reviews  basketball|Nike|kids|2 flytrap kyrie violet
+              -> candidate: basketball|Nike|adult|2 flytrap kyrie  (7 reviews)
+              -> candidate: basketball|Nike|adult|2 flytrap kyrie light  (3 reviews)
+   4 reviews  basketball|Great Flyor|kids|flyor great high non running slip sport tennis
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|4 pg
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|1 flex jordan mid
+              -> candidate: basketball|Nike|adult|1 air jordan mid  (118 reviews)
+              -> candidate: basketball|Nike|adult|1 jordan mid  (20 reviews)
+              -> candidate: basketball|Nike|adult|1 jordan mid youths  (1 reviews)
+   4 reviews  basketball|Nike|kids|5 am jordan
+              -> no candidate found (dropped)
+   4 reviews  basketball|Under Armour|kids|2.5 2017 jet team
+              -> no candidate found (dropped)
+   4 reviews  basketball|Under Armour|kids|5 jet mid ultra
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|2 23 jordan mz phase
+              -> candidate: basketball|Nike|adult|2 23 jordan phase  (7 reviews)
+   4 reviews  basketball|Under Armour|kids|001 2018
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|3 820246 flight jordan origin
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|1 gp jordan mid
+              -> candidate: basketball|Nike|adult|1 air jordan mid  (118 reviews)
+              -> candidate: basketball|Nike|adult|1 jordan mid  (20 reviews)
+              -> candidate: basketball|Nike|adult|1 jordan mid youths  (1 reviews)
+   4 reviews  basketball|Reebok|kids|question
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|3 724947 fly jordan po super
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|1 air chilling high jordan retro
+              -> candidate: basketball|Nike|adult|1 air high jordan nouv retro  (46 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan retro  (4 reviews)
+              -> candidate: basketball|Nike|adult|1 air anti gravity high jordan retro  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air high jordan retro ultra  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air high jordan olympic retro  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air chicago high jordan leather retro  (1 reviews)
+   4 reviews  basketball|Fila|kids|dls slam
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|9 em kobe
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|3 gradeschool jordan retro
+              -> candidate: basketball|Nike|adult|3 air jordan retro  (19 reviews)
+              -> candidate: basketball|Nike|adult|3 jordan retro  (1 reviews)
+   4 reviews  basketball|Under Armour|kids|2018 3 jet
+              -> no candidate found (dropped)
+   4 reviews  basketball|iDuoDuo|kids|board casual classic high iduoduo
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|007 6 air ct4964 dmp jordan retro
+              -> no candidate found (dropped)
+   4 reviews  basketball|GUBARUN|kids|black8 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   4 reviews  basketball|Adidas|kids|1 2 clear cut level lvl mid next nxt spd speed
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|12 lebron low
+              -> candidate: basketball|Nike|adult|12 lebron  (2 reviews)
+              -> candidate: basketball|Nike|adult|12 em lebron low  (2 reviews)
+              -> candidate: basketball|Nike|adult|12 bl lebron low photo  (1 reviews)
+   4 reviews  basketball|Fila|kids|skybuzzer
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|2 kyrie
+              -> candidate: basketball|Nike|adult|2 flytrap kyrie  (7 reviews)
+              -> candidate: basketball|Nike|adult|2 kyrie team  (2 reviews)
+              -> candidate: basketball|Nike|adult|2 kyrie low  (1 reviews)
+   4 reviews  basketball|Nike|kids|6 air jordan retro
+              -> candidate: basketball|Nike|adult|6 air jordan leather olympic retro  (1 reviews)
+   4 reviews  basketball|Adidas|kids|10 j lifestyle style
+              -> no candidate found (dropped)
+   4 reviews  basketball|Adidas|kids|2 child hoops
+              -> candidate: basketball|Adidas|adult|2 child hoops mid  (893 reviews)
+              -> candidate: basketball|Adidas|adult|2 hoops  (104 reviews)
+              -> candidate: basketball|Adidas|adult|2 child cmf hoops  (7 reviews)
+   4 reviews  basketball|Nike|kids|8 air jordan retro
+              -> candidate: basketball|Nike|adult|8 air jordan leather playoff retro  (13 reviews)
+              -> candidate: basketball|Nike|adult|8 air bugs bunny jordan retro  (5 reviews)
+   4 reviews  basketball|Nike|kids|5 air day jordan retro valentines
+              -> candidate: basketball|Nike|adult|5 air jordan retro  (6 reviews)
+   4 reviews  basketball|Nike|kids|1 air jordan leather mid
+              -> candidate: basketball|Nike|adult|1 air jordan mid  (118 reviews)
+              -> candidate: basketball|Nike|adult|1 jordan mid  (20 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid retro  (19 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid premium  (9 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid wlf  (7 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid nouveau  (6 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan leather mid wb  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air armory jordan mid  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid summit  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air citrus jordan mid  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan leather mid nouveau  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air concord jordan mid  (1 reviews)
+   4 reviews  basketball|GUBARUN|kids|black1 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|45 flight gp jordan
+              -> candidate: basketball|Nike|adult|45 flight high jordan  (11 reviews)
+              -> candidate: basketball|Nike|adult|45 flight jordan  (3 reviews)
+              -> candidate: basketball|Nike|adult|45 flight jordan prem  (1 reviews)
+   4 reviews  basketball|Under Armour|kids|13k 2018 jet team
+              -> no candidate found (dropped)
+   4 reviews  basketball|Under Armour|kids|2018 4.5 jet
+              -> no candidate found (dropped)
+   4 reviews  basketball|Nike|kids|45 flight high jordan pebble
+              -> candidate: basketball|Nike|adult|45 flight high jordan  (11 reviews)
+              -> candidate: basketball|Nike|adult|45 flight jordan  (3 reviews)
+   4 reviews  basketball|Nike|kids|23 air incline jordan
+              -> candidate: basketball|Nike|adult|23 ace air jordan  (1 reviews)
+              -> candidate: basketball|Nike|adult|23 air formula jordan  (1 reviews)
+   3 reviews  basketball|Nike|kids|11 jordan low retro
+              -> candidate: basketball|Nike|adult|11 air jordan retro  (22 reviews)
+              -> candidate: basketball|Nike|adult|11 air jordan low retro  (5 reviews)
+              -> candidate: basketball|Nike|adult|11 air concord jordan low retro  (2 reviews)
+              -> candidate: basketball|Nike|adult|11 fadeaway jordan retro  (1 reviews)
+              -> candidate: basketball|Nike|adult|11 concord jordan retro  (1 reviews)
+              -> candidate: basketball|Nike|adult|11 air jordan low retro tuxedo  (1 reviews)
+   3 reviews  basketball|Under Armour|kids|bps jet synthetic
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|2.5 launch
+              -> no candidate found (dropped)
+   3 reviews  basketball|Adidas|kids|bb9tis
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|13k b get marathon zee
+              -> no candidate found (dropped)
+   3 reviews  basketball|BIG WASP|kids|anti durable high slip wasp
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|010 2 at5298 fashion hustle quick team
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|2018 402 team
+              -> no candidate found (dropped)
+   3 reviews  basketball|GUBARUN|kids|black9 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|1 640734 jordan mid
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|2 3zer0 child sc
+              -> no candidate found (dropped)
+   3 reviews  basketball|Troadlop|kids|light mesh sport troadlop
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|2018 5 jet
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|1 air force premium
+              -> candidate: basketball|Nike|adult|1 air force  (120 reviews)
+              -> candidate: basketball|Nike|adult|1 air force reflect  (4 reviews)
+              -> candidate: basketball|Nike|adult|1 air force fusion  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air force sf  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force photo  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force military  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air brwn force light premium  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force tropical  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air downtown force  (1 reviews)
+   3 reviews  basketball|Adidas|kids|commander
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|a air doubt without
+              -> candidate: basketball|Nike|adult|a doubt without zoom  (9 reviews)
+   3 reviews  basketball|ASHION|kids|able air ashion breath comfortable culture cushion durable high non slip tennis
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|9 kobe
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|air game max penny
+              -> candidate: basketball|Nike|adult|air max penny synthetic  (8 reviews)
+   3 reviews  basketball|Nike|kids|air jordan low xxxii
+              -> candidate: basketball|Nike|adult|air jordan low xxxi  (6 reviews)
+              -> candidate: basketball|Nike|adult|jordan low xxxii  (2 reviews)
+              -> candidate: basketball|Nike|adult|air future jordan low  (1 reviews)
+              -> candidate: basketball|Nike|adult|air executive jordan low  (1 reviews)
+   3 reviews  basketball|Adidas|kids|8 crazy j
+              -> candidate: basketball|Adidas|adult|8 crazy  (71 reviews)
+   3 reviews  basketball|Adidas|kids|casual high inspired j ten yoda
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|kb mentality
+              -> candidate: basketball|Nike|adult|game kb mentality  (1 reviews)
+   3 reviews  basketball|Nike|kids|1 air fchs force high p
+              -> no candidate found (dropped)
+   3 reviews  basketball|ASHION|kids|able ashion breath comfortable durable equality high non signature slip tennis
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|2018 7 jet
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|9 air barons birmingham jordan retro
+              -> candidate: basketball|Nike|adult|9 air barons jordan leather retro  (2 reviews)
+   3 reviews  basketball|WETIKE|kids|fashion high
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|flight golden harvest jordan true
+              -> candidate: basketball|Nike|adult|flight jordan true  (40 reviews)
+   3 reviews  basketball|Under Armour|kids|2018 6.5 team
+              -> no candidate found (dropped)
+   3 reviews  basketball|Reebok|kids|season wall
+              -> no candidate found (dropped)
+   3 reviews  basketball|Adidas|kids|6 7 howard light medium
+              -> no candidate found (dropped)
+   3 reviews  basketball|Adidas|kids|low superbeast
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|13c 9 hustle pure regular team
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|giannis immortality
+              -> no candidate found (dropped)
+   3 reviews  basketball|ASHION|kids|ashion comfortable lightweight mid on outdoor running shoesindoor slip
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|2018 7 team
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|5 child curry
+              -> candidate: basketball|Under Armour|adult|5 curry  (22 reviews)
+   3 reviews  basketball|Adidas|kids|amplify j
+              -> no candidate found (dropped)
+   3 reviews  basketball|Adidas|kids|bw0630 harden vol.1
+              -> no candidate found (dropped)
+   3 reviews  basketball|GUBARUN|kids|black10 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   3 reviews  basketball|Adidas|kids|3 5 773 casual j rose
+              -> no candidate found (dropped)
+   3 reviews  basketball|Adidas|kids|2.5 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   3 reviews  basketball|ELAPHURUS|kids|comfort elaphurus high trainers
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|6y kd9
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|jordan velocity
+              -> candidate: basketball|Nike|adult|jordan or velocity  (7 reviews)
+              -> candidate: basketball|Nike|adult|jordan premium velocity  (1 reviews)
+   3 reviews  basketball|Nike|kids|2 step stutter
+              -> candidate: basketball|Nike|adult|2 air max step stutter  (38 reviews)
+   3 reviews  basketball|Nike|kids|7y 9 copper hustle regular team
+              -> no candidate found (dropped)
+   3 reviews  basketball|GUBARUN|kids|black2 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|2018 6 jet
+              -> no candidate found (dropped)
+   3 reviews  basketball|Adidas|kids|2 7 harden stepback
+              -> no candidate found (dropped)
+   3 reviews  basketball|Adidas|kids|powerboost
+              -> no candidate found (dropped)
+   3 reviews  basketball|IYASA|kids|and breathable hiking iyasa non running slip tennis waterproof
+              -> no candidate found (dropped)
+   3 reviews  basketball|Fila|kids|slingshot
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|6 air raid
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|17 7 foam lebron light
+              -> no candidate found (dropped)
+   3 reviews  basketball|Under Armour|kids|3z5
+              -> no candidate found (dropped)
+   3 reviews  basketball|Nike|kids|2013 hyperfuse
+              -> no candidate found (dropped)
+   2 reviews  basketball|ASHION|kids|able air breath casual comfortable cushion durable fashion hightop non slip tennis
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|7 gp jordan retro
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|3zero 7 curry
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|13 lebron xmas
+              -> candidate: basketball|Nike|adult|13 lebron  (16 reviews)
+   2 reviews  basketball|Adidas|kids|5 dame lightsaber star wars
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|10 5 arena level moroccan ninja
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|next pro team unisexs
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|1 air jordan sc stealth
+              -> candidate: basketball|Nike|adult|1 jordan sc  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan sc squadron  (2 reviews)
+   2 reviews  basketball|Nike|kids|45 flight gg high ip jordan
+              -> candidate: basketball|Nike|adult|45 flight high jordan  (11 reviews)
+   2 reviews  basketball|Nike|kids|gg jordan reveal vivid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Reebok|kids|complete mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|ASHION|kids|able ashion breath comfortable durable high non slip tennis tops
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|3 launch
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|7 8 kd total
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|3d showdown
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2017 4.5 team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|13 3 game lebron soldier
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|3z5 child
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|5.5 air akronite ankle gum high light
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|1 6 issue medium n o solar
+              -> candidate: basketball|Adidas|adult|1 6 issue n o  (3 reviews)
+   2 reviews  basketball|Nike|kids|7 gradeschool kd
+              -> candidate: basketball|Nike|adult|7 kd  (1 reviews)
+   2 reviews  basketball|Under Armour|kids|2017 4.5 formation
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|1 2018 jet utility washed
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|11.5 2018 pro spark
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|8 cp3 hyper jordan
+              -> candidate: basketball|Nike|adult|8 cp3 jordan  (7 reviews)
+              -> candidate: basketball|Nike|adult|8 ae cp3 jordan  (4 reviews)
+   2 reviews  basketball|Nike|kids|1 air fashion force
+              -> candidate: basketball|Nike|adult|1 air force  (120 reviews)
+              -> candidate: basketball|Nike|adult|1 air force reflect  (4 reviews)
+              -> candidate: basketball|Nike|adult|1 air force fusion  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air force sf  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force photo  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force military  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force tropical  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air downtown force  (1 reviews)
+   2 reviews  basketball|Adidas|kids|12k 2018 one pro spark
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|j lifestyle stormtrooper superstar
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|270 jordan mars
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|5 kd team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|2.5 5 6 amarillo kd signal trey y
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2017 3 jet
+              -> no candidate found (dropped)
+   2 reviews  basketball|Reebok|kids|4 answer
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|1 332148 411 7y air deep dsk gg high hyper jordan retro
+              -> no candidate found (dropped)
+   2 reviews  basketball|Spyokids|kids|high lightweight outdoor spider spyokids
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|superstar vulcano
+              -> candidate: basketball|Adidas|adult|inspired superstar vulcano  (1 reviews)
+   2 reviews  basketball|Adidas|kids|2 8k hoops mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|12k b get team zee
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|6 jordan retro
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|3 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|cush pro
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|jordan lift off
+              -> candidate: basketball|Nike|adult|jordan leather lift off  (1 reviews)
+   2 reviews  basketball|Adidas|kids|em shake
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|access air av7941 jordan trainers
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2018 4.5 ares jet radio
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2.5 2018 jet team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2018 3.5
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2018 5 circuit utility washed
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|9 hustle team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|crestwood j mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2019 5 child heights jet moonstone
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|2 j
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2 curry gradeschool
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|4 drive pierce
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|13k 2018 pro spark
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|656504 air future jordan trainers
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2018 4 jet syn
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|child surge
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|color deluxe jordan regular width
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2.5 2017 jet rhino
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|2 flytrap kyrie medium
+              -> candidate: basketball|Nike|adult|2 flytrap kyrie  (7 reviews)
+              -> candidate: basketball|Nike|adult|2 flytrap kyrie light  (3 reviews)
+   2 reviews  basketball|Nike|kids|009 18 cw2760 edition lebron limited
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|2 crew hoops mid
+              -> candidate: basketball|Adidas|adult|2 child hoops mid  (893 reviews)
+              -> candidate: basketball|Adidas|adult|2 hoops mid  (164 reviews)
+   2 reviews  basketball|Under Armour|kids|clutchfit hugger road
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|air flight jordan tradition
+              -> candidate: basketball|Nike|adult|flight jordan tradition  (2 reviews)
+              -> candidate: basketball|Nike|adult|air flight jordan remix  (1 reviews)
+   2 reviews  basketball|Nike|kids|eclipse gg hc jordan prem
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|4 flight jordan kidss origin
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2018 5 team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|4 9 lebron soldier
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|3 6 harden medium one
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2018 7
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|6.5 air infuriate max
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|bp jordan
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|001 1295998 3zer0 curry steph
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|4.5 jet mid ultra
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|8 air backpack kd max s training
+              -> candidate: basketball|Nike|adult|8 air backpack kd lagoon max  (4 reviews)
+   2 reviews  basketball|Nike|kids|5y hyper jordan lx trunner
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|002 2018 6.5
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|fly g micro
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|3 cc feather team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|10 level ninja taxi
+              -> no candidate found (dropped)
+   2 reviews  basketball|GUBARUN|kids|black4 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   2 reviews  basketball|Bbrand|kids|climbing comfortable hiking non outdoor running slip snow
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|atomic bb dual fusion
+              -> candidate: basketball|Nike|adult|bb dual fusion  (5 reviews)
+   2 reviews  basketball|Nike|kids|2015 759974 high hyperdunk trainers
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|blast borough court mid
+              -> candidate: basketball|Nike|adult|borough court mid  (46 reviews)
+              -> candidate: basketball|Nike|adult|borough court mid premium  (2 reviews)
+   2 reviews  basketball|Under Armour|kids|4 6 drive pierce
+              -> no candidate found (dropped)
+   2 reviews  basketball|ASHION|kids|able ashion breath comfortable cushion equality high non running signature slip tennis
+              -> no candidate found (dropped)
+   2 reviews  basketball|Converse|kids|all chuck optical star taylor
+              -> candidate: basketball|Converse|adult|all chuck ox star taylor  (261 reviews)
+              -> candidate: basketball|Converse|adult|all chuck high star taylor  (57 reviews)
+              -> candidate: basketball|Converse|adult|all chuck high optical star taylor  (27 reviews)
+              -> candidate: basketball|Converse|adult|all chuck low star taylor  (21 reviews)
+              -> candidate: basketball|Converse|adult|all chuck slip star taylor  (2 reviews)
+   2 reviews  basketball|Under Armour|kids|2018 3 jet team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|11 bp concord jordan low retro synthetic
+              -> candidate: basketball|Nike|adult|11 air concord jordan low retro  (2 reviews)
+   2 reviews  basketball|Adidas|kids|bb low superstar
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|9 game kd zoom
+              -> candidate: basketball|Nike|adult|9 kd zoom  (19 reviews)
+              -> candidate: basketball|Nike|adult|9 clear kd zoom  (7 reviews)
+              -> candidate: basketball|Nike|adult|9 kd texas zoom  (1 reviews)
+   2 reviews  basketball|Nike|kids|5 air gg jordan low retro
+              -> candidate: basketball|Nike|adult|5 air jordan retro  (6 reviews)
+              -> candidate: basketball|Nike|adult|5 air jordan low retro  (1 reviews)
+   2 reviews  basketball|GUBARUN|kids|black3 casual gubarun leather outdoor running
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|4 bt high jordan retro
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2 lockdown
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|6 gp jordan low retro
+              -> candidate: basketball|Nike|adult|6 jordan low  (1 reviews)
+   2 reviews  basketball|Under Armour|kids|2018 6.5
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|1 gg high jordan skinny
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2017 4.5 aluminum
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2 launch
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2018 4.5 alpine circuit jet
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|23 bp formula jordan
+              -> candidate: basketball|Nike|adult|23 formula jordan  (6 reviews)
+              -> candidate: basketball|Nike|adult|23 formula ice jordan  (1 reviews)
+              -> candidate: basketball|Nike|adult|23 air formula jordan  (1 reviews)
+   2 reviews  basketball|Adidas|kids|7 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|1.5 2018 jet team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|4 6 drive
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|j lakeshore rose
+              -> candidate: basketball|Adidas|adult|lakeshore rose  (43 reviews)
+   2 reviews  basketball|Nike|kids|dub gry jordan zero
+              -> candidate: basketball|Nike|adult|air dub jordan zero  (17 reviews)
+              -> candidate: basketball|Nike|adult|cherrywood dub jordan zero  (1 reviews)
+              -> candidate: basketball|Nike|adult|dub jordan zero  (1 reviews)
+   2 reviews  basketball|Under Armour|kids|101 2018
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|air infuriate max
+              -> candidate: basketball|Nike|adult|air infuriate low max  (12 reviews)
+              -> candidate: basketball|Nike|adult|air infuriate max mid premium  (4 reviews)
+              -> candidate: basketball|Nike|adult|air infuriate max mid  (3 reviews)
+   2 reviews  basketball|Nike|kids|jordan low of son team
+              -> candidate: basketball|Nike|adult|jordan low of son  (7 reviews)
+              -> candidate: basketball|Nike|adult|gamma jordan low of son  (7 reviews)
+              -> candidate: basketball|Nike|adult|hyper jordan low of son  (1 reviews)
+   2 reviews  basketball|Under Armour|kids|2018 3.5 circuit utility washed
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|1 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|12.5 8 game hustle team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|12 lebron lt
+              -> candidate: basketball|Nike|adult|12 lebron  (2 reviews)
+   2 reviews  basketball|Adidas|kids|btb lt
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|5 court digital jordan retro tropical
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|kb mentality prsn
+              -> no candidate found (dropped)
+   2 reviews  basketball|WETIKE|kids|high hiking outdoor soccer socks sports
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|3 4 harden medium power
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|5y 9 hustle pure regular team
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|2019 3.5 medium next pro
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|002 13k 3 lockdown
+              -> no candidate found (dropped)
+   2 reviews  basketball|AND1|kids|raise
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|895850 blazer mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2019
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|5.5 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|air future jordan style
+              -> candidate: basketball|Nike|adult|air future jordan  (53 reviews)
+              -> candidate: basketball|Nike|adult|air future hyper jordan  (3 reviews)
+              -> candidate: basketball|Nike|adult|air future jordan woven  (2 reviews)
+              -> candidate: basketball|Nike|adult|air future jordan low  (1 reviews)
+   2 reviews  basketball|Reebok|kids|back put versa
+              -> no candidate found (dropped)
+   2 reviews  basketball|superdream|kids|color superdream
+              -> no candidate found (dropped)
+   2 reviews  basketball|ELAPHURUS|kids|durable elaphurus outdoor sport trainers
+              -> no candidate found (dropped)
+   2 reviews  basketball|Under Armour|kids|2017 4.5 pierce
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|94 air cb max
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|7 jordan velocity
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|2 flight jordan origin unvrsty
+              -> candidate: basketball|Nike|adult|2 flight jordan origin standar  (5 reviews)
+              -> candidate: basketball|Nike|adult|2 flight jordan mist origin  (1 reviews)
+   2 reviews  basketball|Adidas|kids|1 issue n o
+              -> candidate: basketball|Adidas|adult|1 child issue n o  (5 reviews)
+              -> candidate: basketball|Adidas|adult|1 casual issue n o  (4 reviews)
+              -> candidate: basketball|Adidas|adult|1 issue legacy n o  (1 reviews)
+              -> candidate: basketball|Adidas|adult|1 issue juniors n o  (1 reviews)
+   2 reviews  basketball|Nike|kids|aero air flight jordan
+              -> candidate: basketball|Nike|adult|aero flight jordan  (2 reviews)
+              -> candidate: basketball|Nike|adult|air flight jordan remix  (1 reviews)
+   2 reviews  basketball|Adidas|kids|10 j
+              -> no candidate found (dropped)
+   2 reviews  basketball|Fila|kids|3 entrapment made man rubber
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|7 hyper kd punch
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|jordan of son
+              -> candidate: basketball|Nike|adult|jordan low of son  (7 reviews)
+              -> candidate: basketball|Nike|adult|gamma jordan low of son  (7 reviews)
+              -> candidate: basketball|Nike|adult|air jordan mars of son  (6 reviews)
+              -> candidate: basketball|Nike|adult|jordan of pls son  (2 reviews)
+              -> candidate: basketball|Nike|adult|hyper jordan low of son  (1 reviews)
+              -> candidate: basketball|Nike|adult|gry jordan of son  (1 reviews)
+   2 reviews  basketball|Under Armour|kids|pierce pursuit
+              -> no candidate found (dropped)
+   2 reviews  basketball|Reebok|kids|maleficent mid
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|blazer mid
+              -> candidate: basketball|Nike|adult|blazer casual mid  (5 reviews)
+   2 reviews  basketball|Reebok|kids|3 js season wall
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|4 j rose
+              -> candidate: basketball|Adidas|adult|4 rose  (44 reviews)
+   2 reviews  basketball|Under Armour|kids|10 7 level ninja taxi
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|6 air gg jordan low retro
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|819832 air akronite
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|6 kb ki mentality prsn
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|10 bp jordan retro
+              -> candidate: basketball|Nike|adult|10 air jordan retro  (4 reviews)
+              -> candidate: basketball|Nike|adult|10 bt jordan retro toddlers  (3 reviews)
+              -> candidate: basketball|Nike|adult|10 jordan retro shadow  (1 reviews)
+   2 reviews  basketball|Nike|kids|3 jordan sc vivid
+              -> candidate: basketball|Nike|adult|3 jordan sc  (36 reviews)
+              -> candidate: basketball|Nike|adult|3 jordan prem sc  (1 reviews)
+   2 reviews  basketball|Nike|kids|23 8 bp cp3 jordan
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|12 7y james lebron low
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|10 310806 air high jordan retro trainers
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|8 bhm color kd
+              -> no candidate found (dropped)
+   2 reviews  basketball|Nike|kids|dude
+              -> no candidate found (dropped)
+   2 reviews  basketball|Adidas|kids|1 2.5 issue medium n o
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|court vision
+              -> no candidate found (dropped)
+   1 reviews  basketball|AND1|kids|au typhoon
+              -> no candidate found (dropped)
+   1 reviews  basketball|MALAXD|kids|fly high jogging lightweight malaxd running weaving
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 cncrd flight jordan origin
+              -> candidate: basketball|Nike|adult|2 flight jordan origin standar  (5 reviews)
+              -> candidate: basketball|Nike|adult|2 flight jordan mist origin  (1 reviews)
+   1 reviews  basketball|Nike|kids|45 bright citrus flight fusion high jordan
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|5.5 kobe mentality
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2.5 23 formula jordan y
+              -> no candidate found (dropped)
+   1 reviews  basketball|HYKYYDS|kids|durable high hykyyds non running slip sport wear
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|2 bb4500 high
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|6.5 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|23 4 brght fly jordan super
+              -> candidate: basketball|Nike|adult|23 4 fly jordan super  (3 reviews)
+              -> candidate: basketball|Nike|adult|23 4 fly jcrd jordan super  (2 reviews)
+   1 reviews  basketball|Reebok|kids|2 bb4500 cold high
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|kd9 textured zoom
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2018 5 ares radio
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|112 512246 6y jordan of son
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 5 air jordan phat spd
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|12 girlsbasketball instinct lebron
+              -> candidate: basketball|Nike|adult|12 cave instinct lebron  (3 reviews)
+   1 reviews  basketball|Nike|kids|bloyal jordan
+              -> candidate: basketball|Nike|adult|bloyal high jordan  (8 reviews)
+   1 reviews  basketball|Fila|kids|95 dls
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|23 bp formula
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|6.5 8 kd
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|23 courtside jordan particle
+              -> no candidate found (dropped)
+   1 reviews  basketball|AIkuass|kids|aikuass chargeable led light sports
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|deep range
+              -> candidate: basketball|Reebok|adult|deep low range  (11 reviews)
+   1 reviews  basketball|Adidas|kids|3 4.5 harden medium power
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|12 air jordan leather retro taxi
+              -> candidate: basketball|Nike|adult|12 air jordan retro  (9 reviews)
+              -> candidate: basketball|Nike|adult|12 air jordan leather playoff retro  (7 reviews)
+              -> candidate: basketball|Nike|adult|12 air jordan retro taxi  (4 reviews)
+              -> candidate: basketball|Nike|adult|12 air gamma jordan leather retro  (1 reviews)
+   1 reviews  basketball|Nike|kids|6.5 8 kd midnavy phtblue
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|harden j vol.1
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|7 8 kd
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|5 8 kd total
+              -> candidate: basketball|Nike|adult|5 8 kd trey  (9 reviews)
+   1 reviews  basketball|Nike|kids|10 bryant kobe
+              -> candidate: basketball|Nike|adult|10 kobe  (4 reviews)
+   1 reviews  basketball|WETIKE|kids|comfortable durable high lightweight non slip tops wetike
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|j lillard
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 flex force jordan mid
+              -> candidate: basketball|Nike|adult|1 jordan mid  (20 reviews)
+   1 reviews  basketball|Daclay|kids|9 breathable casual daclay running soft soled sports
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|7 cp3 jordan ryl
+              -> candidate: basketball|Nike|adult|7 cp3 jordan powder  (1 reviews)
+              -> candidate: basketball|Nike|adult|7 cp3 gamma jordan  (1 reviews)
+              -> candidate: basketball|Nike|adult|7 cp3 jordan  (1 reviews)
+   1 reviews  basketball|Nike|kids|1 5.5 air deep force low y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 13.5 jordan kidss phat
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|5.5 7 j rose
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 fly jordan photo sport super
+              -> candidate: basketball|Nike|adult|2 fly jordan super  (15 reviews)
+   1 reviews  basketball|Nike|kids|010 6.5 845099 horizon jordan low y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 6.5 don issue tint
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|3 7 harden medium one
+              -> no candidate found (dropped)
+   1 reviews  basketball|Fila|kids|4 bang eva faux leather mesh rubber ventilated
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|light speed tmac ts
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|94 air cb max slvr
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|5 lightning
+              -> no candidate found (dropped)
+   1 reviews  basketball|WZRUISEN|kids|12 casual childrens mesh running sports wzruisen
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|13.5 2018 one pro spark
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|daily double low
+              -> candidate: basketball|Adidas|adult|daily double  (2 reviews)
+   1 reviews  basketball|Nike|kids|2y 9 hustle pure regular team
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|5 cross em medium solar
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|23 jordan velocity
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 air fuchsia gg high jordan retro
+              -> candidate: basketball|Nike|adult|1 air high jordan nouv retro  (46 reviews)
+              -> candidate: basketball|Nike|adult|1 air high jordan retro ultra  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air high jordan olympic retro  (2 reviews)
+   1 reviews  basketball|Nike|kids|100 2 5.5 718075 flight gg jordan origin y
+              -> no candidate found (dropped)
+   1 reviews  basketball|AND1|kids|impress
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|11k 2017 jet zinc
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|mavericks nba ss2g
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|5 gradeschool jordan low retro
+              -> candidate: basketball|Nike|adult|5 jordan retro  (1 reviews)
+              -> candidate: basketball|Nike|adult|5 air jordan low retro  (1 reviews)
+   1 reviews  basketball|Nike|kids|5.5 8 kd
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|1 issue medium n o solar
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2.5 2017 jet overcast
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|animal height hoops inf mid vista
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|23 7 ae concord cp3 jordan y
+              -> candidate: basketball|Nike|adult|23 7 ae cp3 jordan prpl sprt  (1 reviews)
+   1 reviews  basketball|Nike|kids|jordan spizike
+              -> candidate: basketball|Nike|adult|air jordan spizike  (15 reviews)
+              -> candidate: basketball|Nike|adult|jordan og spizike  (13 reviews)
+              -> candidate: basketball|Nike|adult|jordan leather spizike  (1 reviews)
+   1 reviews  basketball|Nike|kids|3 air fly fusion jordan super tropical
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|009 512242 6y gg hyper jordan of son
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|flytrap kyrie pro
+              -> candidate: basketball|Nike|adult|flytrap kyrie  (26 reviews)
+   1 reviews  basketball|Under Armour|kids|10 6 arena level moroccan ninja
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|13.5 2018 elevate pro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|11k b get ultra zee
+              -> no candidate found (dropped)
+   1 reviews  basketball|WETIKE|kids|casual comfortable culture durable elastic fashion non slip sole tennis
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|1 1.5 harden vol
+              -> no candidate found (dropped)
+   1 reviews  basketball|Joomra|kids|39 back comfortable daily fashion high joomra leather man outdoor to travel walking young
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|13.5 2 child hoops
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|jordan lagoon
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 air jordan low pine
+              -> candidate: basketball|Nike|adult|1 air jordan low  (42 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan low model  (18 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan low strap  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan low pnk  (1 reviews)
+   1 reviews  basketball|Fila|kids|mashup
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|kd11
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|91 fltclb jordan kidss
+              -> candidate: basketball|Nike|adult|91 fltclb jordan  (7 reviews)
+   1 reviews  basketball|Adidas|kids|2 cloudfoam ilation mid w
+              -> no candidate found (dropped)
+   1 reviews  basketball|AND1|kids|marking non phantom sole
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|14 air bp jordan retro
+              -> candidate: basketball|Nike|adult|14 air jordan retro  (3 reviews)
+              -> candidate: basketball|Nike|adult|14 air jordan oxidized retro  (1 reviews)
+              -> candidate: basketball|Nike|adult|14 air jordan low retro  (1 reviews)
+              -> candidate: basketball|Nike|adult|14 air jordan leather retro  (1 reviews)
+   1 reviews  basketball|Under Armour|kids|1 2018 jet team
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|9 devotion elite kobe maestro nola
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 2 flytrap kyrie racer
+              -> no candidate found (dropped)
+   1 reviews  basketball|Fila|kids|3 court it leave on
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|768867 8 durant kd kevin trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|durant full hoodie insignia kd kevin zip
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|113 13 air casual db6536 jordan retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|4 4.5 flight gg jordan origin
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|4.5 flytrap kyrie lll medium
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|10.5 2019 medium next pro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|btb heat lt nba
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 2019 medium next pro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 fly game jordan super
+              -> candidate: basketball|Nike|adult|2 fly jordan super  (15 reviews)
+   1 reviews  basketball|Adidas|kids|2 cmf hoops
+              -> candidate: basketball|Adidas|adult|2 hoops  (104 reviews)
+              -> candidate: basketball|Adidas|adult|2 child cmf hoops  (7 reviews)
+   1 reviews  basketball|Nike|kids|002 5y 6 bq5599 kyrie
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|back put
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|6.5 and hyper jade leather marxman synthetic
+              -> no candidate found (dropped)
+   1 reviews  basketball|VXCVF|kids|absorption care colour dentist shock vxcvf
+              -> no candidate found (dropped)
+   1 reviews  basketball|Fila|kids|haptic
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|3 7 bw0536 j lillard sz
+              -> no candidate found (dropped)
+   1 reviews  basketball|Fila|kids|dsl game
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|311071 dub jordan zero
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|512246 air high jordan of son trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1.5 9 hustle pure regular team y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|1.5 cross em
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|bt flight jordan toddlers tradition
+              -> candidate: basketball|Nike|adult|flight jordan tradition  (2 reviews)
+   1 reviews  basketball|ASHION|kids|ashion comfortable indoor lightweight mid on outdoor running slip
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2 3.5 3zer0 sc
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|1 4 issue medium n o
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 5y air force low
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|104 3 bq5621 causal fashion flytrap kyrie
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|flyer high
+              -> no candidate found (dropped)
+   1 reviews  basketball|Bird 33|kids|33 bird klutter
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|creator ts
+              -> candidate: basketball|Adidas|adult|creator team ts  (4 reviews)
+              -> candidate: basketball|Adidas|adult|creator lo ts  (1 reviews)
+              -> candidate: basketball|Adidas|adult|creator cut ts  (1 reviews)
+   1 reviews  basketball|Nike|kids|5 ct4629 lebron witness
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 6.5 color freak photo zoom
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2018 5.5 ares radio
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|3 series
+              -> candidate: basketball|Adidas|adult|3 light series  (6 reviews)
+   1 reviews  basketball|Nike|kids|flight lite punch
+              -> candidate: basketball|Nike|adult|air flight high lite punch  (2 reviews)
+   1 reviews  basketball|Nike|kids|6.5 9 lebron soldier
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|10 5 coral level ninja stealth
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|inspired ss
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|kd mid vulc
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 exercise issue n o
+              -> candidate: basketball|Adidas|adult|2 child issue n o  (55 reviews)
+              -> candidate: basketball|Adidas|adult|2 issue n o  (4 reviews)
+              -> candidate: basketball|Adidas|adult|2 casual issue n o  (2 reviews)
+              -> candidate: basketball|Adidas|adult|2 gca issue n o  (2 reviews)
+   1 reviews  basketball|Nike|kids|7 air flight jordan tradition y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|court flight jordan prime
+              -> candidate: basketball|Nike|adult|flight jordan prime  (14 reviews)
+              -> candidate: basketball|Nike|adult|flight jordan leather prime  (1 reviews)
+              -> candidate: basketball|Nike|adult|flight game jordan prime  (1 reviews)
+   1 reviews  basketball|ASHION|kids|2 ashion comfort high trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 7 don issue tint
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|001 ah5215 air money more
+              -> no candidate found (dropped)
+   1 reviews  basketball|WZRUISEN|kids|breathable casual childrens fashion mesh running sports trend wzruisen yellow6
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 air high jordan laser og re
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2018 6.5 jet
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|shorts solid
+              -> no candidate found (dropped)
+   1 reviews  basketball|ASHION|kids|comfortable durable high lightweight mid on outdoor running slip sport trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 glory issue n o
+              -> candidate: basketball|Adidas|adult|2 child issue n o  (55 reviews)
+              -> candidate: basketball|Adidas|adult|2 issue n o  (4 reviews)
+              -> candidate: basketball|Adidas|adult|2 casual issue n o  (2 reviews)
+              -> candidate: basketball|Adidas|adult|2 gca issue n o  (2 reviews)
+   1 reviews  basketball|Under Armour|kids|2018 4 team
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|8 air hot jordan
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|3 air jordan sc
+              -> candidate: basketball|Nike|adult|3 jordan sc  (36 reviews)
+              -> candidate: basketball|Nike|adult|3 air jordan retro  (19 reviews)
+              -> candidate: basketball|Nike|adult|3 jordan prem sc  (1 reviews)
+   1 reviews  basketball|Nike|kids|854552 bp extra fly jordan
+              -> no candidate found (dropped)
+   1 reviews  basketball|Fila|kids|flexnet
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|bounce child explosive
+              -> candidate: basketball|Adidas|adult|bounce explosive  (10 reviews)
+   1 reviews  basketball|Nike|kids|512247 bp jordan of son
+              -> no candidate found (dropped)
+   1 reviews  basketball|Puma|kids|dreamer rs
+              -> candidate: basketball|Puma|adult|dreamer mid rs  (1 reviews)
+   1 reviews  basketball|Under Armour|kids|rave
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|23 5 bp jordan lt psn retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2017 4.5
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|11 laser lebron y
+              -> candidate: basketball|Nike|adult|11 lebron  (12 reviews)
+   1 reviews  basketball|Adidas|kids|6 j wall
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|1.5 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|8 bp jordan retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|11 soldier
+              -> candidate: basketball|Nike|adult|11 lebron soldier  (13 reviews)
+   1 reviews  basketball|Adidas|kids|1 7 issue medium n o
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|3024036 8 cny curry trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|4.5 9 copper hustle regular team y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|9 jordan retro
+              -> candidate: basketball|Nike|adult|9 air jordan leather retro  (1 reviews)
+   1 reviews  basketball|Adidas|kids|2 4 don issue tint
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2017 6 formation jupiter
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|attack feather
+              -> candidate: basketball|Adidas|adult|attack feather lo  (9 reviews)
+   1 reviews  basketball|Nike|kids|17 6 lebron
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|j onix wall
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 6.5 air jordan mid y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|4 5 drive pierce
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|11 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|11 achilles heel kobe
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|844520 academy air high jordan trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|forum lt
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|3 kamikaze
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|10 845121 high lebron soldier trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2 3zer0 5 sc
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|100 17 bq5594 lebron
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|3zero curry steel
+              -> candidate: basketball|Under Armour|adult|3zero curry  (11 reviews)
+   1 reviews  basketball|Nike|kids|003 12 6.5 aa1352 lebron soldier y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2018 4 alpine circuit
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|360 4.5 air darwin max
+              -> no candidate found (dropped)
+   1 reviews  basketball|AND1|kids|impress low
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|4.5 8 hustle team
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|midseason
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|air devosion
+              -> no candidate found (dropped)
+   1 reviews  basketball|ASHION|kids|ashion b comfort high trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|jordan psn spizike
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2012 jordan lite
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2017 5 elemental jet
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2018 6.5 ares jet radio
+              -> no candidate found (dropped)
+   1 reviews  basketball|Puma|kids|alumni mid rebound strap
+              -> candidate: basketball|Puma|adult|alumni layup rebound strap  (1 reviews)
+   1 reviews  basketball|Adidas|kids|13.5 cloudfoam ilation mid w
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|13 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 cf inspired ss
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|4 jordan retro
+              -> candidate: basketball|Nike|adult|4 air jordan retro  (5 reviews)
+   1 reviews  basketball|Adidas|kids|2016 bright cross em
+              -> candidate: basketball|Adidas|adult|2016 child cross em  (26 reviews)
+   1 reviews  basketball|Under Armour|kids|3 curry inf
+              -> candidate: basketball|Under Armour|adult|3 curry  (44 reviews)
+   1 reviews  basketball|Nike|kids|1 7y air force low
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|100white 6.5 into storm
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|model pro zero
+              -> candidate: basketball|Adidas|adult|model pro w zero  (28 reviews)
+              -> candidate: basketball|Adidas|adult|model pro  (5 reviews)
+   1 reviews  basketball|AND1|kids|2 mid rocket
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|845099 air horizon jordan low trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 jordan retro
+              -> candidate: basketball|Nike|adult|2 air decon jordan retro  (7 reviews)
+              -> candidate: basketball|Nike|adult|2 air jordan retro  (1 reviews)
+   1 reviews  basketball|Nike|kids|air deadly flight jordan true
+              -> candidate: basketball|Nike|adult|flight jordan true  (40 reviews)
+   1 reviews  basketball|Adidas|kids|4 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 air jordan sc
+              -> candidate: basketball|Nike|adult|2 jordan sc stealth  (7 reviews)
+              -> candidate: basketball|Nike|adult|2 jordan sc  (1 reviews)
+              -> candidate: basketball|Nike|adult|2 air jordan retro  (1 reviews)
+   1 reviews  basketball|Fila|kids|flexnet foam memory rubber
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|725743 dub gp jordan zero
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 flight gg gry jordan origin wlf
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|4 leather medium mid question
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|45 air armory flight high jordan
+              -> candidate: basketball|Nike|adult|45 flight high jordan  (11 reviews)
+              -> candidate: basketball|Nike|adult|45 air flight high jordan max  (1 reviews)
+   1 reviews  basketball|Under Armour|kids|3.5 5 lightning
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|11.5 cross em
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|7 bp cnc jordan retro
+              -> candidate: basketball|Nike|adult|7 air cnc jordan retro  (9 reviews)
+   1 reviews  basketball|Reebok|kids|dribble drive dunk
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|146 2 5y 820273 jordan jumpman team
+              -> no candidate found (dropped)
+   1 reviews  basketball|WZRUISEN|kids|breathable casual orange4 running sports wzruisen
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 air bright force premium
+              -> candidate: basketball|Nike|adult|1 air force  (120 reviews)
+   1 reviews  basketball|Under Armour|kids|10 arena level moroccan ninja
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|12 5 cross em
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|flight fsn jordan prpl tr97
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|10 3.5 level ninja
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2018 7 ares radio
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|1.5 academy launch
+              -> no candidate found (dropped)
+   1 reviews  basketball|Official Zonkers|kids|official zonkers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|4 kamikaze y
+              -> candidate: basketball|Reebok|adult|4 kamikaze  (34 reviews)
+   1 reviews  basketball|Adidas|kids|flight light path
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 6.5 air force low y
+              -> no candidate found (dropped)
+   1 reviews  basketball|WETIKE|kids|breathable comfortable cushion high non outdoor slip wetike
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|4 4.5 drive
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|2 thermalvibe
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 2 flytrap kyrie violet
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|6.5 9 hustle hyper regular team y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|chrcl dub jordan wlf zero
+              -> candidate: basketball|Nike|adult|dub jordan zero  (1 reviews)
+   1 reviews  basketball|Under Armour|kids|2 mid steel torch
+              -> no candidate found (dropped)
+   1 reviews  basketball|boys-shop|kids|6 curry durable outdoor shop sport suitable trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 420 6y 705300 air bstn deep fashion high jordan retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|009 512242 6.5 gg hyper jordan of son y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Converse|kids|chuck ox sapphir taylor
+              -> candidate: basketball|Converse|adult|chuck high sapphir taylor  (17 reviews)
+              -> candidate: basketball|Converse|adult|chuck lean ox taylor  (12 reviews)
+              -> candidate: basketball|Converse|adult|chuck ox taylor  (6 reviews)
+              -> candidate: basketball|Converse|adult|chuck ox taylor venice  (1 reviews)
+              -> candidate: basketball|Converse|adult|chuck ox taylor thunder  (1 reviews)
+              -> candidate: basketball|Converse|adult|chuck madison ox taylor  (1 reviews)
+              -> candidate: basketball|Converse|adult|chuck details ox taylor  (1 reviews)
+   1 reviews  basketball|Reebok|kids|4 dish stop
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 554725603 air jordan mid rflctslvr
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|402 5 8 ct1425 kd trey
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2018 child syn
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2012 air jordan lite
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|100 6.5 819832 air akronite light y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|011 3y 844373 deca fly gp jordan
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|thermal vibe
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 3y flight jordan origin
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|6 9 ae cp3 gry infants jordan
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|14 6.5 air and jordan leather low retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 j lillard
+              -> candidate: basketball|Adidas|adult|2 lillard  (7 reviews)
+   1 reviews  basketball|Nike|kids|1 air gg high hypr jordan mid retro slvr trq whi
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 6y air force low
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|3y deca fly jordan
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2.5 5 curry elemental overcast
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 jordan jumpman se sepia team
+              -> candidate: basketball|Nike|adult|2 jordan jumpman team  (31 reviews)
+   1 reviews  basketball|Nike|kids|2 flight jordan sc
+              -> candidate: basketball|Nike|adult|2 jordan sc stealth  (7 reviews)
+              -> candidate: basketball|Nike|adult|2 jordan sc  (1 reviews)
+              -> candidate: basketball|Nike|adult|2 flight jordan runner  (1 reviews)
+   1 reviews  basketball|Nike|kids|1 7 air gg high jordan retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|3 commander
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|dunk high nd
+              -> candidate: basketball|Nike|adult|dunk high  (3 reviews)
+   1 reviews  basketball|Under Armour|kids|2019 7 child heights jet moonstone
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|3 bordeaux bp jordan sc
+              -> candidate: basketball|Nike|adult|3 jordan sc  (36 reviews)
+   1 reviews  basketball|ELAPHURUS|kids|elaphurus high light running skate
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2017 4.5 overcast
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|3zer0 6.5 curry y
+              -> no candidate found (dropped)
+   1 reviews  basketball|brooman|kids|brooman low non slip sports
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|slash zig
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 air jordan mid vivid
+              -> candidate: basketball|Nike|adult|1 air jordan mid  (118 reviews)
+              -> candidate: basketball|Nike|adult|1 jordan mid  (20 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid retro  (19 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid premium  (9 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid wlf  (7 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid nouveau  (6 reviews)
+              -> candidate: basketball|Nike|adult|1 air armory jordan mid  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid summit  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air citrus jordan mid  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air concord jordan mid  (1 reviews)
+   1 reviews  basketball|Nike|kids|010 1.5 768903 bp jordan y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|3 gry jordan pure sc
+              -> candidate: basketball|Nike|adult|3 jordan sc  (36 reviews)
+   1 reviews  basketball|Nike|kids|3y 8 durant kd kevin
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|model pro s
+              -> candidate: basketball|Adidas|adult|model pro  (5 reviews)
+   1 reviews  basketball|Nike|kids|4.5 8 kd midnavy phtblue
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2018 4.5 team
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|6 air bright gg grape jordan leather retro y
+              -> no candidate found (dropped)
+   1 reviews  basketball|ASHION|kids|ashion high non slip sport
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|23 air flight jordan rst
+              -> candidate: basketball|Nike|adult|23 air flight jordan military neutral rst  (4 reviews)
+              -> candidate: basketball|Nike|adult|23 flight jordan low rst  (2 reviews)
+              -> candidate: basketball|Nike|adult|23 air flight jordan mix  (2 reviews)
+              -> candidate: basketball|Nike|adult|23 air club flight jordan rst  (1 reviews)
+              -> candidate: basketball|Nike|adult|23 flight jordan rst  (1 reviews)
+   1 reviews  basketball|Nike|kids|1 air force mid
+              -> candidate: basketball|Nike|adult|1 air force  (120 reviews)
+              -> candidate: basketball|Nike|adult|1 air jordan mid  (118 reviews)
+              -> candidate: basketball|Nike|adult|1 air force reflect  (4 reviews)
+              -> candidate: basketball|Nike|adult|1 air force mid sf  (4 reviews)
+              -> candidate: basketball|Nike|adult|1 air force fusion  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 air force sf  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force photo  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force military  (2 reviews)
+              -> candidate: basketball|Nike|adult|1 air force tropical  (1 reviews)
+              -> candidate: basketball|Nike|adult|1 air downtown force  (1 reviews)
+   1 reviews  basketball|Nike|kids|4 air high jordan retro
+              -> candidate: basketball|Nike|adult|4 air jordan retro  (5 reviews)
+   1 reviews  basketball|Nike|kids|12 5.5 air jordan retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|WIMEST|kids|child wimest youths
+              -> no candidate found (dropped)
+   1 reviews  basketball|AND1|kids|low select
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 fusion jordan sc toddlers
+              -> candidate: basketball|Nike|adult|1 jordan sc  (3 reviews)
+              -> candidate: basketball|Nike|adult|1 jordan low sc  (3 reviews)
+   1 reviews  basketball|Fila|kids|child high style taglio
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 inspired ss
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|one posite
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|9 air jordan retro
+              -> candidate: basketball|Nike|adult|9 air barons jordan leather retro  (2 reviews)
+              -> candidate: basketball|Nike|adult|9 air jordan xxxi  (1 reviews)
+              -> candidate: basketball|Nike|adult|9 air jordan leather retro  (1 reviews)
+   1 reviews  basketball|Adidas|kids|1 13 issue medium n o
+              -> candidate: basketball|Adidas|adult|1 13 issue n o  (1 reviews)
+   1 reviews  basketball|Nike|kids|5 hustle slvr team
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|3.5 4 drive pierce
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|3 4 air gg jordan leather retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2 5 curry elemental overcast
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|mid superbeast
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|8 j kd pb qs
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 6.5 flight origin y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 12 bp jordan mid
+              -> candidate: basketball|Nike|adult|1 12 air jordan mid  (10 reviews)
+   1 reviews  basketball|Nike|kids|10 bp jordan lagoon retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|13.5 2016 bright cross em
+              -> no candidate found (dropped)
+   1 reviews  basketball|WZRUISEN|kids|breathable casual orange12 running sports wzruisen
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|b07cbbwk1h kd10 zoom
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|command feather low
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|009 4.5 512242 gg hyper jordan of son y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|10 air fusion jordan retro
+              -> candidate: basketball|Nike|adult|10 air jordan leather retro  (6 reviews)
+              -> candidate: basketball|Nike|adult|10 air jordan retro  (4 reviews)
+              -> candidate: basketball|Nike|adult|10 air chicago jordan retro  (2 reviews)
+   1 reviews  basketball|Nike|kids|005 3 bq5621 causal fashion flytrap kyrie
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|10 7 level ninja swallowtail
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|105 5 curry elemental overcast
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|12 37.5 air color eu eur jordan retro trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|5 citrus fusion jordan retro toddlers
+              -> candidate: basketball|Nike|adult|5 jordan retro  (1 reviews)
+   1 reviews  basketball|Adidas|kids|2 cf inspired superstar
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|11k 2016 bright cross em
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 3y air gp high jordan retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|12 6.5 air jordan retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2 3 3zer0 academy sc
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|jordan kidss spizike
+              -> no candidate found (dropped)
+   1 reviews  basketball|Osiris|kids|83 nyc osiris vulc
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 826673 high kyrie trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|10 6 coral level ninja stealth
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|343797 bt flight jordan true
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 air force glacier ice violet
+              -> no candidate found (dropped)
+   1 reviews  basketball|iDuoDuo|kids|classic high iduoduo running skate
+              -> no candidate found (dropped)
+   1 reviews  basketball|Reebok|kids|7 leather medium question
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|23 fly jordan kidss
+              -> candidate: basketball|Nike|adult|23 fly jordan  (2 reviews)
+   1 reviews  basketball|Under Armour|kids|child jet splash
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|07 1 air force lv8 wb
+              -> candidate: basketball|Nike|adult|07 1 air force lv8  (21 reviews)
+              -> candidate: basketball|Nike|adult|07 1 air force high lv8 wb  (7 reviews)
+              -> candidate: basketball|Nike|adult|07 1 air force lv8 suede  (5 reviews)
+              -> candidate: basketball|Nike|adult|07 1 air force lv8 mid  (4 reviews)
+              -> candidate: basketball|Nike|adult|07 1 air force lv8 pack worldwide  (1 reviews)
+   1 reviews  basketball|Under Armour|kids|2018 5.5
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|002 5 flytrap kyrie
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|3 bgs clutchfit drive
+              -> candidate: basketball|Under Armour|adult|3 clutchfit drive  (58 reviews)
+              -> candidate: basketball|Under Armour|adult|3 clutchfit drive low  (1 reviews)
+   1 reviews  basketball|Nike|kids|jordan xxxii
+              -> candidate: basketball|Nike|adult|jordan low xxxii  (2 reviews)
+   1 reviews  basketball|Nike|kids|6 8 kd total
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 blindside
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|17 400 as cw1036 lebron
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|gradeschool le penny
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 aura jordan max
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|45 524865903 flight high jordan
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|2019 halo jet
+              -> candidate: basketball|Under Armour|adult|2019 jet  (186 reviews)
+   1 reviews  basketball|Adidas|kids|5 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 4.5 air force low y
+              -> no candidate found (dropped)
+   1 reviews  basketball|FOR U DESIGNS|kids|canvas designs fashion fire flat printing sport u water
+              -> no candidate found (dropped)
+   1 reviews  basketball|iDuoDuo|kids|comfort iduoduo outdoor running
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2 cf graphic inspired ss
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|6 ae cp3 gry jordan
+              -> candidate: basketball|Nike|adult|6 cp3 jordan  (4 reviews)
+              -> candidate: basketball|Nike|adult|6 ae cp3 jordan  (1 reviews)
+              -> candidate: basketball|Nike|adult|6 ae air cp3 jordan  (1 reviews)
+   1 reviews  basketball|Adidas|kids|2g8 widecf
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|2 3 flytrap kyrie
+              -> no candidate found (dropped)
+   1 reviews  basketball|New Balance|kids|knf70
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|3.5 assersion mehrfarbig uk zoom
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|6 court hustle team
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|12.5 5 cross em
+              -> no candidate found (dropped)
+   1 reviews  basketball|AND1|kids|2 out show
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|creator lightning ts
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|5 air fire jordan retro
+              -> candidate: basketball|Nike|adult|5 air jordan retro  (6 reviews)
+              -> candidate: basketball|Nike|adult|5 jordan retro  (1 reviews)
+              -> candidate: basketball|Nike|adult|5 air jordan low retro  (1 reviews)
+   1 reviews  basketball|Nike|kids|112 512244 6c bt jordan of pure son
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|blur g micro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|4 5.5 drive
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|2.5 cross em medium solar
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|3.5 courtjam medium
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|001 2 at5299 casual hustle quick shoess team
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|1.5 5 curry elemental overcast
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|5 6 curry elemental overcast
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|5.5 8 kd total
+              -> no candidate found (dropped)
+   1 reviews  basketball|Bird 33|kids|33 bird point
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|fire jordan low of son
+              -> candidate: basketball|Nike|adult|jordan low of son  (7 reviews)
+              -> candidate: basketball|Nike|adult|gamma jordan low of son  (7 reviews)
+              -> candidate: basketball|Nike|adult|hyper jordan low of son  (1 reviews)
+   1 reviews  basketball|Nike|kids|air forty jordan spike
+              -> candidate: basketball|Nike|adult|air forty game jordan pe spike  (1 reviews)
+   1 reviews  basketball|Nike|kids|mltry step stutter
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|air jordan low mars of son
+              -> candidate: basketball|Nike|adult|jordan low of son  (7 reviews)
+              -> candidate: basketball|Nike|adult|air jordan mars of son  (6 reviews)
+   1 reviews  basketball|Nike|kids|1 11.5 air gp high hyper jade jordan retro turq
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|12.5 cloudfoam ilation medium mid
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|001 7y 848629 air jordan xxxi
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|5.5 assersion mehrfarbig uk zoom
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|8 crt kd
+              -> candidate: basketball|Nike|adult|8 kd  (17 reviews)
+   1 reviews  basketball|Nike|kids|5 air infuriate max uk
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|833916 high marxman trainers
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 400 da8011 edition jordan limited mid
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|court hard high j trefoi
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|atomic flight jordan toddlers tr97
+              -> candidate: basketball|Nike|adult|flight jordan mid tr97  (1 reviews)
+   1 reviews  basketball|Reebok|kids|dribble off
+              -> no candidate found (dropped)
+   1 reviews  basketball|Fila|kids|2 flexnet
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|9 deep kobe
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|1 13 issue medium n o solar
+              -> candidate: basketball|Adidas|adult|1 13 issue n o  (1 reviews)
+   1 reviews  basketball|Nike|kids|100 3 bq5620 flytrap kyrie
+              -> no candidate found (dropped)
+   1 reviews  basketball|Under Armour|kids|11k 3 lockdown
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|773 derek j lll
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|jordan kidss m9 melo
+              -> candidate: basketball|Nike|adult|jordan m9 melo  (17 reviews)
+              -> candidate: basketball|Nike|adult|air jordan m9 melo  (7 reviews)
+   1 reviews  basketball|Bird 33|kids|33 bird vertical
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|1 2 issue medium n o
+              -> no candidate found (dropped)
+   1 reviews  basketball|AND1|kids|3 tsunami
+              -> no candidate found (dropped)
+   1 reviews  basketball|Nike|kids|1 332148 411 5.5 air deep dsk gg high hyper jordan retro y
+              -> no candidate found (dropped)
+   1 reviews  basketball|Converse|kids|chuck cosmos ox taylor
+              -> candidate: basketball|Converse|adult|chuck lean ox taylor  (12 reviews)
+              -> candidate: basketball|Converse|adult|chuck ox taylor  (6 reviews)
+              -> candidate: basketball|Converse|adult|chuck ox taylor venice  (1 reviews)
+              -> candidate: basketball|Converse|adult|chuck ox taylor thunder  (1 reviews)
+              -> candidate: basketball|Converse|adult|chuck madison ox taylor  (1 reviews)
+              -> candidate: basketball|Converse|adult|chuck details ox taylor  (1 reviews)
+   1 reviews  basketball|Nike|kids|1 332148 air gg high jordan retro
+              -> no candidate found (dropped)
+   1 reviews  basketball|Adidas|kids|1 active issue n o
+              -> candidate: basketball|Adidas|adult|1 child issue n o  (5 reviews)
+              -> candidate: basketball|Adidas|adult|1 casual issue n o  (4 reviews)
+              -> candidate: basketball|Adidas|adult|1 issue legacy n o  (1 reviews)
+              -> candidate: basketball|Adidas|adult|1 issue juniors n o  (1 reviews)
+   1 reviews  basketball|Nike|kids|air blast more uptempo
+              -> candidate: basketball|Nike|adult|air more uptempo  (1 reviews)

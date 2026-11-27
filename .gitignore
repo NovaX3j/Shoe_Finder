@@ -20,3 +20,10 @@ results/step9b_logs/
 ~$*
 Thumbs.db
 desktop.ini
+
+# Secrets (API keys) - never commit
+.env
+
+# rebuildable model-output cache; YouTube API data (must be deleted within 30 days)
+results/step11_cache/
+results/phaseB1_shoe_ranking.*

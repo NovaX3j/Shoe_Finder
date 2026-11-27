@@ -1,0 +1,215 @@
+>>> step9c_deberta_aspects.py running 16:09 <<<
+Practice: 763 reviews, 3057 sentences | device cuda
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|##########| 390/390 [00:00<00:00, 10941.00it/s]
+[transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-large
+Key                                     | Status     | 
+----------------------------------------+------------+-
+mask_predictions.classifier.bias        | UNEXPECTED | 
+mask_predictions.classifier.weight      | UNEXPECTED | 
+mask_predictions.dense.bias             | UNEXPECTED | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED | 
+mask_predictions.dense.weight           | UNEXPECTED | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | 
+lm_predictions.lm_head.bias             | UNEXPECTED | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                       | MISSING    | 
+pooler.dense.bias                       | MISSING    | 
+classifier.bias                         | MISSING    | 
+pooler.dense.weight                     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+C:\Users\ASUS\Desktop\Purdue\LaunchPad\.venv\Lib\site-packages\transformers\modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+W1119 16:09:34.847000 30440 Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+    step 100/612  loss 0.3315
+    step 200/612  loss 0.3062
+    step 300/612  loss 0.1787
+    step 400/612  loss 0.2473
+    step 500/612  loss 0.1338
+    step 600/612  loss 0.1878
+    step 612/612  loss 0.1931
+  round 1/5 done in 363s (total 6 min)
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|##########| 390/390 [00:00<00:00, 8445.04it/s]
+[transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-large
+Key                                     | Status     | 
+----------------------------------------+------------+-
+mask_predictions.classifier.bias        | UNEXPECTED | 
+mask_predictions.classifier.weight      | UNEXPECTED | 
+mask_predictions.dense.bias             | UNEXPECTED | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED | 
+mask_predictions.dense.weight           | UNEXPECTED | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | 
+lm_predictions.lm_head.bias             | UNEXPECTED | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                       | MISSING    | 
+pooler.dense.bias                       | MISSING    | 
+classifier.bias                         | MISSING    | 
+pooler.dense.weight                     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    step 100/612  loss 0.2657
+    step 200/612  loss 0.2373
+    step 300/612  loss 0.2686
+    step 400/612  loss 0.1951
+    step 500/612  loss 0.3307
+    step 600/612  loss 0.1117
+    step 612/612  loss 0.2363
+  round 2/5 done in 354s (total 12 min)
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|##########| 390/390 [00:00<00:00, 8766.00it/s]
+[transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-large
+Key                                     | Status     | 
+----------------------------------------+------------+-
+mask_predictions.classifier.bias        | UNEXPECTED | 
+mask_predictions.classifier.weight      | UNEXPECTED | 
+mask_predictions.dense.bias             | UNEXPECTED | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED | 
+mask_predictions.dense.weight           | UNEXPECTED | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | 
+lm_predictions.lm_head.bias             | UNEXPECTED | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                       | MISSING    | 
+pooler.dense.bias                       | MISSING    | 
+classifier.bias                         | MISSING    | 
+pooler.dense.weight                     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    step 100/612  loss 0.2430
+    step 200/612  loss 0.1922
+    step 300/612  loss 0.2294
+    step 400/612  loss 0.1989
+    step 500/612  loss 0.2637
+    step 600/612  loss 0.1809
+    step 612/612  loss 0.2957
+  round 3/5 done in 345s (total 18 min)
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|##########| 390/390 [00:00<00:00, 7250.12it/s]
+[transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-large
+Key                                     | Status     | 
+----------------------------------------+------------+-
+mask_predictions.classifier.bias        | UNEXPECTED | 
+mask_predictions.classifier.weight      | UNEXPECTED | 
+mask_predictions.dense.bias             | UNEXPECTED | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED | 
+mask_predictions.dense.weight           | UNEXPECTED | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | 
+lm_predictions.lm_head.bias             | UNEXPECTED | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                       | MISSING    | 
+pooler.dense.bias                       | MISSING    | 
+classifier.bias                         | MISSING    | 
+pooler.dense.weight                     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    step 100/612  loss 0.2728
+    step 200/612  loss 0.2882
+    step 300/612  loss 0.1563
+    step 400/612  loss 0.2518
+    step 500/612  loss 0.1208
+    step 600/612  loss 0.1877
+    step 612/612  loss 0.1306
+  round 4/5 done in 351s (total 24 min)
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|##########| 390/390 [00:00<00:00, 10329.04it/s]
+[transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-large
+Key                                     | Status     | 
+----------------------------------------+------------+-
+mask_predictions.classifier.bias        | UNEXPECTED | 
+mask_predictions.classifier.weight      | UNEXPECTED | 
+mask_predictions.dense.bias             | UNEXPECTED | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED | 
+mask_predictions.dense.weight           | UNEXPECTED | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | 
+lm_predictions.lm_head.bias             | UNEXPECTED | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                       | MISSING    | 
+pooler.dense.bias                       | MISSING    | 
+classifier.bias                         | MISSING    | 
+pooler.dense.weight                     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    step 100/612  loss 0.3464
+    step 200/612  loss 0.3117
+    step 300/612  loss 0.2653
+    step 400/612  loss 0.2588
+    step 500/612  loss 0.2034
+    step 600/612  loss 0.1254
+    step 612/612  loss 0.1861
+  round 5/5 done in 343s (total 29 min)
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|##########| 390/390 [00:00<00:00, 9115.00it/s]
+[transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-large
+Key                                     | Status     | 
+----------------------------------------+------------+-
+mask_predictions.classifier.bias        | UNEXPECTED | 
+mask_predictions.classifier.weight      | UNEXPECTED | 
+mask_predictions.dense.bias             | UNEXPECTED | 
+lm_predictions.lm_head.dense.weight     | UNEXPECTED | 
+mask_predictions.dense.weight           | UNEXPECTED | 
+lm_predictions.lm_head.dense.bias       | UNEXPECTED | 
+mask_predictions.LayerNorm.bias         | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | 
+lm_predictions.lm_head.bias             | UNEXPECTED | 
+mask_predictions.LayerNorm.weight       | UNEXPECTED | 
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                       | MISSING    | 
+pooler.dense.bias                       | MISSING    | 
+classifier.bias                         | MISSING    | 
+pooler.dense.weight                     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    step 100/768  loss 0.2810
+    step 200/768  loss 0.2687
+    step 300/768  loss 0.1071
+    step 400/768  loss 0.1619
+    step 500/768  loss 0.2288
+    step 600/768  loss 0.1404
+    step 700/768  loss 0.1617
+    step 768/768  loss 0.2052
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:01<00:00,  1.59s/it]Writing model shards: 100%|##########| 1/1 [00:01<00:00,  1.59s/it]
+
+STEP 9c - ONE FINE-TUNED DeBERTa-v3-large FOR ALL 7 ATTRIBUTES (2026-11-19 16:38)
+Practice stack: 763 reviews, 3057 sentences, same 5 folds as Step 9b (split by review). Exam stack untouched.
+Settings: lr 1e-05, 4 passes, batch 16, bf16, 8-bit AdamW
+
+attribute   mentions  9c alone  9c hybrid  cut-off  9b hybrid  better
+traction         103      0.00       0.83      0.3       0.87  9b
+cushioning       122      0.00       0.76      0.3       0.79  9b
+support          284      0.42       0.91      0.7       0.92  9b
+durability       282      0.17       0.66     0.25       0.82  9b
+comfort          370      0.55       0.72     0.65       0.85  9b
+fit              506      0.77       0.84      0.6       0.87  9b
+looks            350      0.42       0.72     0.25       0.87  9b
+
+'9c hybrid' = core word OR DeBERTa confidence >= cut-off (same rule as 9b).
+Cut-offs were tuned on these same practice results (as in 9b), so both are slightly
+optimistic in the same way; the exam stack (Step 12) gives the honest numbers.
+Differences under ~0.01 F1 are treated as a tie.
+
+Final model trained on all 3057 practice sentences in 422s, saved to C:\Users\ASUS\Desktop\Purdue\LaunchPad\models\step9c_deberta_aspects
+
+Saved to: C:\Users\ASUS\Desktop\Purdue\LaunchPad\results\step9c_deberta_aspects.txt

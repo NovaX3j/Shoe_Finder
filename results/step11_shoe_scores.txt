@@ -1,0 +1,79 @@
+STEP 11 - SHOE SCORES (2026-11-27 11:55)
+Aspect detector: Step 9b | sentiment: Step 10c fine-tuned DeBERTa
+
+  basketball reviews used: 6939
+  duplicate reviews skipped: 263
+  sentences: 15174
+  attribute mentions: 8753
+  shoe models: 331
+  kids models merged into adult: 23
+  kids models dropped (no approved match): 56
+
+0-10 scale: separate per attribute; % good mapped so the 'to 0' value -> 0 and 'to 10' value -> 10 (PROVISIONAL: 5th/95th percentile of that attribute)
+
+attribute   avg % good shoes shown limited data   to 0  to 10  score spread (10/50/90th pct)
+traction           83%           8            8    67%    94%  1.1/7.1/9.6
+cushioning         64%           9            8    35%    88%  1.8/3.6/9.4
+support            79%          30           27    64%    91%  1.1/7.5/9.7
+durability         52%          33           30    36%    75%  0.4/5.1/8.5
+comfort            83%         121           97    61%    94%  1.1/6.7/9.9
+fit                54%         155          111    29%    73%  1.1/5.8/9.3
+looks              93%         119           89    82%    98%  2.6/8.8/9.8
+
+Top and bottom shoes per attribute (sanity check; most-reviewed shoes only where possible):
+  TRACTION
+    top    10.0  (26 reviews) adidas Performance Men's Crazylight Boost Low 2016 Basketball Shoe
+    top     9.4  (343 reviews) adidas Performance Men's Cloudfoam Ilation Mid Basketball Shoe
+    top     9.1  (37 reviews) adidas Men's Team Court Mid Basketball Shoes
+    bottom  2.6  (92 reviews) adidas Performance Men's Cross 'Em 3 Basketball Shoe
+    bottom  1.6  (58 reviews) NIKE Men's Prime Hype DF II Basketball Shoe
+    bottom  0.0  (185 reviews) AND 1 Men's Rocket 3.0 Mid Basketball Shoe
+  CUSHIONING
+    top    10.0  (343 reviews) adidas Performance Men's Cloudfoam Ilation Mid Basketball Shoe
+    top     9.2  (51 reviews) adidas Performance Men's D Rose 5 Boost Basketball Shoe
+    top     8.5  (89 reviews) adidas Performance Men's Cloudfoam Ilation Basketball Shoe
+    bottom  3.2  (58 reviews) AND 1 Men's Rocket 4.0 Basketball Shoe
+    bottom  2.3  (166 reviews) adidas Performance Men's Isolation 2 Low Basketball Shoe
+    bottom  0.0  (185 reviews) AND 1 Men's Rocket 3.0 Mid Basketball Shoe
+  SUPPORT
+    top    10.0  (107 reviews) Under Armour Men's Jet Mid Basketball Shoe, Black/Steel/White
+    top    10.0  (92 reviews) adidas Performance Men's Cross 'Em 3 Basketball Shoe
+    top    10.0  (55 reviews) adidas Performance Men's Court Fury Basketball Shoe
+    bottom  1.0  (166 reviews) adidas Performance Men's Isolation 2 Low Basketball Shoe
+    bottom  0.0  (89 reviews) adidas Performance Men's Cloudfoam Ilation Basketball Shoe
+    bottom  0.0  (89 reviews) adidas Performance Men's Amplify Basketball Shoe
+  DURABILITY
+    top    10.0  (72 reviews) adidas Performance Men's NXT LVL SPD Next Level Speed 3 Performance Ba
+    top    10.0  (52 reviews) Converse Unisex Chuck Taylor All Star Hi Basketball Shoe
+    top     9.1  (45 reviews) adidas NEO Men's Bbadidas Raleigh Lifestyle Basketball Sneaker
+    bottom  0.0  (48 reviews) adidas Originals Men's Superstar Festival Pack Lifestyle Basketball-St
+    bottom  0.0  (41 reviews) adidas Performance Men's Lite Racer Basketball Shoe
+    bottom  0.0  (33 reviews) adidas Performance Men's 3 Series 2014 Basketball Shoe
+  COMFORT
+    top    10.0  (66 reviews) Under Armour Men's Lockdown Basketball Shoe
+    top    10.0  (55 reviews) adidas Performance Men's Court Fury Basketball Shoe
+    top    10.0  (45 reviews) NIKE Men's Lunar Hyperquickness TB Basketball Shoes
+    bottom  0.0  (13 reviews) AND 1 Men's Xcelerate 2 Basketball Shoe
+    bottom  0.0  (10 reviews) ASICS Men's GEL-Crossover Basketball Shoe
+    bottom  0.0  (6 reviews) adidas Performance Men's D Rose Englewood II Basketball Shoe
+  FIT
+    top    10.0  (58 reviews) NIKE Men's Prime Hype DF II Basketball Shoe
+    top    10.0  (51 reviews) adidas Performance Men's D Rose 5 Boost Basketball Shoe
+    top    10.0  (30 reviews) Jordan Nike Air SC-3 Mens Basketball Shoes
+    bottom  0.0  (10 reviews) NIKE Women's Air Force 1 Hi Premium Black/Black Gum Med Brown Sail Bas
+    bottom  0.0  (9 reviews) New Balance Men's BB82 Basketball Shoe
+    bottom  0.0  (5 reviews) AND 1 Men's Fantom 2-M Basketball Shoe
+  LOOKS
+    top    10.0  (107 reviews) Under Armour Men's Jet Mid Basketball Shoe, Black/Steel/White
+    top    10.0  (72 reviews) adidas Performance Men's NXT LVL SPD Next Level Speed 3 Performance Ba
+    top    10.0  (71 reviews) NIKE Men's Air Visi Pro V Basketball Shoe
+    bottom  0.0  (22 reviews) adidas Performance Men's  NXT LVL SPD IV Basketball Shoes
+    bottom  0.0  (13 reviews) Nike Mens Air Trainer Max 91 Basketball Shoes
+    bottom  0.0  (7 reviews) Fila Men's Shake and Bake 2 Basketball Shoe
+
+Not yet confirmed by Vedant (recommended defaults used):
+  - quotes: up to 2 praise + 2 complaints, most confident, <= 25 words, one per review
+  - 'limited data' flag below 15 non-neutral mentions
+  - pooled average per attribute (all mentions of all shoes together)
+  - 0-10 end points (see above); no overall score
+  - kids models: only exact-name merges used; fuzzy ones proposed in step11_kids_merge_proposals.txt

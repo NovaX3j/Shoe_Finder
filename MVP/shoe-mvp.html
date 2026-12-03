@@ -9,109 +9,181 @@
 <style>
 :root{
   --green:#163A2E; --green-light:#2B5F4C; --gold:#D7A23A; --ink:#161411;
-  --paper:#FBF9F5; --line:#DFDAD0; --muted:#726C5F; --card:#FFFFFF;
+  --paper:#F6F3EC; --card:#FFFFFF; --soft:#EEEAE1; --line:#E3DDD1; --muted:#6F695C;
+  --good:#2F9461; --mid:#C68A17; --bad:#C9533A;
+  --accent:var(--green); --on-accent:#FFFFFF;
+  --radius:16px; --shadow:0 1px 2px rgba(20,18,12,.05), 0 10px 28px rgba(20,18,12,.07);
+  --shadow-hover:0 2px 4px rgba(20,18,12,.06), 0 18px 40px rgba(20,18,12,.12);
   box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){ --paper:#14130F; --card:#1C1A15; --ink:#F2EFE8; --line:#34301F; --muted:#9A917C; }
+  :root:not([data-theme="light"]){ --paper:#11100D; --card:#1A1814; --soft:#26231C; --ink:#F2EFE8; --line:#2D2920; --muted:#9C937E;
+    --good:#4CC38A; --mid:#E5B04A; --bad:#E77A5E; --accent:var(--gold); --on-accent:#17140D;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 30px rgba(0,0,0,.35); --shadow-hover:0 2px 4px rgba(0,0,0,.4), 0 20px 44px rgba(0,0,0,.5); }
 }
-:root[data-theme="dark"]{ --paper:#14130F; --card:#1C1A15; --ink:#F2EFE8; --line:#34301F; --muted:#9A917C; }
+:root[data-theme="dark"]{ --paper:#11100D; --card:#1A1814; --soft:#26231C; --ink:#F2EFE8; --line:#2D2920; --muted:#9C937E;
+  --good:#4CC38A; --mid:#E5B04A; --bad:#E77A5E; --accent:var(--gold); --on-accent:#17140D;
+  --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 30px rgba(0,0,0,.35); --shadow-hover:0 2px 4px rgba(0,0,0,.4), 0 20px 44px rgba(0,0,0,.5); }
 *{box-sizing:border-box;}
-html{scroll-padding-top:env(safe-area-inset-top,0px); height:100%;}
-body{margin:0; font-family:'Inter',sans-serif; background:var(--paper); color:var(--ink); height:100%;}
-h1,h2,h3,.display{font-family:'Oswald',sans-serif; letter-spacing:.01em; margin:0;}
+html{scroll-padding-top:env(safe-area-inset-top,0px); min-height:100%;}
+body{margin:0; font-family:'Inter',sans-serif; color:var(--ink); min-height:100%;
+  background:radial-gradient(900px 420px at 8% -8%, color-mix(in srgb, var(--gold) 13%, transparent), transparent 70%),
+             radial-gradient(800px 400px at 100% 0%, color-mix(in srgb, var(--green-light) 14%, transparent), transparent 70%), var(--paper);
+  background-attachment:fixed; -webkit-font-smoothing:antialiased;}
+h1,h2,h3,.display{font-family:'Oswald',sans-serif; letter-spacing:.01em; margin:0; font-weight:600;}
 a{color:inherit;}
-header.top{display:flex; align-items:center; justify-content:space-between; padding:18px 28px; border-bottom:2px solid var(--green); position:sticky; top:env(safe-area-inset-top,0px); background:var(--paper); z-index:5;}
-header.top .brand{font-family:'Oswald',sans-serif; font-weight:700; font-size:1.3rem; color:var(--green); cursor:pointer;}
-/* dark mode (manual or system): green text is unreadable on the dark background -> use gold */
-:root[data-theme="dark"] header.top .brand, :root[data-theme="dark"] .rating, :root[data-theme="dark"] .back-link{color:var(--gold);}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]) header.top .brand, :root:not([data-theme="light"]) .rating,
-  :root:not([data-theme="light"]) .side .price-big, :root:not([data-theme="light"]) .back-link,
-  :root:not([data-theme="light"]) .src-list a, :root:not([data-theme="light"]) .buy-row a{color:var(--gold);}
-}
-main{max-width:1100px; margin:0 auto; padding:28px; overflow-x:hidden;}
+header.top{display:flex; align-items:center; justify-content:space-between; padding:14px 32px; position:sticky; top:env(safe-area-inset-top,0px); z-index:5;
+  background:color-mix(in srgb, var(--paper) 82%, transparent); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--line);}
+header.top .brand{display:flex; align-items:center; gap:10px; font-family:'Oswald',sans-serif; font-weight:700; font-size:1.35rem; color:var(--ink); cursor:pointer; letter-spacing:.02em;}
+header.top .brand svg{width:28px; height:28px; flex:0 0 auto;}
+header.top .brand b{color:var(--accent); font-weight:700;}
+.back-link{color:var(--accent); font-size:.88rem; cursor:pointer; font-weight:500; display:inline-flex; align-items:center; gap:6px;}
+.back-link:hover{text-decoration:underline; text-underline-offset:3px;}
+main{max-width:1160px; margin:0 auto; padding:30px 32px; overflow-x:hidden;}
 .view{display:none;}
-.view.active{display:block;}
+.view.active{display:block; animation:fade .25s ease;}
+@keyframes fade{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:none;}}
+.eyebrow{font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:600;}
 
-/* --- Sport picker --- */
-.sport-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:24px;}
-.sport-card{background:var(--card); border:1px solid var(--line); border-left:5px solid var(--green); padding:26px 22px; cursor:pointer; transition:border-color .15s ease, transform .1s ease;}
-.sport-card:hover{border-left-color:var(--gold); transform:translateX(2px);}
-.sport-card h3{font-size:1.5rem; color:var(--ink);}
-.sport-card p{margin:8px 0 0; color:var(--muted); font-size:.9rem;}
-.intro{max-width:620px; color:var(--muted); font-size:1.02rem; line-height:1.55;}
+/* --- Home --- */
+.hero{display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center; padding:28px 0 8px;}
+.hero h1{font-size:3.4rem; line-height:1.04; margin:12px 0 18px;}
+.hero h1 em{font-style:normal; color:var(--gold);}
+.intro{max-width:560px; color:var(--muted); font-size:1.05rem; line-height:1.6; margin:0;}
+.stats{display:flex; gap:34px; margin-top:28px; flex-wrap:wrap;}
+.stat b{display:block; font-family:'Oswald',sans-serif; font-size:1.9rem; font-weight:600; line-height:1.1;}
+.stat span{font-size:.76rem; color:var(--muted);}
+.hero-art{position:relative; height:380px;}
+.hero-art .tile{position:absolute; width:62%; aspect-ratio:1/1; background:#fff; border-radius:22px; box-shadow:var(--shadow-hover); padding:16px; overflow:hidden;}
+.hero-art .tile img{width:100%; height:100%; object-fit:contain; display:block;}
+.hero-art .t1{left:0; top:24px; transform:rotate(-7deg);}
+.hero-art .t2{right:0; top:0; transform:rotate(6deg); width:54%;}
+.hero-art .t3{left:24%; bottom:0; transform:rotate(-1deg); width:56%;}
+.cta{display:inline-flex; align-items:center; gap:8px; margin-top:28px; background:var(--accent); color:var(--on-accent); border:none; border-radius:12px; padding:13px 22px; font-family:'Oswald',sans-serif; font-size:1rem; letter-spacing:.03em; cursor:pointer; box-shadow:var(--shadow); transition:transform .15s ease, box-shadow .15s ease;}
+.cta:hover{transform:translateY(-2px); box-shadow:var(--shadow-hover);}
+.section-title{font-size:1.5rem; margin:56px 0 18px;}
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+.step{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow);}
+.step .num{display:inline-grid; place-items:center; width:32px; height:32px; border-radius:50%; background:color-mix(in srgb, var(--gold) 20%, transparent); color:var(--gold); font-family:'Oswald'; font-weight:700; margin-bottom:12px;}
+.step h3{font-size:1.15rem; margin-bottom:6px;}
+.step p{margin:0; color:var(--muted); font-size:.88rem; line-height:1.55;}
+.sport-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px;}
+.sport-card{position:relative; overflow:hidden; background:linear-gradient(135deg, var(--green), var(--green-light)); color:#fff; border-radius:var(--radius); padding:28px; cursor:pointer; box-shadow:var(--shadow); transition:transform .15s ease, box-shadow .15s ease;}
+.sport-card:hover{transform:translateY(-3px); box-shadow:var(--shadow-hover);}
+.sport-card h3{font-size:1.9rem; color:#fff;}
+.sport-card p{margin:8px 0 0; color:rgba(255,255,255,.78); font-size:.9rem; max-width:80%;}
+.sport-card .go{margin-top:18px; display:inline-block; font-family:'Oswald'; color:var(--gold); letter-spacing:.04em;}
+.sport-card svg{position:absolute; right:-28px; bottom:-28px; width:150px; height:150px; opacity:.2;}
 
 /* --- Listing --- */
-.listing-head{display:flex; align-items:flex-start; justify-content:space-between; gap:20px; flex-wrap:wrap; margin-bottom:22px;}
-.back-link{color:var(--green-light); font-size:.9rem; cursor:pointer; text-decoration:underline; text-underline-offset:3px;}
-.tune-btn{background:var(--green); color:#fff; border:none; padding:10px 16px; font-family:'Oswald',sans-serif; font-size:.85rem; cursor:pointer;}
-.tune-panel{display:none; background:var(--card); border:1px solid var(--line); padding:18px; margin-bottom:22px;}
-.tune-panel.open{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px;}
-.tune-field label{display:block; font-size:.78rem; color:var(--muted); margin-bottom:4px;}
-.tune-field .valrow{display:flex; justify-content:space-between; font-size:.8rem; color:var(--muted);}
+.listing-head{display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap; margin-bottom:20px;}
+.listing-head h2{font-size:2.3rem; margin-top:8px;}
+.tune-btn{background:var(--accent); color:var(--on-accent); border:none; border-radius:12px; padding:11px 18px; font-family:'Oswald',sans-serif; font-size:.92rem; letter-spacing:.03em; cursor:pointer; box-shadow:var(--shadow);}
+.filters{display:flex; gap:10px; flex-wrap:wrap; margin:0 0 16px;}
+.filters input, .filters select{font:inherit; font-size:.92rem; padding:11px 14px; border:1px solid var(--line); border-radius:12px; background:var(--card); color:var(--ink); min-width:0; box-shadow:var(--shadow);}
+.filters input:focus, .filters select:focus{outline:2px solid color-mix(in srgb, var(--gold) 60%, transparent); outline-offset:1px;}
+.filters input{flex:1 1 260px;}
+.tune-panel{display:none; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; margin-bottom:20px; box-shadow:var(--shadow);}
+.tune-panel.open{display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:18px 22px;}
+.tune-field label{display:block; font-size:.82rem; color:var(--ink); font-weight:500; margin-bottom:4px; cursor:pointer;}
+.tune-field .valrow{display:flex; justify-content:space-between; align-items:center; font-size:.8rem; color:var(--muted);}
+.tune-field .valrow span{font-family:'Oswald'; font-size:.95rem; color:var(--gold);}
+.tune-field.off{opacity:.4;}
+.tune-field label input{margin:0 6px 0 0; vertical-align:-2px; accent-color:var(--gold);}
+.tune-note{grid-column:1/-1; margin:0; font-size:.78rem; color:var(--muted); line-height:1.5;}
 input[type=range]{width:100%; accent-color:var(--gold);}
-.shoe-list{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:18px;}
-.shoe-card{display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); padding:0 0 16px; cursor:pointer; transition:border-color .15s ease, transform .1s ease;}
-.shoe-card:hover{border-color:var(--gold); transform:translateY(-2px);}
-.shoe-photo{width:100%; aspect-ratio:1/1; background:linear-gradient(135deg,var(--green),var(--green-light)); display:flex; align-items:center; justify-content:center; color:var(--gold); font-family:'Oswald'; font-size:.8rem; text-align:center; padding:10px; margin-bottom:12px;}
-.shoe-photo:has(img){padding:0; background:#fff;}
-.shoe-photo img{width:100%; height:100%; object-fit:contain; display:block;}
-.shoe-card-body{padding:0 16px; display:flex; flex-direction:column; gap:4px;}
-.shoe-name{font-size:1.02rem; font-weight:600; line-height:1.3;}
-.shoe-brand{color:var(--muted); font-size:.82rem;}
-.rating{font-family:'Oswald'; font-size:1.15rem; color:var(--green-light);}
-:root[data-theme="dark"] .rating{color:var(--gold);}
-.rating span{font-size:.68rem; color:var(--muted); font-family:'Inter'; font-weight:400;}
-.price{font-size:.92rem; font-weight:600; margin-top:2px;}
-.shoe-desc{font-size:.8rem; color:var(--muted); line-height:1.4; margin-top:6px;}
+.list-count{color:var(--muted); font-size:.82rem; margin:0 0 14px;}
+.shoe-list{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:20px;}
+.shoe-card{display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; cursor:pointer; box-shadow:var(--shadow); transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;}
+.shoe-card:hover{transform:translateY(-4px); box-shadow:var(--shadow-hover); border-color:color-mix(in srgb, var(--gold) 55%, var(--line));}
+.shoe-photo{position:relative; width:100%; aspect-ratio:4/3; overflow:hidden; background:#fff; display:flex; align-items:center; justify-content:center; padding:14px;}
+.shoe-photo img{position:absolute; inset:14px; width:calc(100% - 28px); height:calc(100% - 28px); object-fit:contain; display:block; transition:transform .25s ease;}
+.shoe-card:hover .shoe-photo img{transform:scale(1.05);}
+.score-badge{position:absolute; top:10px; left:10px; width:48px; height:48px; border-radius:50%; display:grid; place-items:center; font-family:'Oswald'; font-size:1.12rem; font-weight:600; color:#fff; box-shadow:0 4px 12px rgba(0,0,0,.18);}
+.score-badge.good{background:var(--good);} .score-badge.mid{background:var(--mid);} .score-badge.bad{background:var(--bad);}
+.shoe-card-body{padding:14px 16px 16px; display:flex; flex-direction:column; gap:6px; flex:1;}
+.shoe-brand{color:var(--muted); font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; font-weight:600;}
+.shoe-name{font-size:1rem; font-weight:600; line-height:1.3; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.6em;}
+.mini{display:grid; grid-template-columns:76px 1fr 28px; gap:6px 8px; align-items:center; font-size:.72rem; color:var(--muted); margin:6px 0 2px;}
+.mini b{font-weight:600; color:var(--ink); text-align:right; font-size:.74rem;}
+.mini .na{color:var(--muted); font-weight:400;}
+.bar{height:6px; background:var(--soft); border-radius:99px; overflow:hidden;}
+.bar i{display:block; height:100%; border-radius:99px;}
+.bar i.good{background:var(--good);} .bar i.mid{background:var(--mid);} .bar i.bad{background:var(--bad);}
+.shoe-meta{font-size:.72rem; color:var(--muted); margin-top:auto; padding-top:8px; border-top:1px solid var(--line);}
+.more-btn{display:block; margin:28px auto 0; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:12px; padding:12px 26px; font-family:'Oswald',sans-serif; font-size:.95rem; cursor:pointer; box-shadow:var(--shadow);}
+.more-btn:hover{border-color:var(--gold);}
+.method{max-width:780px; margin:28px 0 0; color:var(--muted); font-size:.8rem; line-height:1.6;}
 
 /* --- Detail --- */
-.detail-grid{display:grid; grid-template-columns:260px 1fr 260px; gap:28px;}
-@media (max-width:820px){ .detail-grid{grid-template-columns:1fr;} }
-.gallery-main{width:100%; aspect-ratio:1/1; background:linear-gradient(135deg,var(--green),var(--green-light)); display:flex; align-items:center; justify-content:center; color:var(--gold); font-family:'Oswald'; text-align:center; padding:10px;}
-.gallery-thumbs{display:flex; gap:8px; margin-top:8px; overflow-x:auto; padding:3px;}
-.gallery-main:has(img){padding:0; background:#fff;}
+.detail-head{display:flex; justify-content:space-between; align-items:center; gap:28px; margin:0; padding:24px 28px; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);}
+.detail-head h1{font-size:2.2rem; line-height:1.1; margin:6px 0 8px; max-width:780px;}
+.detail-head .sub{color:var(--muted); font-size:.88rem;}
+.ring{--v:0; --c:var(--good); flex:0 0 auto; width:112px; height:112px; border-radius:50%; display:grid; place-items:center;
+  background:conic-gradient(var(--c) calc(var(--v) * 36deg), var(--soft) 0);}
+.ring > div{width:88px; height:88px; border-radius:50%; background:var(--card); display:grid; place-items:center; text-align:center;}
+.ring b{font-family:'Oswald'; font-size:1.9rem; line-height:1;} .ring small{display:block; font-size:.62rem; color:var(--muted); letter-spacing:.08em; text-transform:uppercase;}
+.detail-grid{display:grid; grid-template-columns:400px 1fr; gap:28px; align-items:start;}
+@media (max-width:900px){ .detail-grid{grid-template-columns:1fr;} .hero{grid-template-columns:1fr;} .steps{grid-template-columns:1fr;} }
+.gallery-main{width:100%; aspect-ratio:1/1; background:#fff; border-radius:var(--radius); padding:20px; box-shadow:var(--shadow); border:1px solid var(--line); display:flex; align-items:center; justify-content:center;}
 .gallery-main img{width:100%; height:100%; object-fit:contain; display:block;}
-.gallery-thumbs img{width:48px; height:48px; flex:0 0 auto; object-fit:cover; background:#fff; opacity:.55; cursor:pointer;}
-.gallery-thumbs img.active{opacity:1; outline:2px solid var(--gold);}
-.attr-row{display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px solid var(--line);}
-.attr-bar{flex:1; height:6px; background:var(--line); margin:0 12px; position:relative;}
-.attr-bar i{position:absolute; left:0; top:0; bottom:0; background:var(--gold); display:block;}
-.buy-row{display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid var(--line); font-size:.92rem;}
-.side h2{font-size:1.4rem; margin-bottom:4px;}
-.side .brand-tag{color:var(--muted); font-size:.85rem; margin-bottom:14px;}
-.side .price-big{font-family:'Oswald'; font-size:1.6rem; color:var(--green-light); margin-bottom:14px;}
-:root[data-theme="dark"] .side .price-big{color:var(--gold);}
-.side p{line-height:1.5; font-size:.92rem; color:var(--muted);}
+.gallery-thumbs{display:flex; gap:8px; margin-top:12px; overflow-x:auto; padding:3px;}
+.gallery-thumbs img{width:62px; height:62px; flex:0 0 auto; object-fit:contain; background:#fff; border-radius:10px; padding:4px; opacity:.6; cursor:pointer; border:1px solid var(--line); transition:opacity .15s ease;}
+.gallery-thumbs img:hover{opacity:.9;}
+.gallery-thumbs img.active{opacity:1; outline:2px solid var(--gold); outline-offset:1px;}
+.panel{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:8px 24px 14px; box-shadow:var(--shadow);}
+.panel h3{font-size:1.2rem; margin:16px 0 4px;}
+.panel .hint{font-size:.76rem; color:var(--muted); margin:0 0 6px;}
+.attr{padding:14px 0; border-bottom:1px solid var(--line);}
+.attr:last-child{border-bottom:none;}
+.attr-top{display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.attr-top span{font-weight:600; font-size:.95rem;}
+.attr-top b{font-family:'Oswald'; font-size:1.25rem; font-weight:600;}
+.attr-top b small{font-size:.72rem; color:var(--muted); font-family:'Inter'; font-weight:400;}
+.attr-top b.good{color:var(--good);} .attr-top b.mid{color:var(--mid);} .attr-top b.bad{color:var(--bad);}
+.attr .bar{height:9px; margin:9px 0 9px;}
+.quote{margin:0; font-size:.86rem; line-height:1.5; color:var(--ink); border-left:3px solid var(--gold); padding:2px 0 2px 12px; opacity:.9;}
+.quote::before{content:'\201C';} .quote::after{content:'\201D';}
+.stat-line{font-size:.72rem; color:var(--muted); margin-top:6px;}
+.chip{display:inline-block; font-size:.72rem; padding:3px 9px; border-radius:99px; background:var(--soft); color:var(--muted);}
+.limited{color:var(--mid);}
+.about{margin-top:20px;}
+.about p{color:var(--muted); line-height:1.6; font-size:.9rem; margin:6px 0 0;}
+.btn-row{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;}
+.btn{display:inline-flex; align-items:center; gap:6px; padding:11px 18px; border-radius:12px; background:var(--accent); color:var(--on-accent); text-decoration:none; font-weight:600; font-size:.88rem; box-shadow:var(--shadow); transition:transform .15s ease;}
+.btn:hover{transform:translateY(-2px);}
+.btn.ghost{background:var(--card); color:var(--ink); border:1px solid var(--line);}
 .unrated{color:var(--muted); font-size:.8rem;}
-.evidence{font-size:.74rem; color:var(--muted); line-height:1.4; margin:-3px 0 8px;}
-.method{max-width:760px; margin:22px 0 0; color:var(--muted); font-size:.8rem; line-height:1.5;}
-.src-list{margin-top:14px; font-size:.82rem; line-height:1.6;}
-.src-list a, .buy-row a{color:var(--green-light);}
-:root[data-theme="dark"] .src-list a, :root[data-theme="dark"] .buy-row a{color:var(--gold);}
-.filters{display:flex; gap:10px; flex-wrap:wrap; margin:-6px 0 16px;}
-.filters input, .filters select{font:inherit; font-size:.9rem; padding:9px 12px; border:1px solid var(--line); background:var(--card); color:var(--ink); min-width:0;}
-.filters input{flex:1 1 260px;}
-.list-count{color:var(--muted); font-size:.82rem; margin:0 0 12px;}
-.shoe-meta{font-size:.74rem; color:var(--muted);}
-.tune-field.off{opacity:.45;}
-.tune-field label input{margin:0 4px 0 0; vertical-align:-1px; accent-color:var(--green);}
-.tune-note{grid-column:1/-1; margin:0; font-size:.78rem; color:var(--muted);}
-.more-btn{display:block; margin:22px auto 0; background:var(--green); color:#fff; border:none; padding:11px 22px; font-family:'Oswald',sans-serif; font-size:.9rem; cursor:pointer;}
-footer.note{max-width:1100px; margin:10px auto 40px; padding:0 28px; color:var(--muted); font-size:.78rem;}
+footer.note{max-width:1160px; margin:20px auto 44px; padding:20px 32px 0; color:var(--muted); font-size:.76rem; line-height:1.6; border-top:1px solid var(--line);}
 </style>
 </head>
 <body>
 <header class="top">
-  <div class="brand" onclick="showSportPicker()">Shoe Finder</div>
+  <div class="brand" onclick="showSportPicker()"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#D7A23A"/><path d="M2 16h28M16 2v28M6.5 6.5c4.5 4 4.5 15 0 19M25.5 6.5c-4.5 4-4.5 15 0 19" stroke="#1A1814" stroke-width="1.6" fill="none"/></svg><span>Shoe <b>Finder</b></span></div>
   <div class="back-link" id="headerBack" style="display:none" onclick="goBack()">&larr; back</div>
 </header>
 <main>
 
   <section class="view active" id="view-sports">
-    <h1 class="display" style="font-size:2.1rem;">What are you playing?</h1>
-    <p class="intro">Pick a sport and we'll rank hundreds of shoes by how well their attributes — traction, cushioning, support, durability, comfort, fit and looks — match what you want. Every score is computed by machine learning from real customer reviews.</p>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Purdue Launchpad &middot; machine-learning project</div>
+        <h1>Find your next pair by what <em>real buyers</em> say.</h1>
+        <p class="intro">Every shoe is scored 0&ndash;10 on traction, cushioning, support, durability, comfort, fit and looks &mdash; computed by fine-tuned language models that read every review sentence.</p>
+        <div class="stats" id="heroStats"></div>
+        <button class="cta" id="heroCta">Browse basketball shoes &rarr;</button>
+      </div>
+      <div class="hero-art" id="heroArt"></div>
+    </div>
+
+    <h2 class="section-title">How it works</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Read the reviews</h3><p>47,914 Amazon reviews of basketball shoes (Amazon Reviews 2023 research dataset), split into sentences.</p></div>
+      <div class="step"><div class="num">2</div><h3>Understand each sentence</h3><p>A SetFit model finds the attribute ("great grip" &rarr; traction); a fine-tuned DeBERTa decides if it's good or bad. Final exam: F1 0.85 and 90% accuracy on unseen reviews.</p></div>
+      <div class="step"><div class="num">3</div><h3>Score every shoe</h3><p>Positive share per attribute, pulled toward the average when evidence is thin, scaled 0&ndash;10. No score without 5 clear mentions from 3 reviews.</p></div>
+    </div>
+
+    <h2 class="section-title">Pick a sport</h2>
     <div class="sport-grid" id="sportGrid"></div>
   </section>
 
@@ -119,7 +191,7 @@ footer.note{max-width:1100px; margin:10px auto 40px; padding:0 28px; color:var(-
     <div class="listing-head">
       <div>
         <div class="back-link" onclick="showSportPicker()">&larr; all sports</div>
-        <h2 class="display" style="font-size:1.8rem; margin-top:6px;" id="listingTitle"></h2>
+        <h2 class="display" id="listingTitle"></h2>
       </div>
       <button class="tune-btn" onclick="toggleTune()">Tune attributes ▾</button>
     </div>
@@ -157,9 +229,37 @@ function countShoes(sport){ return Object.values(sport.brands).reduce((n,b)=>n+O
 function initSportGrid(){
   const grid = document.getElementById('sportGrid');
   if(!Object.keys(DB).length){ grid.innerHTML = '<p class="intro">Could not load basketball.js - keep it in the same folder as this page.</p>'; return; }
+  const ball = `<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#D7A23A"/><path d="M2 16h28M16 2v28M6.5 6.5c4.5 4 4.5 15 0 19M25.5 6.5c-4.5 4-4.5 15 0 19" stroke="#1A1814" stroke-width="1.6" fill="none"/></svg>`;
   grid.innerHTML = Object.entries(DB).map(([key,s])=>
-    `<div class="sport-card" onclick="openSport('${key}')"><h3>${esc(s.label)}</h3><p>${esc(s.blurb)}</p><p><strong>${countShoes(s)} shoes</strong></p></div>`
+    `<div class="sport-card" onclick="openSport('${key}')"><h3>${esc(s.label)}</h3><p>${esc(s.blurb)}</p><span class="go">${countShoes(s)} shoes &rarr;</span>${ball}</div>`
   ).join('');
+  // hero: live numbers + three of the most-reviewed shoes that have photos
+  const key = Object.keys(DB)[0];
+  const shoes = allShoes(key);
+  const reviews = shoes.reduce((n,s)=>n + (s.reviews||0), 0);
+  document.getElementById('heroStats').innerHTML =
+    `<div class="stat"><b>${shoes.length}</b><span>shoes scored</span></div>` +
+    `<div class="stat"><b>${reviews.toLocaleString()}</b><span>reviews behind the scores</span></div>` +
+    `<div class="stat"><b>${Object.keys(DB[key].attrs).length}</b><span>attributes per shoe</span></div>`;
+  document.getElementById('heroCta').onclick = ()=>openSport(key);
+  const picks = shoes.filter(s=>s.images && s.images.length).sort((a,b)=>b.reviews-a.reviews).slice(0,3);
+  document.getElementById('heroArt').innerHTML = picks.map((s,i)=>
+    `<div class="tile t${i+1}">${imgTag(s.images[0], s.brand + ' ' + s.name, i)}</div>`).join('');
+}
+function scoreClass(v){ return v >= 7 ? 'good' : v >= 4 ? 'mid' : 'bad'; }
+function miniBars(s, keys){
+  const labels = DB[state.sport].attrs;
+  return `<div class="mini">` + keys.map(k=>{
+    const v = s.attributes[k];
+    return (v===null || v===undefined)
+      ? `<span>${esc(labels[k])}</span><div class="bar"></div><b class="na">&ndash;</b>`
+      : `<span>${esc(labels[k])}</span><div class="bar"><i class="${scoreClass(v)}" style="width:${v*10}%"></i></div><b>${v.toFixed(1)}</b>`;
+  }).join('') + `</div>`;
+}
+function splitEvidence(t){
+  // '25 review sentences (68% positive) - "quote" - limited data'  ->  parts
+  const m = /^(.*?)(?: - "(.*)")?( - limited data)?$/.exec(t || '');
+  return {stats: m ? m[1] : t, quote: m && m[2] ? m[2] : '', limited: !!(m && m[3])};
 }
 
 function showView(id){
@@ -297,17 +397,18 @@ function renderListing(){
   document.getElementById('listCount').textContent = !shoes.length ? 'No shoes match your search.'
     : !chosen.length ? `Showing ${visible.length} of ${shoes.length} shoes (no attributes ticked, so no ranking)`
     : `Showing ${visible.length} of ${shoes.length} shoes, closest match first · ${full} have a score for every ticked attribute`;
+  const shown3 = (chosen.length ? chosen : attrKeys).slice(0, 3);     // mini bars follow the ticked attributes
   document.getElementById('shoeList').innerHTML = visible.map((s,i)=>{
     const n = ratedKeys(s, attrKeys).length;
-    const desc = s.desc.length > 130 ? s.desc.slice(0,127) + '...' : s.desc;
+    const overall = overallRating(s, attrKeys);
     return `<div class="shoe-card" onclick="openShoe(${i})">
-      <div class="shoe-photo">${imgTag(photosOf(s)[0], s.brand + ' ' + s.name, 0, 'loading="lazy"')}</div>
+      <div class="shoe-photo">${imgTag(photosOf(s)[0], s.brand + ' ' + s.name, 0, 'loading="lazy"')}
+        <div class="score-badge ${scoreClass(overall)}" title="Overall: average of the scored attributes">${overall.toFixed(1)}</div></div>
       <div class="shoe-card-body">
-        <div class="shoe-name">${esc(s.name)}</div>
         <div class="shoe-brand">${esc(s.brand)}</div>
-        <div class="rating">${overallRating(s, attrKeys).toFixed(1)}<span> / 10 overall</span></div>
+        <div class="shoe-name" title="${esc(s.name)}">${esc(s.name)}</div>
+        ${miniBars(s, shown3)}
         <div class="shoe-meta">${n} of ${attrKeys.length} attributes scored &middot; ${s.reviews} reviews</div>
-        <div class="shoe-desc">${esc(desc)}</div>
       </div>
     </div>`;
   }).join('');
@@ -325,31 +426,42 @@ function openShoe(i){
   const thumbs = photos.map((p,j)=>imgTag(p, brand + ' ' + name, j, `class="${j===0?'active':''}" onclick="selectPhoto(this)"`)).join('');
   const attrRows = Object.entries(sport.attrs).map(([k,label])=>{
     const v = data.attributes[k];
-    const bar = (v===null || v===undefined)
-      ? `<div class="attr-bar"></div><span class="unrated">Not enough reviews</span>`
-      : `<div class="attr-bar"><i style="width:${v*10}%"></i></div><span>${v}/10</span>`;
-    return `<div class="attr-row"><span>${esc(label)}</span>${bar}</div><div class="evidence">${esc(data.evidence[k])}</div>`;
+    const ev = splitEvidence(data.evidence[k]);
+    if(v===null || v===undefined){
+      return `<div class="attr"><div class="attr-top"><span>${esc(label)}</span><span class="chip">Not enough reviews</span></div>
+        <div class="bar"></div><div class="stat-line">${esc(ev.stats)}</div></div>`;
+    }
+    return `<div class="attr"><div class="attr-top"><span>${esc(label)}</span><b class="${scoreClass(v)}">${v.toFixed(1)}<small> / 10</small></b></div>
+      <div class="bar"><i class="${scoreClass(v)}" style="width:${v*10}%"></i></div>
+      ${ev.quote ? `<p class="quote">${esc(ev.quote)}</p>` : ''}
+      <div class="stat-line">${esc(ev.stats)}${ev.limited ? ' &middot; <span class="limited">limited data</span>' : ''}</div></div>`;
   }).join('');
   const q = encodeURIComponent(brand + ' ' + name + ' basketball shoe');
   const links = [...data.sources, ['Search Google Shopping', 'https://www.google.com/search?tbm=shop&q=' + q]];
-  const linkRows = links.map(([label,url])=>`<div class="buy-row"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a></div>`).join('');
+  const buttons = links.map(([label,url],j)=>`<a class="btn${j ? ' ghost' : ''}" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} &nearr;</a>`).join('');
+  const overall = overallRating(data, attrKeys);
   document.getElementById('detailGrid').innerHTML = `
+    <div class="detail-head" style="grid-column:1/-1">
+      <div>
+        <div class="eyebrow">${esc(brand)} &middot; ${esc(sport.label)}</div>
+        <h1>${esc(name)}</h1>
+        <div class="sub">Based on ${data.reviews} Amazon reviews &middot; ${ratedKeys(data, attrKeys).length} of ${attrKeys.length} attributes have enough reviews to score</div>
+      </div>
+      <div class="ring" style="--v:${overall.toFixed(2)}; --c:var(--${scoreClass(overall)})"><div><div><b>${overall.toFixed(1)}</b><small>overall</small></div></div></div>
+    </div>
     <div>
       <div class="gallery-main">${imgTag(photos[0], brand + ' ' + name, 0, 'id="mainPhoto"')}</div>
       <div class="gallery-thumbs">${thumbs}</div>
+      <div class="about">
+        <h3>About this shoe</h3>
+        <p>${esc(data.desc) || 'No description in the listing.'}</p>
+        <div class="btn-row">${buttons}</div>
+      </div>
     </div>
-    <div>
-      <h3 style="margin-bottom:10px;">Attributes</h3>
+    <div class="panel">
+      <h3>What reviewers say</h3>
+      <p class="hint">0&ndash;10 per attribute, 5 = about average. Each quote is a real review sentence.</p>
       ${attrRows}
-      <h3 style="margin:22px 0 10px;">Find it online</h3>
-      ${linkRows}
-    </div>
-    <div class="side">
-      <h2>${esc(name)}</h2>
-      <div class="brand-tag">${esc(brand)} &middot; ${esc(sport.label)}</div>
-      <div class="price-big">${overallRating(data, attrKeys).toFixed(1)} <span class="unrated">/ 10 overall</span></div>
-      <p>Based on ${data.reviews} Amazon reviews; ${ratedKeys(data, attrKeys).length} of ${attrKeys.length} attributes have enough reviews to score.</p>
-      <p>${esc(data.desc)}</p>
     </div>`;
   showView('view-detail');
   window.scrollTo(0, 0);

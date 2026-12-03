@@ -95,6 +95,8 @@ input[type=range]{width:100%; accent-color:var(--gold);}
 .filters input{flex:1 1 260px;}
 .list-count{color:var(--muted); font-size:.82rem; margin:0 0 12px;}
 .shoe-meta{font-size:.74rem; color:var(--muted);}
+.tune-field.off{opacity:.45;}
+.tune-field label input{margin:0 4px 0 0; vertical-align:-1px; accent-color:var(--green);}
 .tune-note{grid-column:1/-1; margin:0; font-size:.78rem; color:var(--muted);}
 .more-btn{display:block; margin:22px auto 0; background:var(--green); color:#fff; border:none; padding:11px 22px; font-family:'Oswald',sans-serif; font-size:.9rem; cursor:pointer;}
 footer.note{max-width:1100px; margin:10px auto 40px; padding:0 28px; color:var(--muted); font-size:.78rem;}
@@ -172,6 +174,7 @@ function returnToListing(){ state.shoe=null; showView('view-listing'); window.sc
 function openSport(key){
   state.sport = key;
   state.weights = Object.assign({}, DB[key].preset);
+  state.on = Object.fromEntries(Object.keys(DB[key].attrs).map(k=>[k, true]));   // which attributes count
   state.query = ''; state.brand = ''; state.shown = PAGE;
   document.getElementById('listingTitle').textContent = DB[key].label + ' shoes';
   document.getElementById('methodNote').textContent = DB[key].method;
@@ -184,12 +187,20 @@ function openSport(key){
 function buildTunePanel(){
   const sport = DB[state.sport];
   const fields = Object.entries(sport.attrs).map(([k,label])=>`
-    <div class="tune-field">
-      <div class="valrow"><label>${esc(label)}</label><span id="val-${k}">${state.weights[k]}</span></div>
-      <input type="range" min="0" max="10" value="${state.weights[k]}" oninput="updateWeight('${k}',this.value)">
+    <div class="tune-field${state.on[k] ? '' : ' off'}" id="field-${k}">
+      <div class="valrow"><label><input type="checkbox" ${state.on[k] ? 'checked' : ''} onchange="toggleAttr('${k}',this.checked)"> ${esc(label)}</label><span id="val-${k}">${state.weights[k]}</span></div>
+      <input type="range" min="0" max="10" value="${state.weights[k]}" ${state.on[k] ? '' : 'disabled'} oninput="updateWeight('${k}',this.value)">
     </div>`).join('');
   document.getElementById('tunePanel').innerHTML = fields +
-    `<p class="tune-note">Set what matters to you. Shoes are ordered by how close their scores are to these values (only attributes a shoe has a score for are compared).</p>`;
+    `<p class="tune-note">Tick the attributes you care about and set a target for each. Shoes are ordered by how close their scores are to your targets on the ticked attributes only; shoes with a score for every ticked attribute come first.</p>`;
+}
+function toggleAttr(key, on){
+  state.on[key] = on;
+  document.getElementById('field-'+key).classList.toggle('off', !on);
+  document.querySelector(`#field-${key} input[type=range]`).disabled = !on;
+  document.querySelector(`#field-${key} input[type=checkbox]`).checked = on;
+  state.shown = PAGE;
+  renderListing();
 }
 function updateWeight(key,val){
   state.weights[key] = Number(val);
@@ -274,12 +285,18 @@ function renderListing(){
   let shoes = allShoes(state.sport).filter(s =>
     (!state.brand || s.brand === state.brand) &&
     (!state.query || (s.brand + ' ' + s.name).toLowerCase().includes(state.query)));
-  shoes.forEach(s=> s._dist = closeness(s, state.weights, attrKeys));
-  shoes.sort((a,b)=>a._dist-b._dist);
+  const chosen = attrKeys.filter(k=>state.on[k]);
+  shoes.forEach(s=>{
+    s._missing = chosen.length - ratedKeys(s, chosen).length;     // ticked attributes this shoe has no score for
+    s._dist = ratedKeys(s, chosen).length ? closeness(s, state.weights, chosen) : 1e9;
+  });
+  shoes.sort((a,b)=> a._missing - b._missing || a._dist - b._dist);
   state.list = shoes;
   const visible = shoes.slice(0, state.shown);
-  document.getElementById('listCount').textContent =
-    shoes.length ? `Showing ${visible.length} of ${shoes.length} shoes, closest match first` : 'No shoes match your search.';
+  const full = shoes.filter(s=>s._missing===0).length;
+  document.getElementById('listCount').textContent = !shoes.length ? 'No shoes match your search.'
+    : !chosen.length ? `Showing ${visible.length} of ${shoes.length} shoes (no attributes ticked, so no ranking)`
+    : `Showing ${visible.length} of ${shoes.length} shoes, closest match first · ${full} have a score for every ticked attribute`;
   document.getElementById('shoeList').innerHTML = visible.map((s,i)=>{
     const n = ratedKeys(s, attrKeys).length;
     const desc = s.desc.length > 130 ? s.desc.slice(0,127) + '...' : s.desc;

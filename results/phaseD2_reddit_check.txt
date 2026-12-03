@@ -1,0 +1,65 @@
+PHASE D2 - Reddit quality check: 200 hand-labelled Reddit sentences (100 random, 100 with a performance word)
+Amazon exam (Step 12) in brackets.
+
+A. WHICH ATTRIBUTE?
+attribute    real  precision  recall    F1
+traction        5       100%     60%  0.75  (0.90)  <- few examples, rough
+cushioning     12        69%     75%  0.72  (0.79)  <- few examples, rough
+support         7        75%     86%  0.80  (0.88)  <- few examples, rough
+durability      8       100%     62%  0.77  (0.83)  <- few examples, rough
+comfort        12        92%     92%  0.92  (0.84)  <- few examples, rough
+fit            23        77%     87%  0.82  (0.85)
+looks          48        80%     73%  0.76  (0.88)
+AVERAGE                               0.79  (0.85)
+
+B. GOOD OR BAD? (115 real mentions) accuracy 63%, average F1 0.63 (Amazon exam: 90%, 0.78)
+  positive  precision  57%  recall  82%  F1 0.67  (real: 40)
+  negative  precision  65%  recall  74%  F1 0.69  (real: 27)
+  neutral   precision  77%  recall  42%  F1 0.54  (real: 48)
+  Average F1 over the 3 classes: 0.63
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive          33         5         2
+    negative           3        20         4
+    neutral           22         6        20
+
+Examples the models got wrong (attribute):
+  rd001 missed [] extra ['looks']: It looks like someone's kid drew on the front of the box with crayons.
+  rd008 missed ['cushioning'] extra []: It's very similar to the AJ34 Zoom and identical to the two big Zoom units Cole Haan uses in its $250-$300 dre
+  rd009 missed [] extra ['fit']: Would these look weird if the rest of my fit is basic dad threads, jeans and polo?
+  rd019 missed ['looks'] extra []: Jordan 1 mids and retro lows are a good affordable start, and boast a great selection of colorways
+  rd022 missed ['looks'] extra []: These AJ1 2022 Chicagos are so dope!
+  rd025 missed [] extra ['fit']: AF1’s lol he’s fitted!
+  rd029 missed [] extra ['looks']: I wanted to get a pair of anta Kai 1’s and I’m interested in yin colorway however I don’t know if solid outsol
+  rd033 missed [] extra ['looks']: All those af1 and still no full white af1, I thought they were a classic
+  rd047 missed ['durability'] extra []: I have a black polka dot pair of Fragment AF1’s that have yellows soles and I’m looking for a way to bring the
+  rd050 missed [] extra ['support']: Had the lockdown 5 and I regret it DO NOT GET THAT SHOE.
+  rd052 missed ['comfort'] extra []: Also, after a couple weeks I’m looking for a new shoe, like an AF1 or the spiriton, which do u think is best a
+  rd053 missed ['looks'] extra []: Lol not only is the IV WT pair the worst in the set, but they're the worst Jordan IV ever released
+  rd055 missed [] extra ['looks']: Lol subtle ts aj1 low flex
+  rd059 missed ['looks'] extra []: Keep stuntin with these my man!
+  rd072 missed ['looks'] extra []: The south beach ones with pink laces are incredible.
+  rd078 missed [] extra ['fit']: At Fort Sam Houston where I'm at in San Antonio, they have a small Coach store.
+  rd085 missed ['durability'] extra ['cushioning']: Are all the outsoles XDR or is just the “ep” versions that have that outsole?
+  rd087 missed [] extra ['fit']: The mesh on the GT Jump also looks a bit ill-fitted in places, especially on the inside of the foot where it's
+  rd095 missed ['durability'] extra []: These are my 2012 Jordan 11 Breds and i’m struggling with the toe separating here and some old glue residue.
+  rd106 missed ['looks'] extra []: I think Nike killed it with another women’s Jordan 1 (Zoom CMFT Summit)
+  rd110 missed [] extra ['looks']: The Off-White Hyperdunk shoe box is yuuuge.
+  rd113 missed [] extra ['looks']: I’ve worn dozens of AJ 1’s, and they’re actually pretty comfy depending on the colorway/leather quality.
+  rd126 missed ['cushioning', 'looks'] extra []: Looks like harden Vol 4 with thicker lightstrike
+  rd141 missed [] extra ['looks']: EARLY LOOK: NIKE AIR JORDAN 1 ROYAL!!!!
+  rd146 missed [] extra ['fit']: Not sure if you’re interested or if they’ll fit, but AJ1 High Pollens are sitting in the Black Friday sale 20%
+  rd147 missed ['looks'] extra ['cushioning']: 13 year old me knew the impact that wearing heat would have on my life after I rocked those in homeroom and fe
+  rd150 missed ['fit'] extra []: Both are 42.5, TTS is 43 went with 44 in ultraboost.
+  rd151 missed ['looks'] extra []: I wear them cause they practical, these ppl walking around in the loose af af1s without a spec of dirt on them
+  rd156 missed ['traction'] extra ['cushioning']: Both are bad for outdoor but maybe Lebron 21 solid outsole is slightly better than Jump 2 specially since ther
+  rd159 missed ['looks'] extra ['cushioning']: Looks like a foamposite mixed with an air presto.
+  rd160 missed [] extra ['looks']: It worked really well, but it wasn't set in as long as yours looks.
+  rd161 missed [] extra ['comfort']: The best part of the duck boots was definitely the warmth and it did really well when I accidentally submerged
+  rd163 missed ['cushioning'] extra []: Includes full-length React and forefoot zoom.
+  rd166 missed [] extra ['looks']: It's the orange colorway of the Jordan 1 Gatorade pack
+  rd171 missed ['fit'] extra []: So many reports of heel slip.
+  rd172 missed ['looks'] extra []: Well even tho you've already got ball shoes,id recommend the jordan 12's for comfort,style,and long-term durab
+  rd175 missed [] extra ['support']: Very solid rotation, all of them I find are balanced and complete shoes that don't lack in any specifical aspe
+  rd178 missed ['support'] extra []: Just sprained my ankle in the Pg 6.
+  rd179 missed ['fit'] extra []: It has to be able to accommodate my wide feet

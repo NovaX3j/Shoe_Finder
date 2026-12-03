@@ -1,0 +1,53 @@
+PHASE D3 - good/bad model fine-tuned on Amazon + Reddit practice labels (2026-11-28 01:27)
+Training: Amazon 2017 + Reddit 753 mentions (Reddit counted x2), lr 1e-05, 3 passes, batch 8, bf16, 8-bit AdamW; trained in 9.6 min
+
+=== REDDIT EXAM: 113 mentions ===
+--- Step 10c (Amazon only): accuracy 72%, average F1 0.71
+  positive  precision  67%  recall  90%  F1 0.77  (real: 42)
+  negative  precision  72%  recall  75%  F1 0.74  (real: 28)
+  neutral   precision  81%  recall  51%  F1 0.63  (real: 43)
+  Average F1 over the 3 classes: 0.71
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive          38         3         1
+    negative           3        21         4
+    neutral           16         5        22
+  Counted as good/bad: 86, right sign 69%, actually neutral 24%
+--- Phase D3 (Amazon + Reddit): accuracy 88%, average F1 0.87
+  positive  precision  87%  recall  93%  F1 0.90  (real: 42)
+  negative  precision  85%  recall  82%  F1 0.84  (real: 28)
+  neutral   precision  90%  recall  86%  F1 0.88  (real: 43)
+  Average F1 over the 3 classes: 0.87
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive          39         2         1
+    negative           2        23         3
+    neutral            4         2        37
+  Counted as good/bad: 72, right sign 86%, actually neutral 8%
+
+=== AMAZON EXAM (Step 12): 2049 mentions ===
+--- Step 10c (Amazon only): accuracy 90%, average F1 0.78
+  positive  precision  95%  recall  95%  F1 0.95  (real: 1306)
+  negative  precision  88%  recall  88%  F1 0.88  (real: 568)
+  neutral   precision  51%  recall  51%  F1 0.51  (real: 175)
+  Average F1 over the 3 classes: 0.78
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1247        21        38
+    negative          22       499        47
+    neutral           39        46        90
+  Counted as good/bad: 1874, right sign 93%, actually neutral 5%
+--- Phase D3 (Amazon + Reddit): accuracy 90%, average F1 0.79
+  positive  precision  96%  recall  95%  F1 0.95  (real: 1306)
+  negative  precision  89%  recall  88%  F1 0.89  (real: 568)
+  neutral   precision  52%  recall  55%  F1 0.54  (real: 175)
+  Average F1 over the 3 classes: 0.79
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive        1242        22        42
+    negative          20       501        47
+    neutral           37        41        97
+  Counted as good/bad: 1863, right sign 94%, actually neutral 4%
+
+VERDICT: Reddit BETTER; Amazon F1 change +0.01
+Model saved to C:\Users\ASUS\Desktop\Purdue\LaunchPad\models\phaseD3_deberta_reddit (used for Reddit scoring only if Vedant approves)

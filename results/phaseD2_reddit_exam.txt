@@ -1,0 +1,65 @@
+PHASE D2 - Reddit quality check: 200 hand-labelled Reddit sentences (100 random, 100 with a performance word)
+Amazon exam (Step 12) in brackets.
+
+A. WHICH ATTRIBUTE?
+attribute    real  precision  recall    F1
+traction        5        67%     80%  0.73  (0.90)  <- few examples, rough
+cushioning     10        67%     60%  0.63  (0.79)  <- few examples, rough
+support         8        67%     50%  0.57  (0.88)  <- few examples, rough
+durability      8        40%     25%  0.31  (0.83)  <- few examples, rough
+comfort        12        90%     75%  0.82  (0.84)  <- few examples, rough
+fit            32        76%     91%  0.83  (0.85)
+looks          38        59%     71%  0.64  (0.88)
+AVERAGE                               0.65  (0.85)
+
+B. GOOD OR BAD? (113 real mentions) accuracy 72%, average F1 0.71 (Amazon exam: 90%, 0.78)
+  positive  precision  67%  recall  90%  F1 0.77  (real: 42)
+  negative  precision  72%  recall  75%  F1 0.74  (real: 28)
+  neutral   precision  81%  recall  51%  F1 0.63  (real: 43)
+  Average F1 over the 3 classes: 0.71
+  Confusion (rows = our label, columns = method's answer):
+                positive  negative   neutral
+    positive          38         3         1
+    negative           3        21         4
+    neutral           16         5        22
+
+Examples the models got wrong (attribute):
+  rx002 missed [] extra ['looks']: Tatum 1 ‘Triple Pink’
+  rx003 missed ['fit'] extra []: Def a lil longer than all my other AJ1s.
+  rx022 missed ['looks'] extra []: Jordan 6 Black Infrared, seeing the shoe on the GOAT while he flies through the air is life changing
+  rx027 missed [] extra ['looks']: some jordan 1s are being released but afaik not this colorway.
+  rx038 missed [] extra ['looks']: Nike Sabrina 1 By You, "Black Panther" Inspired Colorway
+  rx042 missed ['looks'] extra []: They go with anything you wear, have beat up multiple pairs over the years
+  rx044 missed ['looks'] extra []: Why do Jordan 1 mids get so much hate?
+  rx051 missed ['cushioning'] extra []: Jordan was a huge Adidas fan as a kid, he loved the lower and harder feel of their basketball shoes and practi
+  rx052 missed ['durability'] extra ['traction']: Too steep for $84 with how worn it is, particularly the traction.
+  rx060 missed ['durability'] extra []: Well In AF1s You Gotta Duck Walk In Them😂😂😂 Because They Crease So Easily
+  rx061 missed ['looks'] extra []: Looks like Kobe 9s.
+  rx064 missed ['support'] extra []: I was playing yesterday and landed on someone’s foot and my foot didn’t rotate at all opposed to how it did in
+  rx065 missed ['durability'] extra []: I still want the Jordan 11 Adapt but worried about battery life after being DS for 3 years and don’t really wa
+  rx067 missed [] extra ['cushioning', 'durability']: How do I stop my Air Force 1 experimental from squeaking when I walk?
+  rx078 missed [] extra ['looks']: I guess it helps people in black Air Force 1’s know who’s an easy mark.
+  rx079 missed [] extra ['looks']: My favorite color so it stings.
+  rx080 missed ['looks'] extra []: I have a pair these are fire.
+  rx083 missed ['looks'] extra []: All it is an affordable Jordan 1 compèred to the leather version either one is fire
+  rx085 missed ['durability'] extra ['traction']: Peep my post history I have pics of the traction wear on them.
+  rx086 missed [] extra ['looks']: These don’t get enough love 💙🖤🤍
+  rx090 missed ['looks'] extra []: Prob the best AJ 2 we could see until today 😁
+  rx102 missed ['comfort'] extra ['cushioning']: Outsole is fairly flexible compared to aj1, extra padding is nice after some breaking in
+  rx103 missed [] extra ['durability', 'looks']: I surprisingly found these for $39 including shipping and tax and they barely look worn!
+  rx105 missed ['cushioning'] extra []: That double stacked Zoom and suuuuuper comfortable low top collar and tongue were perfect for my feet.
+  rx107 missed [] extra ['looks']: It’s just a colorway lmao.
+  rx111 missed [] extra ['looks']: Look fake to me…the label is off.
+  rx113 missed [] extra ['looks']: I was thinking about Dame6 but then heard some ugly reviews too.
+  rx114 missed [] extra ['looks']: looks like a synthetic mesh to me, but idk.
+  rx116 missed [] extra ['fit']: dont personally like them but if u like the fit then they should be good for u
+  rx117 missed ['looks'] extra []: Jordan 1 mid SE Royal looks like it and also happy cake day 🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰🍰
+  rx118 missed [] extra ['fit']: They fit right inside a closet as well man!
+  rx119 missed [] extra ['looks']: Here's a treasure trove of pics of the AJ1 Chicago Crystal/Spider-man colorway
+  rx120 missed [] extra ['durability', 'looks']: Then there's one in the 500's that looks relatively beat up.
+  rx121 missed [] extra ['looks']: Shoes: Air Force 1 Swoosh Pack in Sail colorway
+  rx124 missed [] extra ['fit']: I tried putting those 45” laces on my AJ1’s and they fit perfectly, to me, but I stop at the eighth hole.
+  rx128 missed ['fit'] extra []: what are the best kobe’s for wide feet?
+  rx129 missed ['comfort'] extra ['support']: Harden volume 6 were wide enough but the lockdown had some areas on the top of the foot that pinched.
+  rx130 missed ['durability'] extra []: I love the look of 4’s but they crease weird, and not super comfortable for long days.
+  rx131 missed [] extra ['support']: I’m purchasing a pair of D Rose 6 and I have custom made inserts for arch support problems.

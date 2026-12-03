@@ -1,0 +1,23 @@
+# Reddit EXAM labels (Claude, 2026-11-28) - labelled BEFORE any model output, same rules as the practice labels
+L = {
+"rx001": ("fit=-", "too small"), "rx002": ("", ""), "rx003": ("fit=0", "a bit longer"), "rx004": ("", ""), "rx005": ("", ""),
+"rx006": ("fit=-", "toe box tighter"), "rx007": ("", ""), "rx008": ("", ""), "rx009": ("", ""), "rx010": ("", "price"), "rx011": ("", ""),
+"rx012": ("fit=0", "question"), "rx013": ("looks=+", "best colourways"), "rx014": ("", ""), "rx015": ("", ""), "rx016": ("", ""),
+"rx017": ("", ""), "rx018": ("", ""), "rx019": ("", ""), "rx020": ("", ""), "rx021": ("", ""), "rx022": ("looks=+", "life changing"),
+"rx023": ("", ""), "rx024": ("", ""), "rx025": ("comfort=-", ""), "rx026": ("", ""), "rx027": ("", ""), "rx028": ("fit=0", ""),
+"rx029": ("", "question"), "rx030": ("fit=0", "question"), "rx031": ("", "general favourite"), "rx032": ("", ""), "rx033": ("", ""),
+"rx034": ("looks=-", "look like slippers"), "rx035": ("", ""), "rx036": ("", "general"), "rx037": ("", "quality"), "rx038": ("", ""),
+"rx039": ("", ""), "rx040": ("", "general like"), "rx041": ("", ""), "rx042": ("looks=+", "go with anything"), "rx043": ("", ""),
+"rx044": ("looks=0", "question"), "rx045": ("", "OTHER"), "rx046": ("fit=-", "hard to put on"), "rx047": ("", ""), "rx048": ("", ""),
+"rx049": ("looks=+", "hot"), "rx050": ("", ""), "rx051": ("cushioning=0", "OTHER: adidas feel"), "rx052": ("durability=-", "worn traction"),
+"rx053": ("", ""), "rx054": ("", ""), "rx055": ("", ""), "rx056": ("", ""), "rx057": ("fit=0", "question"), "rx058": ("", ""),
+"rx059": ("", ""), "rx060": ("durability=-", "crease easily"), "rx061": ("looks=0", "resemblance"), "rx062": ("", ""), "rx063": ("", ""),
+"rx064": ("support=-", "foot rotated in the Luka 1"), "rx065": ("durability=0", "battery worry"), "rx066": ("", ""),
+"rx067": ("", "squeak noise"), "rx068": ("", ""), "rx069": ("", ""), "rx070": ("", ""), "rx071": ("", ""), "rx072": ("", ""),
+"rx073": ("looks=+", "cool concept"), "rx074": ("", ""), "rx075": ("", ""), "rx076": ("", "general"), "rx077": ("", ""), "rx078": ("", ""),
+"rx079": ("", ""), "rx080": ("looks=+", "fire"), "rx081": ("", ""), "rx082": ("", ""), "rx083": ("looks=+", "fire"),
+"rx084": ("fit=-", "too loose"), "rx085": ("durability=-", "traction wear"), "rx086": ("", "general"), "rx087": ("", "general"),
+"rx088": ("", ""), "rx089": ("", ""), "rx090": ("looks=+", ""), "rx091": ("", ""), "rx092": ("", ""), "rx093": ("looks=+", ""),
+"rx094": ("", ""), "rx095": ("looks=0", "resemblance"), "rx096": ("", "general"), "rx097": ("", ""), "rx098": ("", ""), "rx099": ("", ""),
+"rx100": ("", ""),
+}

@@ -27,3 +27,6 @@ desktop.ini
 # rebuildable model-output cache; YouTube API data (must be deleted within 30 days)
 results/step11_cache/
 results/phaseB1_shoe_ranking.*
+
+# Reddit (Pushshift) derived data - not for git
+data_reddit/
